@@ -9,7 +9,7 @@ Recommendation evaluation, A/B testing, attribution, conversion analytics, growt
 - Projects tracked: 0
 - Recently active projects: 0
 - Docs or homepage signal: 0
-- Updated: Nov 30, 2026, 11:51 AM UTC
+- Updated: Dec 1, 2026, 7:31 PM UTC
 
 ## Who This Helps
 
