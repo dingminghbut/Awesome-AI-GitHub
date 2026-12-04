@@ -9,7 +9,7 @@ Catalog retrieval, semantic product search, FAQ knowledge bases, vector indexing
 - Projects tracked: 6
 - Recently active projects: 6
 - Docs or homepage signal: 4
-- Updated: Dec 3, 2026, 12:40 AM UTC
+- Updated: Dec 4, 2026, 3:19 AM UTC
 
 ## Who This Helps
 
@@ -19,7 +19,7 @@ Useful for builders creating product catalog search, FAQ assistants, semantic re
 
 | # | Repository | Category | Signals | Stars | +24h | +7d | Language | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | Product RAG & Knowledge Search | Recently active, Commerce skill, Open license, Docs available | 54 | +1 | +8 | TypeScript | AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account through the AI Wallet browser extension. It works with React, Web Components, MCP tools and the OpenAI, Anthropic and Vercel AI SDKs. |
+| 1 | [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | Product RAG & Knowledge Search | Recently active, Commerce skill, Open license, Docs available | 54 | +0 | +7 | TypeScript | AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account through the AI Wallet browser extension. It works with React, Web Components, MCP tools and the OpenAI, Anthropic and Vercel AI SDKs. |
 | 2 | [liangjianshu/multimodal-image-retrieval](https://github.com/liangjianshu/multimodal-image-retrieval) | Product RAG & Knowledge Search | Recently active, Commerce skill, Open license, Docs available | 129 | +0 | +1 | Python | 多模态检索实战：意图识别、Prompt 工程、Qwen LoRA、EmbeddingGemma 2 与 InfoNCE 对比学习。含真实演示、自有数据接入、训练评测及 RAG 检索组件学习指南。 |
 | 3 | [yapengl490-cmd/order-policy-assistant](https://github.com/yapengl490-cmd/order-policy-assistant) | Product RAG & Knowledge Search | Recently active, Commerce skill, Open license | 49 | +0 | +0 | Python | 面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。 |
 | 4 | [Azure-Samples/eShopLite](https://github.com/Azure-Samples/eShopLite) | Product RAG & Knowledge Search | Recently active, Commerce skill, Open license, Docs available | 174 | +0 | +0 | C# | eShopLite is a set of reference .NET applications implementing an eCommerce site with features like Semantic Search, MCP, Reasoning models and more. |
@@ -30,7 +30,7 @@ Useful for builders creating product catalog search, FAQ assistants, semantic re
 
 | # | Repository | Category | Signals | Stars | +24h | +7d | Language | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | Product RAG & Knowledge Search | Recently active, Commerce skill, Open license, Docs available | 54 | +1 | +8 | TypeScript | AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account through the AI Wallet browser extension. It works with React, Web Components, MCP tools and the OpenAI, Anthropic and Vercel AI SDKs. |
+| 1 | [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | Product RAG & Knowledge Search | Recently active, Commerce skill, Open license, Docs available | 54 | +0 | +7 | TypeScript | AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account through the AI Wallet browser extension. It works with React, Web Components, MCP tools and the OpenAI, Anthropic and Vercel AI SDKs. |
 | 2 | [liangjianshu/multimodal-image-retrieval](https://github.com/liangjianshu/multimodal-image-retrieval) | Product RAG & Knowledge Search | Recently active, Commerce skill, Open license, Docs available | 129 | +0 | +1 | Python | 多模态检索实战：意图识别、Prompt 工程、Qwen LoRA、EmbeddingGemma 2 与 InfoNCE 对比学习。含真实演示、自有数据接入、训练评测及 RAG 检索组件学习指南。 |
 | 3 | [yapengl490-cmd/order-policy-assistant](https://github.com/yapengl490-cmd/order-policy-assistant) | Product RAG & Knowledge Search | Recently active, Commerce skill, Open license | 49 | +0 | +0 | Python | 面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。 |
 | 4 | [Azure-Samples/eShopLite](https://github.com/Azure-Samples/eShopLite) | Product RAG & Knowledge Search | Recently active, Commerce skill, Open license, Docs available | 174 | +0 | +0 | C# | eShopLite is a set of reference .NET applications implementing an eCommerce site with features like Semantic Search, MCP, Reasoning models and more. |
