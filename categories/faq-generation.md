@@ -9,7 +9,7 @@ AI tools and skills for product FAQs, buyer Q&A, objection handling, pre-sales a
 - Projects tracked: 1
 - Recently active projects: 1
 - Docs or homepage signal: 1
-- Updated: Dec 5, 2026, 10:53 AM UTC
+- Updated: Dec 6, 2026, 10:32 AM UTC
 
 ## Who This Helps
 
