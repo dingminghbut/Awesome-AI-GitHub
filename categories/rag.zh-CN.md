@@ -9,7 +9,7 @@
 - 收录项目：6
 - 近期活跃项目：5
 - 有文档或主页信号：4
-- 更新时间：Dec 7, 2026, 11:44 AM UTC
+- 更新时间：Dec 8, 2026, 1:24 PM UTC
 
 ## 适合谁看
 
@@ -19,10 +19,10 @@
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [yapengl490-cmd/order-policy-assistant](https://github.com/yapengl490-cmd/order-policy-assistant) | 商品 RAG 与知识检索 | 近期活跃, 电商技能, 开源许可 | 53 | +4 | +4 | Python | 面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。 |
-| 2 | [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | 商品 RAG 与知识检索 | 近期活跃, 电商技能, 开源许可, 有文档 | 55 | +1 | +5 | TypeScript | AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account through the AI Wallet browser extension. It works with React, Web Components, MCP tools and the OpenAI, Anthropic and Vercel AI SDKs. |
-| 3 | [lele123-yao/distributed-ecommerce-backend-client-ai-agent](https://github.com/lele123-yao/distributed-ecommerce-backend-client-ai-agent) | 商品 RAG 与知识检索 | 近期活跃, 电商技能 | 17 | +3 | +0 | Vue | 分布式电商运营与智能导购平台，包含运营管理后台与 C 端商城客户端。基于 SpringBoot 搭建，使用 ShardingSphere 实现分库分表，Redis、Caffeine 构建多级缓存，Redisson 实现分布式锁与高并发秒杀；同时内置 AI 导购 Agent，依托 PgVector、BM25 + RRF 混合 RAG，搭配 Redis 上下文与 Token 配额管控，支持自然语言查询商品、订单，有效缓解模型幻觉，是集分布式、高并发、大模型应用于一体的综合后端项目。 |
-| 4 | [liangjianshu/multimodal-image-retrieval](https://github.com/liangjianshu/multimodal-image-retrieval) | 商品 RAG 与知识检索 | 电商技能, 开源许可, 有文档, 研究/评测 | 129 | +0 | +0 | Python | 多模态检索实战：意图识别、Prompt 工程、Qwen LoRA、EmbeddingGemma 2 与 InfoNCE 对比学习。含真实演示、自有数据接入、训练评测及 RAG 检索组件学习指南。 |
+| 1 | [yapengl490-cmd/order-policy-assistant](https://github.com/yapengl490-cmd/order-policy-assistant) | 商品 RAG 与知识检索 | 增长快, 近期活跃, 电商技能, 开源许可 | 107 | +54 | +58 | Python | 面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。 |
+| 2 | [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | 商品 RAG 与知识检索 | 近期活跃, 电商技能, 开源许可, 有文档 | 64 | +9 | +11 | TypeScript | AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account through the AI Wallet browser extension. It works with React, Web Components, MCP tools and the OpenAI, Anthropic and Vercel AI SDKs. |
+| 3 | [liangjianshu/multimodal-image-retrieval](https://github.com/liangjianshu/multimodal-image-retrieval) | 商品 RAG 与知识检索 | 电商技能, 开源许可, 有文档, 研究/评测 | 129 | +0 | +0 | Python | 多模态检索实战：意图识别、Prompt 工程、Qwen LoRA、EmbeddingGemma 2 与 InfoNCE 对比学习。含真实演示、自有数据接入、训练评测及 RAG 检索组件学习指南。 |
+| 4 | [lele123-yao/distributed-ecommerce-backend-client-ai-agent](https://github.com/lele123-yao/distributed-ecommerce-backend-client-ai-agent) | 商品 RAG 与知识检索 | 近期活跃, 电商技能 | 17 | +0 | +0 | Vue | 分布式电商运营与智能导购平台，包含运营管理后台与 C 端商城客户端。基于 SpringBoot 搭建，使用 ShardingSphere 实现分库分表，Redis、Caffeine 构建多级缓存，Redisson 实现分布式锁与高并发秒杀；同时内置 AI 导购 Agent，依托 PgVector、BM25 + RRF 混合 RAG，搭配 Redis 上下文与 Token 配额管控，支持自然语言查询商品、订单，有效缓解模型幻觉，是集分布式、高并发、大模型应用于一体的综合后端项目。 |
 | 5 | [Azure-Samples/eShopLite](https://github.com/Azure-Samples/eShopLite) | 商品 RAG 与知识检索 | 近期活跃, 电商技能, 开源许可, 有文档 | 174 | +0 | +0 | C# | eShopLite is a set of reference .NET applications implementing an eCommerce site with features like Semantic Search, MCP, Reasoning models and more. |
 | 6 | [doofinder/doofinder-magento2](https://github.com/doofinder/doofinder-magento2) | 商品 RAG 与知识检索 | 近期活跃, 电商技能, 开源许可, 有文档 | 13 | +0 | +0 | PHP | 🔍🛍 Official Doofinder search module for Magento. Transform product discovery with AI-driven accuracy, conversational assistants, and visual search. |
 
@@ -30,9 +30,9 @@
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | 商品 RAG 与知识检索 | 近期活跃, 电商技能, 开源许可, 有文档 | 55 | +1 | +5 | TypeScript | AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account through the AI Wallet browser extension. It works with React, Web Components, MCP tools and the OpenAI, Anthropic and Vercel AI SDKs. |
-| 2 | [yapengl490-cmd/order-policy-assistant](https://github.com/yapengl490-cmd/order-policy-assistant) | 商品 RAG 与知识检索 | 近期活跃, 电商技能, 开源许可 | 53 | +4 | +4 | Python | 面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。 |
-| 3 | [lele123-yao/distributed-ecommerce-backend-client-ai-agent](https://github.com/lele123-yao/distributed-ecommerce-backend-client-ai-agent) | 商品 RAG 与知识检索 | 近期活跃, 电商技能 | 17 | +3 | +0 | Vue | 分布式电商运营与智能导购平台，包含运营管理后台与 C 端商城客户端。基于 SpringBoot 搭建，使用 ShardingSphere 实现分库分表，Redis、Caffeine 构建多级缓存，Redisson 实现分布式锁与高并发秒杀；同时内置 AI 导购 Agent，依托 PgVector、BM25 + RRF 混合 RAG，搭配 Redis 上下文与 Token 配额管控，支持自然语言查询商品、订单，有效缓解模型幻觉，是集分布式、高并发、大模型应用于一体的综合后端项目。 |
-| 4 | [liangjianshu/multimodal-image-retrieval](https://github.com/liangjianshu/multimodal-image-retrieval) | 商品 RAG 与知识检索 | 电商技能, 开源许可, 有文档, 研究/评测 | 129 | +0 | +0 | Python | 多模态检索实战：意图识别、Prompt 工程、Qwen LoRA、EmbeddingGemma 2 与 InfoNCE 对比学习。含真实演示、自有数据接入、训练评测及 RAG 检索组件学习指南。 |
+| 1 | [yapengl490-cmd/order-policy-assistant](https://github.com/yapengl490-cmd/order-policy-assistant) | 商品 RAG 与知识检索 | 增长快, 近期活跃, 电商技能, 开源许可 | 107 | +54 | +58 | Python | 面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。 |
+| 2 | [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | 商品 RAG 与知识检索 | 近期活跃, 电商技能, 开源许可, 有文档 | 64 | +9 | +11 | TypeScript | AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account through the AI Wallet browser extension. It works with React, Web Components, MCP tools and the OpenAI, Anthropic and Vercel AI SDKs. |
+| 3 | [liangjianshu/multimodal-image-retrieval](https://github.com/liangjianshu/multimodal-image-retrieval) | 商品 RAG 与知识检索 | 电商技能, 开源许可, 有文档, 研究/评测 | 129 | +0 | +0 | Python | 多模态检索实战：意图识别、Prompt 工程、Qwen LoRA、EmbeddingGemma 2 与 InfoNCE 对比学习。含真实演示、自有数据接入、训练评测及 RAG 检索组件学习指南。 |
+| 4 | [lele123-yao/distributed-ecommerce-backend-client-ai-agent](https://github.com/lele123-yao/distributed-ecommerce-backend-client-ai-agent) | 商品 RAG 与知识检索 | 近期活跃, 电商技能 | 17 | +0 | +0 | Vue | 分布式电商运营与智能导购平台，包含运营管理后台与 C 端商城客户端。基于 SpringBoot 搭建，使用 ShardingSphere 实现分库分表，Redis、Caffeine 构建多级缓存，Redisson 实现分布式锁与高并发秒杀；同时内置 AI 导购 Agent，依托 PgVector、BM25 + RRF 混合 RAG，搭配 Redis 上下文与 Token 配额管控，支持自然语言查询商品、订单，有效缓解模型幻觉，是集分布式、高并发、大模型应用于一体的综合后端项目。 |
 | 5 | [Azure-Samples/eShopLite](https://github.com/Azure-Samples/eShopLite) | 商品 RAG 与知识检索 | 近期活跃, 电商技能, 开源许可, 有文档 | 174 | +0 | +0 | C# | eShopLite is a set of reference .NET applications implementing an eCommerce site with features like Semantic Search, MCP, Reasoning models and more. |
 | 6 | [doofinder/doofinder-magento2](https://github.com/doofinder/doofinder-magento2) | 商品 RAG 与知识检索 | 近期活跃, 电商技能, 开源许可, 有文档 | 13 | +0 | +0 | PHP | 🔍🛍 Official Doofinder search module for Magento. Transform product discovery with AI-driven accuracy, conversational assistants, and visual search. |
