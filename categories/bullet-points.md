@@ -9,7 +9,7 @@ AI tools and skills for Amazon five bullets, product selling points, feature-ben
 - Projects tracked: 0
 - Recently active projects: 0
 - Docs or homepage signal: 0
-- Updated: Dec 11, 2026, 6:21 PM UTC
+- Updated: Dec 12, 2026, 5:00 PM UTC
 
 ## Who This Helps
 
