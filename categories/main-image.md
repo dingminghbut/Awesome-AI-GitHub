@@ -9,7 +9,7 @@ AI tools and skills for product hero images, marketplace main images, background
 - Projects tracked: 1
 - Recently active projects: 1
 - Docs or homepage signal: 0
-- Updated: Dec 12, 2026, 5:00 PM UTC
+- Updated: Dec 13, 2026, 4:11 PM UTC
 
 ## Who This Helps
 
