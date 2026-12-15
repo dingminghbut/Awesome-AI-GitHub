@@ -6,10 +6,10 @@
 
 ## 分类快照
 
-- 收录项目：1
-- 近期活跃项目：1
-- 有文档或主页信号：1
-- 更新时间：Dec 14, 2026, 5:40 PM UTC
+- 收录项目：0
+- 近期活跃项目：0
+- 有文档或主页信号：0
+- 更新时间：Dec 15, 2026, 9:50 PM UTC
 
 ## 适合谁看
 
@@ -19,10 +19,8 @@
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | FAQ 生成 | 近期活跃, 电商技能, 开源许可, 有文档 | 4,797 | +0 | +0 | Go | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. |
 
 ## 本分类增长项目
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | FAQ 生成 | 近期活跃, 电商技能, 开源许可, 有文档 | 4,797 | +0 | +0 | Go | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. |
