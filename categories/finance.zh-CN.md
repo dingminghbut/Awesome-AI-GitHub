@@ -13,7 +13,7 @@
 - 收录项目：57
 - 近期活跃项目：25
 - 有文档或主页信号：27
-- 更新时间：Dec 18, 2026, 3:45 AM UTC
+- 更新时间：Dec 18, 2026, 8:27 AM UTC
 
 [进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=finance)
 
@@ -21,9 +21,9 @@
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [AhmadHassan-BTed/Ledgerify](https://github.com/AhmadHassan-BTed/Ledgerify) | 财务与利润 | 有文档, 研究/评测 | 4,709 | +0 | +0 | TypeScript | Shopify Excel Ledger intelligence platform with dark aesthetic, multi-sheet workbook analysis, 7 departmental dashboards, and live comparative benchmarking. |
-| 2 | [wesbos/freshbos](https://github.com/wesbos/freshbos) | 财务与利润 | 近期活跃, 开源许可, 适合自托管 | 299 | — | — | TypeScript | Self-hosted invoicing and accounting software for Freshbooks refugees |
-| 3 | [backfill-io/backfill](https://github.com/backfill-io/backfill) | 财务与利润 | 近期活跃, 开源许可, 有文档, 适合自托管 | 113 | — | — | Elixir | Accounting software that's actually fast and beautiful. Open-source, self-hosted bookkeeping built with Elixir, Phoenix LiveView, and Ash. |
+| 1 | [AhmadHassan-BTed/Ledgerify](https://github.com/AhmadHassan-BTed/Ledgerify) | 财务与利润 | 有文档, 研究/评测 | 4,707 | +0 | +0 | TypeScript | Shopify Excel Ledger intelligence platform with dark aesthetic, multi-sheet workbook analysis, 7 departmental dashboards, and live comparative benchmarking. |
+| 2 | [wesbos/freshbos](https://github.com/wesbos/freshbos) | 财务与利润 | 近期活跃, 开源许可, 适合自托管 | 318 | — | — | TypeScript | Self-hosted invoicing and accounting software for Freshbooks refugees |
+| 3 | [backfill-io/backfill](https://github.com/backfill-io/backfill) | 财务与利润 | 近期活跃, 开源许可, 有文档, 适合自托管 | 114 | — | — | Elixir | Accounting software that's actually fast and beautiful. Open-source, self-hosted bookkeeping built with Elixir, Phoenix LiveView, and Ash. |
 | 4 | [hoanganh8389/open-silk](https://github.com/hoanganh8389/open-silk) | 财务与利润 | 近期活跃, 开源许可, 有文档, 有演示/应用 | 67 | — | — | TypeScript | Agent Less. Build More. The open-source Neuralese framework for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery. |
 | 5 | [ronknight/InventorySystem](https://github.com/ronknight/InventorySystem) | 财务与利润 | 近期活跃, 开源许可 | 472 | — | — | PHP | 🖥️ Free inventory system for small businesses: products, stock, orders, invoices and sales reports. v2.0 runs on CodeIgniter 4, PHP 8 and MySQL. Started from CodersFolder's Stock Management System v2 (2018); the views and schema are still theirs and not MIT (see THIRD_PARTY_NOTICES.md). |
 | 6 | [DoliCloud/SellYourSaas](https://github.com/DoliCloud/SellYourSaas) | 财务与利润 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 300 | — | — | PHP | Sell-Your-Saas is an Open Source solution to automate and sell any Web application as a SaaS service. Solution supports the deployment/undeployment of any application, customer dashboard, automatic invoicing and payment (credit card or sepa direct debit), management of a reseller network, security, backup, supervision and more... |
@@ -40,20 +40,20 @@
 | 17 | [LibreCodeCoop/akaunting-docker](https://github.com/LibreCodeCoop/akaunting-docker) | 财务与利润 | 近期活跃, 开源许可 | 23 | — | — | Shell | Libre and Online Accounting Software |
 | 18 | [m0g/zeithub](https://github.com/m0g/zeithub) | 财务与利润 | 近期活跃, 开源许可 | 64 | — | — | TypeScript | Open source time tracking, invoicing & expenses management for freelancers |
 | 19 | [ColeLundstrom/printshopcrm](https://github.com/ColeLundstrom/printshopcrm) | 财务与利润 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 17 | — | — | JavaScript | Open-source shop management for screen printers, embroiderers and DTF shops — quoting, production, invoicing and per-job profitability, with the CRM built in. AGPL. Node + SQLite, no build step. |
-| 20 | [AMC6429/MarginPine](https://github.com/AMC6429/MarginPine) | 财务与利润 | 近期活跃, 开源许可 | 1 | — | — | Unknown | Free online money calculators for profit margins, business pricing, e-commerce fees, freelancer rates, and financial planning. |
-| 21 | [shyamsitaula/samarium](https://github.com/shyamsitaula/samarium) | 财务与利润 | 开源许可, 偏生产可用, 适合自托管 | 512 | — | — | Blade | Open-source business management system with ERP, POS, invoicing, and CMS features. Laravel-based, Docker-ready. Still in active development. |
-| 22 | [tooljethub/awesome-free-calculators](https://github.com/tooljethub/awesome-free-calculators) | 财务与利润 | 近期活跃, 开源许可, 有文档, 适合入门 | 1 | — | — | Unknown | Awesome list of 200 free online calculators in 12 categories: ROAS, profit margin, EMI, ROI, Zakat, BMI and more. No sign-up. |
-| 23 | [siwapp/siwapp-ror](https://github.com/siwapp/siwapp-ror) | 财务与利润 | 近期活跃, 开源许可, 有文档, 有演示/应用 | 325 | — | — | Ruby | Online Invoice Management in Ruby On Rails. |
-| 24 | [lg2de/SimpleAccounting](https://github.com/lg2de/SimpleAccounting) | 财务与利润 | 近期活跃, 开源许可 | 37 | — | — | C# | Simple accounting software focusing account overview and printable reports |
-| 25 | [munuhee/sales-and-inventory-management](https://github.com/munuhee/sales-and-inventory-management) | 财务与利润 | 近期活跃, 开源许可, 有演示/应用 | 87 | — | — | Python | Open-source sales and inventory management system in Python/Django: point of sale (POS), stock control, purchase orders, PDF invoices and receipts, billing, loyalty points and role-based staff access. Docker ready. |
-| 26 | [redstreet/beancount_reds_importers](https://github.com/redstreet/beancount_reds_importers) | 财务与利润 | 近期活跃, 开源许可 | 166 | — | — | Python | Simple ingesting tools for Beancount (plain text, double entry accounting software). More importantly, a framework to allow you to easily write your own importers. |
-| 27 | [at2software/talvis](https://github.com/at2software/talvis) | 财务与利润 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 14 | — | — | TypeScript | TALVIS combines CRM, project management, invoicing, time tracking, HR, marketing automation, uptime monitoring, and workflow automation into a single, self-hosted web application — with zero subscription fees and no paywalls. |
-| 28 | [go2ismail/BlazorExampleInvoiceManagementSoftware](https://github.com/go2ismail/BlazorExampleInvoiceManagementSoftware) | 财务与利润 | 开源许可, 适合入门, 有演示/应用 | 71 | — | — | C# | Blazor server real world example app. Fully functional invoice management software that can help you manage all your invoices and customers. Developed using Blazor framework and RDLC for invoice print out. |
-| 29 | [maziyank/nats](https://github.com/maziyank/nats) | 财务与利润 | 开源许可, 有文档 | 53 | — | — | TypeScript | NATS \| Open Source Business and Accounting Software |
-| 30 | [hamedtkd/saat-yar](https://github.com/hamedtkd/saat-yar) | 财务与利润 | 开源许可, 有文档, 适合自托管, 有演示/应用 | 36 | — | — | TypeScript | Persian-first, RTL, local-first time tracking and worklog PWA for attendance, payroll, projects, invoices, reports, and offline work management. |
+| 20 | [shyamsitaula/samarium](https://github.com/shyamsitaula/samarium) | 财务与利润 | 开源许可, 偏生产可用, 适合自托管 | 512 | — | — | Blade | Open-source business management system with ERP, POS, invoicing, and CMS features. Laravel-based, Docker-ready. Still in active development. |
+| 21 | [siwapp/siwapp-ror](https://github.com/siwapp/siwapp-ror) | 财务与利润 | 近期活跃, 开源许可, 有文档, 有演示/应用 | 325 | — | — | Ruby | Online Invoice Management in Ruby On Rails. |
+| 22 | [lg2de/SimpleAccounting](https://github.com/lg2de/SimpleAccounting) | 财务与利润 | 近期活跃, 开源许可 | 37 | — | — | C# | Simple accounting software focusing account overview and printable reports |
+| 23 | [munuhee/sales-and-inventory-management](https://github.com/munuhee/sales-and-inventory-management) | 财务与利润 | 近期活跃, 开源许可, 有演示/应用 | 87 | — | — | Python | Open-source sales and inventory management system in Python/Django: point of sale (POS), stock control, purchase orders, PDF invoices and receipts, billing, loyalty points and role-based staff access. Docker ready. |
+| 24 | [redstreet/beancount_reds_importers](https://github.com/redstreet/beancount_reds_importers) | 财务与利润 | 近期活跃, 开源许可 | 166 | — | — | Python | Simple ingesting tools for Beancount (plain text, double entry accounting software). More importantly, a framework to allow you to easily write your own importers. |
+| 25 | [at2software/talvis](https://github.com/at2software/talvis) | 财务与利润 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 14 | — | — | TypeScript | TALVIS combines CRM, project management, invoicing, time tracking, HR, marketing automation, uptime monitoring, and workflow automation into a single, self-hosted web application — with zero subscription fees and no paywalls. |
+| 26 | [go2ismail/BlazorExampleInvoiceManagementSoftware](https://github.com/go2ismail/BlazorExampleInvoiceManagementSoftware) | 财务与利润 | 开源许可, 适合入门, 有演示/应用 | 71 | — | — | C# | Blazor server real world example app. Fully functional invoice management software that can help you manage all your invoices and customers. Developed using Blazor framework and RDLC for invoice print out. |
+| 27 | [maziyank/nats](https://github.com/maziyank/nats) | 财务与利润 | 开源许可, 有文档 | 53 | — | — | TypeScript | NATS \| Open Source Business and Accounting Software |
+| 28 | [hamedtkd/saat-yar](https://github.com/hamedtkd/saat-yar) | 财务与利润 | 开源许可, 有文档, 适合自托管, 有演示/应用 | 36 | — | — | TypeScript | Persian-first, RTL, local-first time tracking and worklog PWA for attendance, payroll, projects, invoices, reports, and offline work management. |
+| 29 | [olliverc1985/azure-swa-fullstack-starter](https://github.com/olliverc1985/azure-swa-fullstack-starter) | 财务与利润 | 开源许可, 适合入门, 偏生产可用, 有演示/应用 | 33 | — | — | TypeScript | Production-ready Azure Static Web Apps template with React, Azure Functions, Cosmos DB, and full CI/CD. Includes auth, invoicing, client management, and 198 tests. |
+| 30 | [orion-ai-community/BizzAI](https://github.com/orion-ai-community/BizzAI) | 财务与利润 | 开源许可, 有文档, 有演示/应用 | 33 | — | — | JavaScript | A comprehensive, open-source POS and inventory management system built with the MERN stack. Designed to streamline operations for small businesses with features like fast billing, custom PDF invoicing, and real-time stock tracking. |
 
 ## 本分类增长项目
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [AhmadHassan-BTed/Ledgerify](https://github.com/AhmadHassan-BTed/Ledgerify) | 财务与利润 | 有文档, 研究/评测 | 4,709 | +0 | +0 | TypeScript | Shopify Excel Ledger intelligence platform with dark aesthetic, multi-sheet workbook analysis, 7 departmental dashboards, and live comparative benchmarking. |
+| 1 | [AhmadHassan-BTed/Ledgerify](https://github.com/AhmadHassan-BTed/Ledgerify) | 财务与利润 | 有文档, 研究/评测 | 4,707 | +0 | +0 | TypeScript | Shopify Excel Ledger intelligence platform with dark aesthetic, multi-sheet workbook analysis, 7 departmental dashboards, and live comparative benchmarking. |
