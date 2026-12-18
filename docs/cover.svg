@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222" width="1000" height="222">
+  <rect width="1000" height="222" rx="14" fill="#e8eeff"/>
+  <g font-family="Arial, sans-serif" fill="#17244a">
+    <text x="45" y="68" font-size="20" font-weight="bold" letter-spacing="3" fill="#233eb4">COMMERCE  /  OPEN SOURCE</text>
+    <text x="42" y="139" font-size="62" font-weight="bold" letter-spacing="-3">Awesome AI GitHub</text>
+    <text x="46" y="180" font-size="22">Shopping assistants · Store operations · Product imagery</text>
+  </g>
+  <g transform="translate(683 6)"><g stroke="#233eb4" stroke-width="2" stroke-linejoin="round">
+  <path fill="#bac9ff" stroke="none" d="M10 153l120 48 147-53-120-43z"/>
+  <path fill="white" d="M53 60l103-38 95 38-103 40z"/>
+  <path fill="#c6d3ff" d="M53 60l95 40v89l-95-41z"/>
+  <path fill="#3457db" d="M148 100l103-40v89l-103 40z"/>
+  <path fill="#ffbc53" d="M90 46l25-9 96 39v38l-25 10V85z"/>
+  <g transform="matrix(1 .42 0 1 66 88)">
+    <rect fill="white" width="56" height="40" rx="2"/>
+    <path d="M6 8h24m-24 5h15M6 20v14m4-14v14m8-14v14m8-14v14m4-14v14m10-14v14m9-14v14"/>
+    <path stroke-width="4" d="M14 20v14m8-14v14m13-14v14m10-14v14"/>
+  </g>
+  <path stroke="white" fill="none" d="M217 150l21-8m-16 1v-18l-4 7m4-7 4 4m7 10v-18l-4 7m4-7 4 4"/>
+  <path fill="none" d="M4 77l35 14M16 94l23 9m-9 8 9 4m173-77 27-10m-14 15 40-15"/>
+</g></g>
+</svg>

@@ -41,13 +41,15 @@ Awesome AI GitHub is designed for people building AI-powered commerce products, 
 
 ## Today's Best Entry Points
 
-1. [**apify/apify-mcp-server**](https://github.com/apify/apify-mcp-server) - Commerce AI Infrastructure; Fast growing, Recently active, Commerce skill, Open license; Strong recent attention: +1,018 stars over 7d and +127 over 24h in Commerce AI Infrastructure.
-2. [**tensorpass/aiconnect**](https://github.com/tensorpass/aiconnect) - Product RAG & Knowledge Search; Fast growing, Recently active, Commerce skill, Open license; Strong recent attention: +184 stars over 7d and +13 over 24h in Product RAG & Knowledge Search.
-3. [**wshobson/agents**](https://github.com/wshobson/agents) - Commerce Agents & Ops Skills; Fast growing, Recently active, Commerce skill, Open license; Strong recent attention: +0 stars over 7d and +64 over 24h in Commerce Agents & Ops Skills.
-4. [**xianyu110/ecommerce-image-skills**](https://github.com/xianyu110/ecommerce-image-skills) - A+ Content Generation; Commerce skill, Open license, Docs available; Strong recent attention: +12 stars over 7d and +4 over 24h in A+ Content Generation.
-5. [**zachshallbetter/adobe-mcp**](https://github.com/zachshallbetter/adobe-mcp) - Generative Commerce Content; Recently active, Open license, Docs available, Self-host friendly; Strong recent attention: +8 stars over 7d and +2 over 24h in Generative Commerce Content.
-6. [**linbei0/EcomGen**](https://github.com/linbei0/EcomGen) - Secondary Image & Gallery Generation; Recently active, Commerce skill, Open license, Good starting point; Strong recent attention: +6 stars over 7d and +1 over 24h in Secondary Image & Gallery Generation.
-7. [**tgoai/tgo**](https://github.com/tgoai/tgo) - Commerce LLM & Shopping Chat; Docs available, Demo or app; Strong recent attention: +5 stars over 7d and +0 over 24h in Commerce LLM & Shopping Chat.
+| Repository | Category | Stars in 24h | Stars in 7 days |
+| --- | --- | ---: | ---: |
+| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | Commerce AI Infrastructure | +127 | +1,018 |
+| [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | Product RAG & Knowledge Search | +13 | +184 |
+| [wshobson/agents](https://github.com/wshobson/agents) | Commerce Agents & Ops Skills | +64 | +0 |
+| [xianyu110/ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) | A+ Content Generation | +4 | +12 |
+| [zachshallbetter/adobe-mcp](https://github.com/zachshallbetter/adobe-mcp) | Generative Commerce Content | +2 | +8 |
+| [linbei0/EcomGen](https://github.com/linbei0/EcomGen) | Secondary Image & Gallery Generation | +1 | +6 |
+| [tgoai/tgo](https://github.com/tgoai/tgo) | Commerce LLM & Shopping Chat | +0 | +5 |
 
 ## Fast Movers To Scan
 

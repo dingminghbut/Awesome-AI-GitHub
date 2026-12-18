@@ -41,13 +41,15 @@ Awesome AI GitHub 面向做 AI + 电商的人：不用每天手动刷多个榜�
 
 ## 今天最适合入手的项目
 
-1. [**apify/apify-mcp-server**](https://github.com/apify/apify-mcp-server) - 电商 AI 基础设施; 增长快, 近期活跃, 电商技能, 开源许可; 近期关注度很高：7 日增星 +1,018，24 小时增星 +127，属于 电商 AI 基础设施 方向。
-2. [**tensorpass/aiconnect**](https://github.com/tensorpass/aiconnect) - 商品 RAG 与知识检索; 增长快, 近期活跃, 电商技能, 开源许可; 近期关注度很高：7 日增星 +184，24 小时增星 +13，属于 商品 RAG 与知识检索 方向。
-3. [**wshobson/agents**](https://github.com/wshobson/agents) - 电商智能体与运营技能; 增长快, 近期活跃, 电商技能, 开源许可; 近期关注度很高：7 日增星 +0，24 小时增星 +64，属于 电商智能体与运营技能 方向。
-4. [**xianyu110/ecommerce-image-skills**](https://github.com/xianyu110/ecommerce-image-skills) - A+ 页面生成; 电商技能, 开源许可, 有文档; 近期关注度很高：7 日增星 +12，24 小时增星 +4，属于 A+ 页面生成 方向。
-5. [**zachshallbetter/adobe-mcp**](https://github.com/zachshallbetter/adobe-mcp) - 电商生成式内容; 近期活跃, 开源许可, 有文档, 适合自托管; 近期关注度很高：7 日增星 +8，24 小时增星 +2，属于 电商生成式内容 方向。
-6. [**linbei0/EcomGen**](https://github.com/linbei0/EcomGen) - 附图与场景图生成; 近期活跃, 电商技能, 开源许可, 适合入门; 近期关注度很高：7 日增星 +6，24 小时增星 +1，属于 附图与场景图生成 方向。
-7. [**tgoai/tgo**](https://github.com/tgoai/tgo) - 电商 LLM 与导购客服; 有文档, 有演示/应用; 近期关注度很高：7 日增星 +5，24 小时增星 +0，属于 电商 LLM 与导购客服 方向。
+| 项目 | 分类 | 24 小时增星 | 7 天增星 |
+| --- | --- | ---: | ---: |
+| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 电商 AI 基础设施 | +127 | +1,018 |
+| [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | 商品 RAG 与知识检索 | +13 | +184 |
+| [wshobson/agents](https://github.com/wshobson/agents) | 电商智能体与运营技能 | +64 | +0 |
+| [xianyu110/ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) | A+ 页面生成 | +4 | +12 |
+| [zachshallbetter/adobe-mcp](https://github.com/zachshallbetter/adobe-mcp) | 电商生成式内容 | +2 | +8 |
+| [linbei0/EcomGen](https://github.com/linbei0/EcomGen) | 附图与场景图生成 | +1 | +6 |
+| [tgoai/tgo](https://github.com/tgoai/tgo) | 电商 LLM 与导购客服 | +0 | +5 |
 
 ## 值得快速扫一眼的增长项目
 

@@ -6,533 +6,87 @@
   <title>Awesome AI GitHub</title>
   <meta name="description" content="Daily updated bilingual ranking of trending AI projects on GitHub.">
   <style>
-    :root {
-      --bg: #f6f7f9;
-      --panel: #ffffff;
-      --text: #17202a;
-      --muted: #5f6c7b;
-      --line: #d9dee7;
-      --teal: #0f766e;
-      --amber: #b45309;
-      --rose: #be123c;
-      --indigo: #4338ca;
-      --shadow: 0 10px 26px rgba(23, 32, 42, 0.08);
-    }
+* { box-sizing:border-box }
+body { margin:0; color:#17244a; font:15px/1.5 "Segoe UI","Microsoft YaHei",sans-serif; --blue:#233eb4; --muted:#53617d; --line:#dee4f2; --tint:#e8eeff }
+a,button { color:inherit; text-decoration:none; cursor:pointer }
+a:hover,button:hover { color:var(--blue); text-decoration:underline }
+button,input,select { font:inherit; border:0; background:none; color:inherit }
+.shell { width:min(1136px,92%); margin:auto }
+.topbar-inner,.top-actions,.section-title,.panel-header,.project-title,.meta,.metrics,.intro,.summary,.link-row { display:flex; align-items:center; gap:16px; flex-wrap:wrap }
+.topbar-inner,.section-title,.panel-header { justify-content:space-between }
+.topbar-inner { padding:20px 0 }
+.brand { font-size:19px; letter-spacing:-.6px }
+.brand:before { content:""; display:inline-block; width:27px; height:20px; vertical-align:-3px; margin-right:9px; transform:skew(-12deg); background:repeating-linear-gradient(90deg,var(--blue) 0 4px,transparent 4px 6px,var(--blue) 6px 7px,transparent 7px 10px) }
+.top-actions,.link-row,.section-title span,#resultCount,.meta,.signal-list,.badge,.category-row { font-size:13px; color:var(--muted) }
+.top-actions button { padding:5px 8px; border-radius:5px }
+.top-actions button.active { background:var(--tint); color:var(--blue); font-weight:bold }
+#languageEn { margin-right:-14px }
+.intro { background:var(--tint); border-radius:16px; padding:24px 5%; justify-content:space-between; flex-wrap:nowrap }
+.intro svg { width:25%; max-width:265px; flex:none }
+h1,h2,p { margin:0 }
+h1 { font:700 clamp(32px,4.8vw,60px)/1.13 Arial,"Microsoft YaHei",sans-serif; letter-spacing:-.052em; margin:12px 0 }
+:lang(zh) h1 { letter-spacing:0 }
+h2 { font-size:22px; letter-spacing:-.5px }
+.intro p { max-width:560px; font-size:16px }
+.summary,.metrics,.pick b,.count { font:600 14px/1.5 Consolas,monospace; font-variant-numeric:tabular-nums }
+.summary { color:var(--blue); font-size:13px; gap:6px 18px }
+.link-row { padding:26px 0; border-top:1px solid var(--line) }
+.section-title { margin:30px 0 8px }
+.pick { display:grid; grid-template-columns:2fr 1.6fr 1fr 88px; align-items:center; gap:18px; border-top:1px solid var(--line); padding:12px 4px }
+.pick strong,.project-title a { font-weight:650; overflow-wrap:anywhere }
+.pick i { height:8px; background:#edf1fb; border-radius:2px }
+.pick i:before { content:""; display:block; height:100%; background:#3457db; width:var(--share); border-radius:2px }
+.pick b { text-align:right; color:var(--blue) }
+.pick:hover,.category-row:hover { background:#f5f8ff; text-decoration:none }
+.content-grid { margin:34px 0; display:grid; grid-template-columns:240px minmax(0,1fr); gap:42px }
+.filters { grid-column:1; grid-row:1 }
+.chips { margin-top:16px }
+.chip,.category-row { display:flex; width:100%; align-items:center; justify-content:space-between; text-align:left; padding:9px; gap:8px; border-radius:6px; font-size:14px }
+.chip.active { color:var(--blue); background:var(--tint); font-weight:600 }
+details { margin:16px 0; cursor:pointer; color:var(--muted); font-size:14px }
+.category-row:after { content:"↗" }
+.panel-header { margin-bottom:16px }
+.search,select { border:1px solid #bcc7dd; border-radius:8px; padding:10px 12px; font-size:14px }
+.search { width:min(310px,100%); padding-left:38px; background:no-repeat 12px center url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' stroke='%2353617d' fill='none' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='M11 11l6 6'/%3E%3C/svg%3E") }
+select { max-width:100%; display:none }
+.project { display:grid; grid-template-columns:32px minmax(0,1fr) auto; gap:14px; padding:22px 0; border-top:1px solid var(--line) }
+.position { font:14px/26px Consolas,monospace; color:var(--muted) }
+.project-title { gap:4px 12px }
+.project-title a { color:var(--blue); font-size:17px }
+.description { margin:6px 0 10px; font-size:14px; overflow-wrap:anywhere }
+.meta { gap:4px 12px }
+.signal-list { margin-top:4px; font-size:12px }
+.signal + .signal:before { content:" · " }
+.metrics { align-self:start; text-align:right }
+.metric span { display:block; font:12px "Segoe UI",sans-serif; color:var(--muted) }
+.gain { color:var(--blue) }
+.empty { padding:28px 0 }
+@media(max-width:940px) {
+  .content-grid { display:block }
+  .chips { display:none }
+  select { display:block; width:100%; margin-top:10px }
+  .filters h2 { display:none }
+  .top-actions { gap:12px }
+}
+@media(max-width:680px) {
+  .intro { position:relative; padding:22px 16px }
+  .intro svg { position:absolute; right:8px; top:12px; width:20% }
+  .summary { width:76%; font-size:12px; gap:2px 12px }
+  h1 { font-size:clamp(24px,7vw,34px); margin-top:24px }
+  .intro p { font-size:14px }
+  .topbar-inner,.top-actions { gap:8px; font-size:12px }
+  #languageEn { margin-right:-8px }
+  .section-title { gap:4px }
+  .pick { grid-template-columns:1fr auto; gap:2px 8px; font-size:14px }
+  .pick i { display:none }
+  .pick .badge { grid-row:2; font-size:12px }
+  .pick b { grid-column:2; grid-row:1/3 }
+  .project { grid-template-columns:24px minmax(0,1fr); gap:10px }
+
+  .metrics { grid-column:2; text-align:left; gap:24px }
+  .search { width:100% }
+}
 
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.5;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .shell {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-    }
-
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 5;
-      background: rgba(246, 247, 249, 0.92);
-      border-bottom: 1px solid var(--line);
-      backdrop-filter: blur(12px);
-    }
-
-    .topbar-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      min-height: 64px;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .brand strong {
-      font-size: 18px;
-      letter-spacing: 0;
-    }
-
-    .brand span {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .top-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-    }
-
-    .button {
-      border: 1px solid var(--line);
-      background: var(--panel);
-      color: var(--text);
-      min-height: 34px;
-      padding: 7px 11px;
-      border-radius: 8px;
-      font-size: 14px;
-      cursor: pointer;
-      white-space: nowrap;
-      line-height: 1.1;
-    }
-
-    .button.active,
-    .button:hover {
-      border-color: var(--teal);
-      color: var(--teal);
-    }
-
-    .dashboard {
-      padding: 28px 0 40px;
-    }
-
-    .intro {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: 20px;
-      align-items: end;
-      margin-bottom: 22px;
-    }
-
-    .intro h1 {
-      margin: 0;
-      font-size: 32px;
-      line-height: 1.15;
-      letter-spacing: 0;
-    }
-
-    .intro p {
-      max-width: 760px;
-      margin: 10px 0 0;
-      color: var(--muted);
-      font-size: 16px;
-    }
-
-    .link-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 8px;
-    }
-
-    .summary {
-      display: grid;
-      grid-template-columns: 1.35fr repeat(3, 1fr);
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .stat {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-      min-height: 98px;
-    }
-
-    .stat small {
-      display: block;
-      color: var(--muted);
-      font-size: 13px;
-      margin-bottom: 6px;
-    }
-
-    .stat strong {
-      font-size: 28px;
-      line-height: 1.1;
-    }
-
-    .stat p {
-      margin: 8px 0 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .filters {
-      display: grid;
-      grid-template-columns: minmax(220px, 1fr) auto;
-      gap: 12px;
-      align-items: start;
-      margin: 18px 0;
-    }
-
-    .search {
-      width: 100%;
-      min-height: 42px;
-      padding: 10px 12px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--panel);
-      color: var(--text);
-      font-size: 15px;
-    }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      justify-content: flex-end;
-    }
-
-    .chip {
-      border: 1px solid var(--line);
-      background: var(--panel);
-      color: var(--muted);
-      min-height: 34px;
-      padding: 7px 10px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 13px;
-    }
-
-    .chip.active {
-      background: #ecfdf5;
-      border-color: var(--teal);
-      color: var(--teal);
-    }
-
-    .content-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 320px;
-      gap: 16px;
-      align-items: start;
-    }
-
-    .section-title {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 12px;
-      margin: 18px 0 10px;
-    }
-
-    .section-title h2 {
-      margin: 0;
-      font-size: 18px;
-    }
-
-    .section-title span {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .pick-grid {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-
-    .pick {
-      min-height: 190px;
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 14px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .pick a {
-      font-weight: 700;
-      overflow-wrap: anywhere;
-    }
-
-    .pick p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .pick-metrics {
-      margin-top: auto;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      color: var(--teal);
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    .panel {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    .panel-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 16px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .panel-header h1,
-    .panel-header h2 {
-      margin: 0;
-      font-size: 18px;
-      letter-spacing: 0;
-    }
-
-    .panel-header span {
-      color: var(--muted);
-      font-size: 13px;
-      white-space: nowrap;
-    }
-
-    .project-list {
-      display: grid;
-      gap: 0;
-    }
-
-    .project {
-      display: grid;
-      grid-template-columns: 44px minmax(0, 1fr) auto;
-      gap: 12px;
-      padding: 14px 16px;
-      border-bottom: 1px solid var(--line);
-      align-items: start;
-    }
-
-    .project:last-child {
-      border-bottom: 0;
-    }
-
-    .avatar {
-      width: 44px;
-      height: 44px;
-      border-radius: 8px;
-      border: 1px solid var(--line);
-      background: #eef2f7;
-    }
-
-    .project-main {
-      min-width: 0;
-    }
-
-    .project-title {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .project-title a {
-      font-weight: 700;
-      overflow-wrap: anywhere;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      min-height: 22px;
-      padding: 2px 7px;
-      border-radius: 8px;
-      background: #eef2ff;
-      color: var(--indigo);
-      font-size: 12px;
-      border: 1px solid #c7d2fe;
-    }
-
-    .signal-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      margin: 7px 0 0;
-    }
-
-    .signal {
-      display: inline-flex;
-      align-items: center;
-      min-height: 21px;
-      padding: 2px 7px;
-      border-radius: 8px;
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      color: var(--teal);
-      font-size: 11px;
-      font-weight: 700;
-    }
-
-    .description {
-      margin: 6px 0 8px;
-      color: var(--muted);
-      font-size: 14px;
-      overflow-wrap: anywhere;
-    }
-
-    .meta {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .metrics {
-      display: grid;
-      grid-template-columns: repeat(3, 74px);
-      gap: 8px;
-      text-align: right;
-      font-size: 13px;
-    }
-
-    .metric strong {
-      display: block;
-      font-size: 15px;
-    }
-
-    .metric span {
-      color: var(--muted);
-    }
-
-    .metric.gain strong {
-      color: var(--teal);
-    }
-
-    .side-list {
-      display: grid;
-      gap: 10px;
-      padding: 16px;
-    }
-
-    .category-row {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 12px;
-      align-items: center;
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 10px;
-    }
-
-    .category-row:last-child {
-      border-bottom: 0;
-      padding-bottom: 0;
-    }
-
-    .category-row strong {
-      display: block;
-      font-size: 14px;
-    }
-
-    .category-row span {
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .count {
-      color: var(--amber);
-      font-weight: 700;
-    }
-
-    .empty {
-      padding: 28px 16px;
-      color: var(--muted);
-      text-align: center;
-    }
-
-    @media (max-width: 900px) {
-      .summary,
-      .content-grid,
-      .filters,
-      .intro {
-        grid-template-columns: 1fr;
-      }
-
-      .chips,
-      .link-row {
-        justify-content: flex-start;
-      }
-
-      .pick-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .project {
-        grid-template-columns: 40px minmax(0, 1fr);
-      }
-
-      .avatar {
-        width: 40px;
-        height: 40px;
-      }
-
-      .metrics {
-        grid-column: 1 / -1;
-        grid-template-columns: repeat(3, 1fr);
-        text-align: left;
-        padding-left: 52px;
-      }
-    }
-
-    @media (max-width: 560px) {
-      .shell {
-        width: min(100% - 20px, 1180px);
-      }
-
-      .topbar-inner {
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 12px 0;
-      }
-
-      .top-actions {
-        justify-content: flex-start;
-      }
-
-      .button {
-        min-height: 32px;
-        padding: 7px 9px;
-        font-size: 13px;
-      }
-
-      .summary {
-        gap: 10px;
-      }
-
-      .intro h1 {
-        font-size: 26px;
-      }
-
-      .pick-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .project {
-        padding: 12px;
-      }
-
-      .metrics {
-        padding-left: 0;
-      }
-    }
   </style>
 </head>
 <body>
@@ -543,7 +97,6 @@
     <div class="shell topbar-inner">
       <div class="brand">
         <strong>Awesome AI GitHub</strong>
-        <span data-i18n="tagline">Daily trending AI projects from GitHub</span>
       </div>
       <div class="top-actions">
         <button class="button active" id="languageEn" type="button">EN</button>
@@ -559,34 +112,28 @@
   <main class="shell dashboard">
     <section class="intro" aria-label="Introduction">
       <div>
-        <h1 data-i18n="heroTitle">Daily AI open-source radar</h1>
-        <p data-i18n="heroText">Discover fast-growing LLM, Agent, RAG, Generative AI, and AI infrastructure projects before they go mainstream.</p>
+        <div class="summary">
+          <time datetime="2026-12-17">2026-12-17</time>
+          <span>160 <span data-i18n="projects"></span></span>
+          <span>169,519 Stars</span>
+        </div>
+        <h1 data-i18n="heroTitle">Commerce AI Index</h1>
+        <p data-i18n="heroText"></p>
       </div>
-      <div class="link-row">
-        <a class="button" href="start-here.html" data-localized-link="start-here.html" data-i18n="startHere">Start Here</a>
-        <a class="button" href="https://github.com/dingminghbut/Awesome-AI-GitHub/issues/new?template=suggest-project.yml" data-i18n="suggestProject">Suggest project</a>
-        <a class="button" href="https://github.com/dingminghbut/Awesome-AI-GitHub/blob/main/data/projects.json" data-i18n="openData">Open data</a>
-      </div>
-    </section>
-
-    <section class="summary" aria-label="Summary">
-      <article class="stat">
-        <small data-i18n="updated">Updated</small>
-        <strong>Dec 17, 2026</strong>
-        <p data-i18n="ranking">Ranked by recent star growth and freshness.</p>
-      </article>
-      <article class="stat">
-        <small data-i18n="projects">Projects</small>
-        <strong>160</strong>
-      </article>
-      <article class="stat">
-        <small data-i18n="stars">Total stars</small>
-        <strong>169,519</strong>
-      </article>
-      <article class="stat">
-        <small data-i18n="growth">Top 7d growth</small>
-        <strong>+1,018</strong>
-      </article>
+      <svg aria-hidden="true" viewBox="0 0 280 212"><g stroke="#233eb4" stroke-width="2" stroke-linejoin="round">
+  <path fill="#bac9ff" stroke="none" d="M10 153l120 48 147-53-120-43z"/>
+  <path fill="white" d="M53 60l103-38 95 38-103 40z"/>
+  <path fill="#c6d3ff" d="M53 60l95 40v89l-95-41z"/>
+  <path fill="#3457db" d="M148 100l103-40v89l-103 40z"/>
+  <path fill="#ffbc53" d="M90 46l25-9 96 39v38l-25 10V85z"/>
+  <g transform="matrix(1 .42 0 1 66 88)">
+    <rect fill="white" width="56" height="40" rx="2"/>
+    <path d="M6 8h24m-24 5h15M6 20v14m4-14v14m8-14v14m8-14v14m4-14v14m10-14v14m9-14v14"/>
+    <path stroke-width="4" d="M14 20v14m8-14v14m13-14v14m10-14v14"/>
+  </g>
+  <path stroke="white" fill="none" d="M217 150l21-8m-16 1v-18l-4 7m4-7 4 4m7 10v-18l-4 7m4-7 4 4"/>
+  <path fill="none" d="M4 77l35 14M16 94l23 9m-9 8 9 4m173-77 27-10m-14 15 40-15"/>
+</g></svg>
     </section>
 
     <section aria-label="Today's picks">
@@ -597,27 +144,28 @@
       <div class="pick-grid" id="pickList"></div>
     </section>
 
-    <section class="filters" aria-label="Filters">
-      <input class="search" id="search" type="search" autocomplete="off" data-placeholder-en="Search repos, topics, language..." data-placeholder-zh="搜索仓库、主题、语言...">
-      <div class="chips" id="categoryChips"></div>
-    </section>
-
     <section class="content-grid">
+      <aside class="filters">
+        <h2 data-i18n="categories"></h2>
+        <div class="chips" id="categoryChips"></div>
+        <select id="categorySelect"></select>
+        <details>
+          <summary data-i18n="guides"></summary>
+          <div id="categoryList"></div>
+        </details>
+      </aside>
       <div class="panel">
         <div class="panel-header">
-          <h1 data-i18n="trending">Trending Now</h1>
-          <span id="resultCount"></span>
+          <h2><span data-i18n="trending"></span> <span id="resultCount" aria-live="polite"></span></h2>
+          <input class="search" id="search" type="search" autocomplete="off" data-placeholder-en="Search projects, topics, languages" data-placeholder-zh="搜索项目、主题、编程语言">
         </div>
-        <div class="project-list" id="projectList"></div>
+        <div id="projectList"></div>
       </div>
-
-      <aside class="panel">
-        <div class="panel-header">
-          <h2 data-i18n="categories">Categories</h2>
-        </div>
-        <div class="side-list" id="categoryList"></div>
-      </aside>
     </section>
+      <div class="link-row">
+        <a class="button" href="https://github.com/dingminghbut/Awesome-AI-GitHub/issues/new?template=suggest-project.yml" data-i18n="suggestProject">Suggest project</a>
+        <a class="button" href="https://github.com/dingminghbut/Awesome-AI-GitHub/blob/main/data/projects.json" data-i18n="openData">Open data</a>
+      </div>
   </main>
 
   <script>
@@ -626,60 +174,50 @@
     const projectSignals = window.__PROJECT_SIGNALS__;
     const labels = {
       en: {
-        tagline: "Daily AI open-source radar",
-        heroTitle: "Daily AI open-source radar",
-        heroText: "Discover fast-growing LLM, Agent, RAG, Generative AI, and AI infrastructure projects before they go mainstream.",
+        heroTitle: "Commerce AI Index",
+        heroText: "Find tools to create product images, answer shopper questions and automate store tasks.",
         startHere: "Start Here",
         weeklyDigest: "Weekly",
         methodology: "Methodology",
         suggestProject: "Suggest project",
         openData: "Open data",
-        updated: "Updated",
-        ranking: "Ranked by recent star growth and freshness.",
         projects: "Projects",
-        stars: "Total stars",
-        growth: "Top 7d growth",
         todaysPicks: "Today's Picks",
-        picksNote: "Algorithmic picks with category diversity",
-        trending: "Trending Now",
+        picksNote: "Stars gained in 7 days · + at the end means at least",
+        trending: "Project directory",
         categories: "Categories",
-        all: "All",
+        guides: "All category guides",
+        all: "All projects",
         results: "results",
         noResults: "No matching projects.",
         starLabel: "Stars",
-        dailyLabel: "+24h",
-        weeklyLabel: "+7d",
+        dailyLabel: "24h",
+        weeklyLabel: "7 days",
         capped: "at least",
         pushed: "Pushed",
-        pickReason: "Recent growth and activity make this worth scanning today."
       },
       zh: {
-        tagline: "每日 AI 开源雷达",
-        heroTitle: "每日 AI 开源雷达",
-        heroText: "更早发现正在快速增长的 LLM、Agent、RAG、生成式 AI 与 AI 基础设施项目。",
+        heroTitle: "电商 AI 开源目录",
+        heroText: "找一款工具，帮你做商品图、回答买家提问，或自动处理店铺日常任务。",
         startHere: "从这里开始",
         weeklyDigest: "周报",
-        methodology: "方法",
+        methodology: "排名方法",
         suggestProject: "推荐项目",
         openData: "开放数据",
-        updated: "更新时间",
-        ranking: "按近期增星与项目新鲜度排序。",
-        projects: "收录项目",
-        stars: "累计 Stars",
-        growth: "最高 7 日增星",
+        projects: "个项目",
         todaysPicks: "今日精选",
-        picksNote: "兼顾热度与分类多样性的算法精选",
-        trending: "当前热门",
-        categories: "分类",
-        all: "全部",
+        picksNote: "近 7 天增星 · 末尾的 + 表示下限",
+        trending: "项目目录",
+        categories: "按场景筛选",
+        guides: "全部分类指南",
+        all: "全部项目",
         results: "个结果",
         noResults: "没有匹配的项目。",
         starLabel: "Stars",
-        dailyLabel: "+24h",
-        weeklyLabel: "+7d",
+        dailyLabel: "24 小时",
+        weeklyLabel: "7 天",
         capped: "至少",
         pushed: "更新",
-        pickReason: "近期增长和活跃度较高，今天值得快速扫一眼。"
       }
     };
 
@@ -689,6 +227,7 @@
 
     const search = document.getElementById("search");
     const projectList = document.getElementById("projectList");
+    const categorySelect = document.getElementById("categorySelect");
     const categoryChips = document.getElementById("categoryChips");
     const categoryList = document.getElementById("categoryList");
     const pickList = document.getElementById("pickList");
@@ -702,10 +241,6 @@
 
     function categoryName(category) {
       return language === "zh" ? category.nameZh : category.nameEn;
-    }
-
-    function categoryDescription(category) {
-      return language === "zh" ? category.descriptionZh : category.descriptionEn;
     }
 
     function format(value) {
@@ -725,6 +260,8 @@
         node.textContent = t(node.dataset.i18n);
       });
       search.placeholder = language === "zh" ? search.dataset.placeholderZh : search.dataset.placeholderEn;
+      search.setAttribute("aria-label", search.placeholder);
+      categorySelect.setAttribute("aria-label", t("categories"));
       languageEn.classList.toggle("active", language === "en");
       languageZh.classList.toggle("active", language === "zh");
       updateLocalizedLinks();
@@ -736,20 +273,27 @@
 
     function renderCategoryChips() {
       const chips = [
-        { slug: "all", label: t("all") },
-        ...data.categories.map((category) => ({ slug: category.slug, label: categoryName(category) }))
+        { slug: "all", label: t("all"), count: data.projects.length },
+        ...data.categories.map((category) => ({
+          slug: category.slug,
+          label: categoryName(category),
+          count: data.projects.filter((p) => p.category === category.slug || p.categories.includes(category.slug)).length
+        })).filter((item) => item.count)
       ];
-      categoryChips.innerHTML = chips
-        .map((chip) => '<button class="chip ' + (activeCategory === chip.slug ? "active" : "") + '" type="button" data-category="' + escapeHtml(chip.slug) + '">' + escapeHtml(chip.label) + "</button>")
-        .join("");
+      categorySelect.replaceChildren(...chips.map(c => new Option(c.label + " (" + c.count + ")", c.slug)));
+      categorySelect.value = activeCategory;
+      categoryChips.innerHTML = chips.map((chip) =>
+        '<button class="chip ' + (activeCategory === chip.slug ? "active" : "") +
+        '" aria-pressed="' + (activeCategory === chip.slug) + '" type="button" data-category="' + escapeHtml(chip.slug) + '">' +
+        escapeHtml(chip.label) + '<span class="count">' + chip.count + '</span></button>'
+      ).join("");
     }
 
     function renderCategoryList() {
       categoryList.innerHTML = data.categories
         .map((category) => (
           '<a class="category-row" href="' + escapeHtml(localizedHref(category.slug + '.html')) + '">' +
-            '<div><strong>' + escapeHtml(categoryName(category)) + '</strong><span>' + escapeHtml(categoryDescription(category)) + '</span></div>' +
-            '<div class="count">' + format(category.count) + '</div>' +
+            escapeHtml(categoryName(category)) +
           '</a>'
         ))
         .join("");
@@ -779,22 +323,22 @@
       }
 
       projectList.innerHTML = projects
-        .map((project) => {
+        .map((project, index) => {
           const category = data.categories.find((item) => item.slug === project.category);
           const categoryLabel = category ? categoryName(category) : project.category;
           const signals = signalBadges(project);
           return (
             '<article class="project">' +
-              '<img class="avatar" src="' + escapeHtml(project.avatarUrl) + '" alt="" loading="lazy">' +
+              '<span class="position">' + String(index + 1).padStart(2, '0') + '</span>' +
               '<div class="project-main">' +
                 '<div class="project-title"><a href="' + escapeHtml(project.url) + '">' + escapeHtml(project.fullName) + '</a><span class="badge">' + escapeHtml(categoryLabel) + '</span></div>' +
-                signals +
                 '<p class="description">' + escapeHtml(project.description) + '</p>' +
                 '<div class="meta">' +
                   '<span>' + escapeHtml(project.language) + '</span>' +
                   '<span>' + escapeHtml(project.license) + '</span>' +
                   '<span>' + t("pushed") + ' ' + escapeHtml(project.pushedAt.slice(0, 10)) + '</span>' +
                 '</div>' +
+                signals +
               '</div>' +
               '<div class="metrics">' +
                 '<div class="metric"><strong>' + format(project.stars) + '</strong><span>' + t("starLabel") + '</span></div>' +
@@ -812,23 +356,15 @@
         .map((id) => data.projects.find((project) => project.id === id))
         .filter(Boolean);
 
-      pickList.innerHTML = projects
-        .map((project) => {
-          const category = data.categories.find((item) => item.slug === project.category);
-          const categoryLabel = category ? categoryName(category) : project.category;
-          const signals = signalBadges(project);
-          return (
-            '<article class="pick">' +
-              '<span class="badge">' + escapeHtml(categoryLabel) + '</span>' +
-              '<a href="' + escapeHtml(project.url) + '">' + escapeHtml(project.fullName) + '</a>' +
-              signals +
-              '<p>' + escapeHtml(project.description) + '</p>' +
-              '<p>' + t("pickReason") + '</p>' +
-              '<div class="pick-metrics"><span>' + growth(project.dailyStars, project.dailyStarsCapped) + ' ' + t("dailyLabel") + '</span><span>' + growth(project.weeklyStars, project.weeklyStarsCapped) + ' ' + t("weeklyLabel") + '</span></div>' +
-            '</article>'
-          );
-        })
-        .join("");
+      const max = Math.max(1, ...projects.map(p => p.weeklyStars));
+      pickList.innerHTML = projects.map(project => {
+        const category = data.categories.find(item => item.slug === project.category);
+        return '<a class="pick" href="' + escapeHtml(project.url) + '">' +
+          '<strong>' + escapeHtml(project.fullName) + '</strong>' +
+          '<span class="badge">' + escapeHtml(category ? categoryName(category) : project.category) + '</span>' +
+          '<i aria-hidden="true" style="--share:' + (100 * project.weeklyStars / max) + '%"></i>' +
+          '<b>' + growth(project.weeklyStars, project.weeklyStarsCapped) + '</b></a>';
+      }).join("");
     }
 
     function signalBadges(project) {
@@ -889,13 +425,21 @@
       renderProjects();
     });
 
+    categorySelect.addEventListener("change", () => {
+      activeCategory = categorySelect.value;
+      renderProjects();
+      renderCategoryChips();
+    });
+
     categoryChips.addEventListener("click", (event) => {
       const button = event.target.closest("[data-category]");
       if (!button) {
         return;
       }
       activeCategory = button.dataset.category;
-      render();
+      renderProjects();
+      renderCategoryChips();
+      categoryChips.querySelector(".active").focus({ preventScroll: true });
     });
 
     languageEn.addEventListener("click", () => setLanguage("en"));

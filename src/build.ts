@@ -1,3 +1,4 @@
+import { cover } from "./catalog.js";
 import { fromRoot, readProjectsData, writeText } from "./fs.js";
 import { CATEGORIES } from "./config.js";
 import {
@@ -19,6 +20,7 @@ import {
 
 async function main(): Promise<void> {
   const data = await readProjectsData();
+  await writeText(fromRoot("docs", "cover.svg"), cover);
   await writeText(fromRoot("README.md"), renderEnglishReadme(data));
   await writeText(fromRoot("README.zh-CN.md"), renderChineseReadme(data));
   await writeText(fromRoot("START_HERE.md"), renderEnglishStartHere(data));

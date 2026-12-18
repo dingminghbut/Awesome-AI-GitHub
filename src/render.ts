@@ -1,8 +1,8 @@
+import { catalogStyles, illustration } from "./catalog.js";
 import { CATEGORIES, REPOSITORY, SETTINGS } from "./config.js";
-import { formatDate, formatDateTime } from "./date.js";
+import { formatDateTime } from "./date.js";
 import {
   categoryGrowthSummary,
-  pickReason,
   projectSignals,
   projectSignalText,
   todaysPicks,
@@ -15,32 +15,13 @@ export function renderEnglishReadme(data: ProjectsFile): string {
   const topProjects = data.projects.slice(0, 30);
   const topNew = newestProjects(data.projects, data.date).slice(0, 10);
 
-  return `# Awesome AI GitHub
+  return `[![Awesome AI GitHub · Commerce AI Index](docs/cover.svg)](${REPOSITORY.pagesUrl})
 
-Daily commerce AI open-source radar: discover fast-growing shopping assistants, merchant agents, operations skills, product RAG, creative generation, and retail AI infrastructure before they go mainstream.
+Find GitHub projects for product photography, shopping assistants and store automation. Compare how many stars they gained this week.
 
-[中文](README.zh-CN.md) | [Start Here](START_HERE.md) | [Live dashboard](${REPOSITORY.pagesUrl}) | [Weekly digest](reports/weekly-digest.md) | [Methodology](METHODOLOGY.md) | [Suggest a project](https://github.com/${REPOSITORY.owner}/${REPOSITORY.name}/issues/new?template=suggest-project.yml) | [Data](data/projects.json)
+**[Browse all ${data.projects.length} projects](${REPOSITORY.pagesUrl})** · [Start Here](START_HERE.md) · [Weekly digest](reports/weekly-digest.md) · [Methodology](METHODOLOGY.md) · [Data](data/projects.json) · [中文](README.zh-CN.md)
 
-> Descriptions are kept in their original GitHub language. This repository uses bilingual navigation and labels without paid translation services.
-
-## Why This Exists
-
-AI commerce moves too fast for a static bookmark list. This repo keeps a current shortlist, tracks lightweight history, and highlights projects that help merchants, operators, and builders spot useful open-source work earlier.
-
-## Start Here
-
-- Want a quick scan? Open the [live dashboard](${REPOSITORY.pagesUrl}) and sort by the default hot ranking.
-- Looking for what changed this week? Read the [weekly digest](reports/weekly-digest.md).
-- Exploring a commerce workflow? Use the category pages on GitHub Pages or jump to the category list below.
-- Evaluating whether a repo is useful? Check the signals column for activity, docs, licensing, production readiness, and self-hosting hints.
-
-## Snapshot
-
-- Last updated: ${formatDateTime(data.generatedAt)} UTC
-- Projects tracked: ${formatNumber(data.summary.totalProjects)}
-- Total stars: ${formatNumber(data.summary.totalStars)}
-- Ranking signal: 24h/7d star growth, repository freshness, and a first-run stars fallback
-- A trailing \`+\` on growth numbers means GitHub returned at least that many recent stars.
+Updated ${formatDateTime(data.generatedAt)} UTC. A trailing + marks a lower bound.
 
 ## Today's Picks
 
@@ -48,11 +29,11 @@ ${picksList(picks, "en")}
 
 ## Trending Now
 
-${projectTable(topProjects, "en")}
+${shortTable(topProjects, "en")}
 
 ## Rising New Projects
 
-${projectTable(topNew, "en")}
+${shortTable(topNew, "en")}
 
 ## Categories
 
@@ -77,32 +58,13 @@ export function renderChineseReadme(data: ProjectsFile): string {
   const topProjects = data.projects.slice(0, 30);
   const topNew = newestProjects(data.projects, data.date).slice(0, 10);
 
-  return `# Awesome AI GitHub
+  return `[![Awesome AI GitHub · 电商开源项目索引](docs/cover.svg)](${REPOSITORY.pagesUrl}?lang=zh)
 
-每日 AI + 电商开源雷达：更早发现正在快速增长的导购客服、店铺智能体、运营技能、商品 RAG、营销素材生成与零售 AI 基础设施项目。
+从商品图制作到店铺自动化，按运营任务查找 GitHub 项目，比较最近一周的关注度。
 
-[English](README.md) | [从这里开始](START_HERE.zh-CN.md) | [在线榜单](${REPOSITORY.pagesUrl}) | [每周摘要](reports/weekly-digest.zh-CN.md) | [排名方法](METHODOLOGY.zh-CN.md) | [推荐项目](https://github.com/${REPOSITORY.owner}/${REPOSITORY.name}/issues/new?template=suggest-project.yml) | [数据文件](data/projects.json)
+**[浏览全部 ${data.projects.length} 个项目](${REPOSITORY.pagesUrl}?lang=zh)** · [从这里开始](START_HERE.zh-CN.md) · [周报](reports/weekly-digest.zh-CN.md) · [排名方法](METHODOLOGY.zh-CN.md) · [数据](data/projects.json) · [English](README.md)
 
-> 项目描述保留 GitHub 原文。本仓库使用中英双语导航、标签和说明，不依赖付费翻译服务。
-
-## 为什么做这个
-
-AI + 电商开源变化太快，静态收藏夹很容易过期。本仓库持续整理当前值得关注的项目，保留轻量历史信号，并突出正在获得关注的开源工作，帮助商家、运营者、开发者和创业者更早发现有价值的方向。
-
-## 从这里开始
-
-- 想快速浏览：打开[在线榜单](${REPOSITORY.pagesUrl})，默认就是综合热度排序。
-- 想看本周变化：阅读[每周摘要](reports/weekly-digest.zh-CN.md)。
-- 想按电商场景探索：使用 GitHub Pages 里的分类专题页，或直接看下面的分类列表。
-- 想判断项目是否值得投入时间：看“标签”列里的活跃度、文档、许可、生产可用、自托管等信号。
-
-## 今日快照
-
-- 更新时间：${formatDateTime(data.generatedAt)} UTC
-- 收录项目：${formatNumber(data.summary.totalProjects)}
-- 累计 Stars：${formatNumber(data.summary.totalStars)}
-- 排名信号：24h/7d 增星、项目新鲜度，以及首次运行时的 stars 兜底排序
-- 增星数字后面的 \`+\` 表示 GitHub 至少返回了这么多近期 stars。
+更新于 ${data.generatedAt.slice(0, 16).replace("T", " ")} UTC。数字末尾的 + 表示实际增星可能更高。
 
 ## 今日精选
 
@@ -110,11 +72,11 @@ ${picksList(picks, "zh")}
 
 ## 当前热门
 
-${projectTable(topProjects, "zh")}
+${shortTable(topProjects, "zh")}
 
 ## 新锐项目
 
-${projectTable(topNew, "zh")}
+${shortTable(topNew, "zh")}
 
 ## 分类
 
@@ -250,10 +212,6 @@ export function renderPage(data: ProjectsFile): string {
   const safeProjectSignals = JSON.stringify(
     Object.fromEntries(data.projects.map((project) => [project.id, projectSignals(project)]))
   ).replaceAll("<", "\\u003c");
-  const topWeeklyGrowthCapped = data.projects.some(
-    (project) => project.weeklyStars === data.summary.topWeeklyGrowth && project.weeklyStarsCapped
-  );
-
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -261,534 +219,7 @@ export function renderPage(data: ProjectsFile): string {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Awesome AI GitHub</title>
   <meta name="description" content="Daily updated bilingual ranking of trending AI projects on GitHub.">
-  <style>
-    :root {
-      --bg: #f6f7f9;
-      --panel: #ffffff;
-      --text: #17202a;
-      --muted: #5f6c7b;
-      --line: #d9dee7;
-      --teal: #0f766e;
-      --amber: #b45309;
-      --rose: #be123c;
-      --indigo: #4338ca;
-      --shadow: 0 10px 26px rgba(23, 32, 42, 0.08);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.5;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .shell {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-    }
-
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 5;
-      background: rgba(246, 247, 249, 0.92);
-      border-bottom: 1px solid var(--line);
-      backdrop-filter: blur(12px);
-    }
-
-    .topbar-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      min-height: 64px;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .brand strong {
-      font-size: 18px;
-      letter-spacing: 0;
-    }
-
-    .brand span {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .top-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-    }
-
-    .button {
-      border: 1px solid var(--line);
-      background: var(--panel);
-      color: var(--text);
-      min-height: 34px;
-      padding: 7px 11px;
-      border-radius: 8px;
-      font-size: 14px;
-      cursor: pointer;
-      white-space: nowrap;
-      line-height: 1.1;
-    }
-
-    .button.active,
-    .button:hover {
-      border-color: var(--teal);
-      color: var(--teal);
-    }
-
-    .dashboard {
-      padding: 28px 0 40px;
-    }
-
-    .intro {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: 20px;
-      align-items: end;
-      margin-bottom: 22px;
-    }
-
-    .intro h1 {
-      margin: 0;
-      font-size: 32px;
-      line-height: 1.15;
-      letter-spacing: 0;
-    }
-
-    .intro p {
-      max-width: 760px;
-      margin: 10px 0 0;
-      color: var(--muted);
-      font-size: 16px;
-    }
-
-    .link-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 8px;
-    }
-
-    .summary {
-      display: grid;
-      grid-template-columns: 1.35fr repeat(3, 1fr);
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .stat {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-      min-height: 98px;
-    }
-
-    .stat small {
-      display: block;
-      color: var(--muted);
-      font-size: 13px;
-      margin-bottom: 6px;
-    }
-
-    .stat strong {
-      font-size: 28px;
-      line-height: 1.1;
-    }
-
-    .stat p {
-      margin: 8px 0 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .filters {
-      display: grid;
-      grid-template-columns: minmax(220px, 1fr) auto;
-      gap: 12px;
-      align-items: start;
-      margin: 18px 0;
-    }
-
-    .search {
-      width: 100%;
-      min-height: 42px;
-      padding: 10px 12px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--panel);
-      color: var(--text);
-      font-size: 15px;
-    }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      justify-content: flex-end;
-    }
-
-    .chip {
-      border: 1px solid var(--line);
-      background: var(--panel);
-      color: var(--muted);
-      min-height: 34px;
-      padding: 7px 10px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 13px;
-    }
-
-    .chip.active {
-      background: #ecfdf5;
-      border-color: var(--teal);
-      color: var(--teal);
-    }
-
-    .content-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 320px;
-      gap: 16px;
-      align-items: start;
-    }
-
-    .section-title {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 12px;
-      margin: 18px 0 10px;
-    }
-
-    .section-title h2 {
-      margin: 0;
-      font-size: 18px;
-    }
-
-    .section-title span {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .pick-grid {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-
-    .pick {
-      min-height: 190px;
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 14px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .pick a {
-      font-weight: 700;
-      overflow-wrap: anywhere;
-    }
-
-    .pick p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .pick-metrics {
-      margin-top: auto;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      color: var(--teal);
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    .panel {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    .panel-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 16px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .panel-header h1,
-    .panel-header h2 {
-      margin: 0;
-      font-size: 18px;
-      letter-spacing: 0;
-    }
-
-    .panel-header span {
-      color: var(--muted);
-      font-size: 13px;
-      white-space: nowrap;
-    }
-
-    .project-list {
-      display: grid;
-      gap: 0;
-    }
-
-    .project {
-      display: grid;
-      grid-template-columns: 44px minmax(0, 1fr) auto;
-      gap: 12px;
-      padding: 14px 16px;
-      border-bottom: 1px solid var(--line);
-      align-items: start;
-    }
-
-    .project:last-child {
-      border-bottom: 0;
-    }
-
-    .avatar {
-      width: 44px;
-      height: 44px;
-      border-radius: 8px;
-      border: 1px solid var(--line);
-      background: #eef2f7;
-    }
-
-    .project-main {
-      min-width: 0;
-    }
-
-    .project-title {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .project-title a {
-      font-weight: 700;
-      overflow-wrap: anywhere;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      min-height: 22px;
-      padding: 2px 7px;
-      border-radius: 8px;
-      background: #eef2ff;
-      color: var(--indigo);
-      font-size: 12px;
-      border: 1px solid #c7d2fe;
-    }
-
-    .signal-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      margin: 7px 0 0;
-    }
-
-    .signal {
-      display: inline-flex;
-      align-items: center;
-      min-height: 21px;
-      padding: 2px 7px;
-      border-radius: 8px;
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      color: var(--teal);
-      font-size: 11px;
-      font-weight: 700;
-    }
-
-    .description {
-      margin: 6px 0 8px;
-      color: var(--muted);
-      font-size: 14px;
-      overflow-wrap: anywhere;
-    }
-
-    .meta {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .metrics {
-      display: grid;
-      grid-template-columns: repeat(3, 74px);
-      gap: 8px;
-      text-align: right;
-      font-size: 13px;
-    }
-
-    .metric strong {
-      display: block;
-      font-size: 15px;
-    }
-
-    .metric span {
-      color: var(--muted);
-    }
-
-    .metric.gain strong {
-      color: var(--teal);
-    }
-
-    .side-list {
-      display: grid;
-      gap: 10px;
-      padding: 16px;
-    }
-
-    .category-row {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 12px;
-      align-items: center;
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 10px;
-    }
-
-    .category-row:last-child {
-      border-bottom: 0;
-      padding-bottom: 0;
-    }
-
-    .category-row strong {
-      display: block;
-      font-size: 14px;
-    }
-
-    .category-row span {
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .count {
-      color: var(--amber);
-      font-weight: 700;
-    }
-
-    .empty {
-      padding: 28px 16px;
-      color: var(--muted);
-      text-align: center;
-    }
-
-    @media (max-width: 900px) {
-      .summary,
-      .content-grid,
-      .filters,
-      .intro {
-        grid-template-columns: 1fr;
-      }
-
-      .chips,
-      .link-row {
-        justify-content: flex-start;
-      }
-
-      .pick-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .project {
-        grid-template-columns: 40px minmax(0, 1fr);
-      }
-
-      .avatar {
-        width: 40px;
-        height: 40px;
-      }
-
-      .metrics {
-        grid-column: 1 / -1;
-        grid-template-columns: repeat(3, 1fr);
-        text-align: left;
-        padding-left: 52px;
-      }
-    }
-
-    @media (max-width: 560px) {
-      .shell {
-        width: min(100% - 20px, 1180px);
-      }
-
-      .topbar-inner {
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 12px 0;
-      }
-
-      .top-actions {
-        justify-content: flex-start;
-      }
-
-      .button {
-        min-height: 32px;
-        padding: 7px 9px;
-        font-size: 13px;
-      }
-
-      .summary {
-        gap: 10px;
-      }
-
-      .intro h1 {
-        font-size: 26px;
-      }
-
-      .pick-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .project {
-        padding: 12px;
-      }
-
-      .metrics {
-        padding-left: 0;
-      }
-    }
+  <style>${catalogStyles}
   </style>
 </head>
 <body>
@@ -799,7 +230,6 @@ export function renderPage(data: ProjectsFile): string {
     <div class="shell topbar-inner">
       <div class="brand">
         <strong>Awesome AI GitHub</strong>
-        <span data-i18n="tagline">Daily trending AI projects from GitHub</span>
       </div>
       <div class="top-actions">
         <button class="button active" id="languageEn" type="button">EN</button>
@@ -815,34 +245,15 @@ export function renderPage(data: ProjectsFile): string {
   <main class="shell dashboard">
     <section class="intro" aria-label="Introduction">
       <div>
-        <h1 data-i18n="heroTitle">Daily AI open-source radar</h1>
-        <p data-i18n="heroText">Discover fast-growing LLM, Agent, RAG, Generative AI, and AI infrastructure projects before they go mainstream.</p>
+        <div class="summary">
+          <time datetime="${data.date}">${data.date}</time>
+          <span>${formatNumber(data.summary.totalProjects)} <span data-i18n="projects"></span></span>
+          <span>${formatNumber(data.summary.totalStars)} Stars</span>
+        </div>
+        <h1 data-i18n="heroTitle">Commerce AI Index</h1>
+        <p data-i18n="heroText"></p>
       </div>
-      <div class="link-row">
-        <a class="button" href="start-here.html" data-localized-link="start-here.html" data-i18n="startHere">Start Here</a>
-        <a class="button" href="https://github.com/${REPOSITORY.owner}/${REPOSITORY.name}/issues/new?template=suggest-project.yml" data-i18n="suggestProject">Suggest project</a>
-        <a class="button" href="${REPOSITORY.url}/blob/main/data/projects.json" data-i18n="openData">Open data</a>
-      </div>
-    </section>
-
-    <section class="summary" aria-label="Summary">
-      <article class="stat">
-        <small data-i18n="updated">Updated</small>
-        <strong>${formatDate(data.date)}</strong>
-        <p data-i18n="ranking">Ranked by recent star growth and freshness.</p>
-      </article>
-      <article class="stat">
-        <small data-i18n="projects">Projects</small>
-        <strong>${formatNumber(data.summary.totalProjects)}</strong>
-      </article>
-      <article class="stat">
-        <small data-i18n="stars">Total stars</small>
-        <strong>${formatNumber(data.summary.totalStars)}</strong>
-      </article>
-      <article class="stat">
-        <small data-i18n="growth">Top 7d growth</small>
-        <strong>+${formatNumber(data.summary.topWeeklyGrowth)}${topWeeklyGrowthCapped ? "+" : ""}</strong>
-      </article>
+      ${illustration}
     </section>
 
     <section aria-label="Today's picks">
@@ -853,27 +264,28 @@ export function renderPage(data: ProjectsFile): string {
       <div class="pick-grid" id="pickList"></div>
     </section>
 
-    <section class="filters" aria-label="Filters">
-      <input class="search" id="search" type="search" autocomplete="off" data-placeholder-en="Search repos, topics, language..." data-placeholder-zh="搜索仓库、主题、语言...">
-      <div class="chips" id="categoryChips"></div>
-    </section>
-
     <section class="content-grid">
+      <aside class="filters">
+        <h2 data-i18n="categories"></h2>
+        <div class="chips" id="categoryChips"></div>
+        <select id="categorySelect"></select>
+        <details>
+          <summary data-i18n="guides"></summary>
+          <div id="categoryList"></div>
+        </details>
+      </aside>
       <div class="panel">
         <div class="panel-header">
-          <h1 data-i18n="trending">Trending Now</h1>
-          <span id="resultCount"></span>
+          <h2><span data-i18n="trending"></span> <span id="resultCount" aria-live="polite"></span></h2>
+          <input class="search" id="search" type="search" autocomplete="off" data-placeholder-en="Search projects, topics, languages" data-placeholder-zh="搜索项目、主题、编程语言">
         </div>
-        <div class="project-list" id="projectList"></div>
+        <div id="projectList"></div>
       </div>
-
-      <aside class="panel">
-        <div class="panel-header">
-          <h2 data-i18n="categories">Categories</h2>
-        </div>
-        <div class="side-list" id="categoryList"></div>
-      </aside>
     </section>
+      <div class="link-row">
+        <a class="button" href="https://github.com/${REPOSITORY.owner}/${REPOSITORY.name}/issues/new?template=suggest-project.yml" data-i18n="suggestProject">Suggest project</a>
+        <a class="button" href="${REPOSITORY.url}/blob/main/data/projects.json" data-i18n="openData">Open data</a>
+      </div>
   </main>
 
   <script>
@@ -882,60 +294,50 @@ export function renderPage(data: ProjectsFile): string {
     const projectSignals = window.__PROJECT_SIGNALS__;
     const labels = {
       en: {
-        tagline: "Daily AI open-source radar",
-        heroTitle: "Daily AI open-source radar",
-        heroText: "Discover fast-growing LLM, Agent, RAG, Generative AI, and AI infrastructure projects before they go mainstream.",
+        heroTitle: "Commerce AI Index",
+        heroText: "Find tools to create product images, answer shopper questions and automate store tasks.",
         startHere: "Start Here",
         weeklyDigest: "Weekly",
         methodology: "Methodology",
         suggestProject: "Suggest project",
         openData: "Open data",
-        updated: "Updated",
-        ranking: "Ranked by recent star growth and freshness.",
         projects: "Projects",
-        stars: "Total stars",
-        growth: "Top 7d growth",
         todaysPicks: "Today's Picks",
-        picksNote: "Algorithmic picks with category diversity",
-        trending: "Trending Now",
+        picksNote: "Stars gained in 7 days · + at the end means at least",
+        trending: "Project directory",
         categories: "Categories",
-        all: "All",
+        guides: "All category guides",
+        all: "All projects",
         results: "results",
         noResults: "No matching projects.",
         starLabel: "Stars",
-        dailyLabel: "+24h",
-        weeklyLabel: "+7d",
+        dailyLabel: "24h",
+        weeklyLabel: "7 days",
         capped: "at least",
         pushed: "Pushed",
-        pickReason: "Recent growth and activity make this worth scanning today."
       },
       zh: {
-        tagline: "每日 AI 开源雷达",
-        heroTitle: "每日 AI 开源雷达",
-        heroText: "更早发现正在快速增长的 LLM、Agent、RAG、生成式 AI 与 AI 基础设施项目。",
+        heroTitle: "电商 AI 开源目录",
+        heroText: "找一款工具，帮你做商品图、回答买家提问，或自动处理店铺日常任务。",
         startHere: "从这里开始",
         weeklyDigest: "周报",
-        methodology: "方法",
+        methodology: "排名方法",
         suggestProject: "推荐项目",
         openData: "开放数据",
-        updated: "更新时间",
-        ranking: "按近期增星与项目新鲜度排序。",
-        projects: "收录项目",
-        stars: "累计 Stars",
-        growth: "最高 7 日增星",
+        projects: "个项目",
         todaysPicks: "今日精选",
-        picksNote: "兼顾热度与分类多样性的算法精选",
-        trending: "当前热门",
-        categories: "分类",
-        all: "全部",
+        picksNote: "近 7 天增星 · 末尾的 + 表示下限",
+        trending: "项目目录",
+        categories: "按场景筛选",
+        guides: "全部分类指南",
+        all: "全部项目",
         results: "个结果",
         noResults: "没有匹配的项目。",
         starLabel: "Stars",
-        dailyLabel: "+24h",
-        weeklyLabel: "+7d",
+        dailyLabel: "24 小时",
+        weeklyLabel: "7 天",
         capped: "至少",
         pushed: "更新",
-        pickReason: "近期增长和活跃度较高，今天值得快速扫一眼。"
       }
     };
 
@@ -945,6 +347,7 @@ export function renderPage(data: ProjectsFile): string {
 
     const search = document.getElementById("search");
     const projectList = document.getElementById("projectList");
+    const categorySelect = document.getElementById("categorySelect");
     const categoryChips = document.getElementById("categoryChips");
     const categoryList = document.getElementById("categoryList");
     const pickList = document.getElementById("pickList");
@@ -958,10 +361,6 @@ export function renderPage(data: ProjectsFile): string {
 
     function categoryName(category) {
       return language === "zh" ? category.nameZh : category.nameEn;
-    }
-
-    function categoryDescription(category) {
-      return language === "zh" ? category.descriptionZh : category.descriptionEn;
     }
 
     function format(value) {
@@ -981,6 +380,8 @@ export function renderPage(data: ProjectsFile): string {
         node.textContent = t(node.dataset.i18n);
       });
       search.placeholder = language === "zh" ? search.dataset.placeholderZh : search.dataset.placeholderEn;
+      search.setAttribute("aria-label", search.placeholder);
+      categorySelect.setAttribute("aria-label", t("categories"));
       languageEn.classList.toggle("active", language === "en");
       languageZh.classList.toggle("active", language === "zh");
       updateLocalizedLinks();
@@ -992,20 +393,27 @@ export function renderPage(data: ProjectsFile): string {
 
     function renderCategoryChips() {
       const chips = [
-        { slug: "all", label: t("all") },
-        ...data.categories.map((category) => ({ slug: category.slug, label: categoryName(category) }))
+        { slug: "all", label: t("all"), count: data.projects.length },
+        ...data.categories.map((category) => ({
+          slug: category.slug,
+          label: categoryName(category),
+          count: data.projects.filter((p) => p.category === category.slug || p.categories.includes(category.slug)).length
+        })).filter((item) => item.count)
       ];
-      categoryChips.innerHTML = chips
-        .map((chip) => '<button class="chip ' + (activeCategory === chip.slug ? "active" : "") + '" type="button" data-category="' + escapeHtml(chip.slug) + '">' + escapeHtml(chip.label) + "</button>")
-        .join("");
+      categorySelect.replaceChildren(...chips.map(c => new Option(c.label + " (" + c.count + ")", c.slug)));
+      categorySelect.value = activeCategory;
+      categoryChips.innerHTML = chips.map((chip) =>
+        '<button class="chip ' + (activeCategory === chip.slug ? "active" : "") +
+        '" aria-pressed="' + (activeCategory === chip.slug) + '" type="button" data-category="' + escapeHtml(chip.slug) + '">' +
+        escapeHtml(chip.label) + '<span class="count">' + chip.count + '</span></button>'
+      ).join("");
     }
 
     function renderCategoryList() {
       categoryList.innerHTML = data.categories
         .map((category) => (
           '<a class="category-row" href="' + escapeHtml(localizedHref(category.slug + '.html')) + '">' +
-            '<div><strong>' + escapeHtml(categoryName(category)) + '</strong><span>' + escapeHtml(categoryDescription(category)) + '</span></div>' +
-            '<div class="count">' + format(category.count) + '</div>' +
+            escapeHtml(categoryName(category)) +
           '</a>'
         ))
         .join("");
@@ -1035,22 +443,22 @@ export function renderPage(data: ProjectsFile): string {
       }
 
       projectList.innerHTML = projects
-        .map((project) => {
+        .map((project, index) => {
           const category = data.categories.find((item) => item.slug === project.category);
           const categoryLabel = category ? categoryName(category) : project.category;
           const signals = signalBadges(project);
           return (
             '<article class="project">' +
-              '<img class="avatar" src="' + escapeHtml(project.avatarUrl) + '" alt="" loading="lazy">' +
+              '<span class="position">' + String(index + 1).padStart(2, '0') + '</span>' +
               '<div class="project-main">' +
                 '<div class="project-title"><a href="' + escapeHtml(project.url) + '">' + escapeHtml(project.fullName) + '</a><span class="badge">' + escapeHtml(categoryLabel) + '</span></div>' +
-                signals +
                 '<p class="description">' + escapeHtml(project.description) + '</p>' +
                 '<div class="meta">' +
                   '<span>' + escapeHtml(project.language) + '</span>' +
                   '<span>' + escapeHtml(project.license) + '</span>' +
                   '<span>' + t("pushed") + ' ' + escapeHtml(project.pushedAt.slice(0, 10)) + '</span>' +
                 '</div>' +
+                signals +
               '</div>' +
               '<div class="metrics">' +
                 '<div class="metric"><strong>' + format(project.stars) + '</strong><span>' + t("starLabel") + '</span></div>' +
@@ -1068,23 +476,15 @@ export function renderPage(data: ProjectsFile): string {
         .map((id) => data.projects.find((project) => project.id === id))
         .filter(Boolean);
 
-      pickList.innerHTML = projects
-        .map((project) => {
-          const category = data.categories.find((item) => item.slug === project.category);
-          const categoryLabel = category ? categoryName(category) : project.category;
-          const signals = signalBadges(project);
-          return (
-            '<article class="pick">' +
-              '<span class="badge">' + escapeHtml(categoryLabel) + '</span>' +
-              '<a href="' + escapeHtml(project.url) + '">' + escapeHtml(project.fullName) + '</a>' +
-              signals +
-              '<p>' + escapeHtml(project.description) + '</p>' +
-              '<p>' + t("pickReason") + '</p>' +
-              '<div class="pick-metrics"><span>' + growth(project.dailyStars, project.dailyStarsCapped) + ' ' + t("dailyLabel") + '</span><span>' + growth(project.weeklyStars, project.weeklyStarsCapped) + ' ' + t("weeklyLabel") + '</span></div>' +
-            '</article>'
-          );
-        })
-        .join("");
+      const max = Math.max(1, ...projects.map(p => p.weeklyStars));
+      pickList.innerHTML = projects.map(project => {
+        const category = data.categories.find(item => item.slug === project.category);
+        return '<a class="pick" href="' + escapeHtml(project.url) + '">' +
+          '<strong>' + escapeHtml(project.fullName) + '</strong>' +
+          '<span class="badge">' + escapeHtml(category ? categoryName(category) : project.category) + '</span>' +
+          '<i aria-hidden="true" style="--share:' + (100 * project.weeklyStars / max) + '%"></i>' +
+          '<b>' + growth(project.weeklyStars, project.weeklyStarsCapped) + '</b></a>';
+      }).join("");
     }
 
     function signalBadges(project) {
@@ -1145,13 +545,21 @@ export function renderPage(data: ProjectsFile): string {
       renderProjects();
     });
 
+    categorySelect.addEventListener("change", () => {
+      activeCategory = categorySelect.value;
+      renderProjects();
+      renderCategoryChips();
+    });
+
     categoryChips.addEventListener("click", (event) => {
       const button = event.target.closest("[data-category]");
       if (!button) {
         return;
       }
       activeCategory = button.dataset.category;
-      render();
+      renderProjects();
+      renderCategoryChips();
+      categoryChips.querySelector(".active").focus({ preventScroll: true });
     });
 
     languageEn.addEventListener("click", () => setLanguage("en"));
@@ -1416,6 +824,16 @@ ${projectTable(fastMovers, "en")}
 `;
 }
 
+function shortTable(projects: Project[], language: "en" | "zh"): string {
+  const heading = language === "zh" ? "项目 | 标签 | Stars | 7 天增星" : "Repository | Signals | Stars | Stars in 7 days";
+  const rows = projects.map((project) =>
+    "| [" + escapeMarkdown(project.fullName) + "](" + project.url + ") | " +
+    escapeMarkdown(projectSignalText(project, language)) + " | " + formatNumber(project.stars) +
+    " | " + formatGrowth(project.weeklyStars, project.weeklyStarsCapped) + " |"
+  );
+  return ["| " + heading + " |", "| --- | --- | ---: | ---: |", ...rows].join("\n");
+}
+
 function projectTable(projects: Project[], language: "en" | "zh"): string {
   const headings =
     language === "zh"
@@ -1446,15 +864,14 @@ function projectTable(projects: Project[], language: "en" | "zh"): string {
 }
 
 function picksList(projects: Project[], language: "en" | "zh"): string {
-  return projects
-    .map((project, index) => {
-      const category = CATEGORIES.find((item) => item.slug === project.category);
-      const categoryName = language === "zh" ? category?.nameZh : category?.nameEn;
-      const reason = pickReason(project, language);
-      const signals = projectSignalText(project, language);
-      return `${index + 1}. [**${escapeMarkdown(project.fullName)}**](${project.url}) - ${escapeMarkdown(categoryName ?? project.category)}; ${escapeMarkdown(signals)}; ${escapeMarkdown(reason)}`;
-    })
-    .join("\n");
+  const heading = language === "zh" ? "项目 | 分类 | 24 小时增星 | 7 天增星" : "Repository | Category | Stars in 24h | Stars in 7 days";
+  const rows = projects.map((project) => {
+    const category = CATEGORIES.find((item) => item.slug === project.category);
+    const name = language === "zh" ? category?.nameZh : category?.nameEn;
+    return "| [" + escapeMarkdown(project.fullName) + "](" + project.url + ") | " + escapeMarkdown(name ?? project.category) +
+      " | " + formatGrowth(project.dailyStars, project.dailyStarsCapped) + " | " + formatGrowth(project.weeklyStars, project.weeklyStarsCapped) + " |";
+  });
+  return ["| " + heading + " |", "| --- | --- | ---: | ---: |", ...rows].join("\n");
 }
 
 function categoryAudience(slug: string, language: "en" | "zh"): string {
@@ -1530,13 +947,13 @@ function renderArticlePage(input: {
   <style>
     body {
       margin: 0;
-      background: #f6f7f9;
-      color: #17202a;
+      background: #f3f6ff;
+      color: #17244a;
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.6;
     }
     main {
-      width: min(920px, calc(100% - 32px));
+      width: min(1120px, calc(100% - 32px));
       margin: 0 auto;
       padding: 32px 0 48px;
     }
@@ -1550,7 +967,7 @@ function renderArticlePage(input: {
     a.nav-link {
       border: 1px solid #d9dee7;
       background: #fff;
-      color: #17202a;
+      color: #17244a;
       min-height: 34px;
       padding: 7px 11px;
       border-radius: 8px;
@@ -1560,21 +977,22 @@ function renderArticlePage(input: {
       line-height: 1.1;
     }
     button.active {
-      border-color: #0f766e;
-      color: #0f766e;
+      border-color: #233eb4;
+      color: #233eb4;
     }
     article {
       background: #fff;
       border: 1px solid #d9dee7;
       border-radius: 8px;
-      padding: 24px;
+      padding: 32px;
+      border-top: 4px solid #233eb4;
       overflow-x: auto;
     }
     h1, h2 {
       line-height: 1.2;
     }
     a {
-      color: #0f766e;
+      color: #233eb4;
     }
     table {
       width: 100%;
