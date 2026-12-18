@@ -9,11 +9,9 @@ Shopping assistants, customer-service chatbots, product Q&A, review summarizatio
 - Projects tracked: 18
 - Recently active projects: 11
 - Docs or homepage signal: 15
-- Updated: Dec 17, 2026, 8:35 AM UTC
+- Updated: Dec 18, 2026, 3:13 AM UTC
 
-## Who This Helps
-
-Useful for teams building shopping assistants, customer-service copilots, product Q&A, review summarization, and prompt workflows for merchants.
+[Filter this directory](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=en&task=llm)
 
 ## Trending Now
 

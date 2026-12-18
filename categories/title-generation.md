@@ -9,11 +9,9 @@ AI tools and skills for ecommerce product titles, keyword-rich listing titles, S
 - Projects tracked: 0
 - Recently active projects: 0
 - Docs or homepage signal: 0
-- Updated: Dec 17, 2026, 8:35 AM UTC
+- Updated: Dec 18, 2026, 3:13 AM UTC
 
-## Who This Helps
-
-Useful for operators and builders generating keyword-rich marketplace titles, SEO titles, and title optimization workflows.
+[Filter this directory](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=en&task=title-generation)
 
 ## Trending Now
 

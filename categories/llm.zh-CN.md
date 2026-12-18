@@ -9,11 +9,9 @@
 - 收录项目：18
 - 近期活跃项目：11
 - 有文档或主页信号：15
-- 更新时间：Dec 17, 2026, 8:35 AM UTC
+- 更新时间：Dec 18, 2026, 3:13 AM UTC
 
-## 适合谁看
-
-适合做导购助手、客服副驾、商品问答、评价总结和商家提示词工作流的团队。
+[进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=llm)
 
 ## 当前热门
 

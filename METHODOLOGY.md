@@ -25,19 +25,25 @@ Awesome AI GitHub is a daily AI open-source radar. It is designed to help people
 
 ## Categories
 
-- **Commerce LLM & Shopping Chat** - Shopping assistants, customer-service chatbots, product Q&A, review summarization, sales scripts, and commerce prompt workflows.
-- **Commerce Agents & Ops Skills** - Agents and skill playbooks for merchant operations, listings, pricing, ads, CRM, order handling, SOPs, and multi-step commerce workflows.
-- **Product RAG & Knowledge Search** - Catalog retrieval, semantic product search, FAQ knowledge bases, vector indexing, and shopper-facing search experiences.
-- **Generative Commerce Content** - Product images, ad creatives, listing copy, short videos, virtual try-on, backgrounds, campaign assets, and operator-ready content workflows.
-- **Listing Title Generation** - AI tools and skills for ecommerce product titles, keyword-rich listing titles, SEO titles, and platform-specific title optimization.
-- **Five-Bullet Copy Generation** - AI tools and skills for Amazon five bullets, product selling points, feature-benefit copy, and concise listing bullet generation.
-- **Main Image Generation** - AI tools and skills for product hero images, marketplace main images, background cleanup, white-background shots, and conversion-focused primary visuals.
-- **Secondary Image & Gallery Generation** - AI tools and skills for product gallery images, lifestyle scenes, infographics, comparison images, detail images, and carousel assets.
-- **A+ Content Generation** - AI tools and skills for Amazon A+ content, enhanced brand content, product detail modules, brand story pages, and rich listing pages.
-- **FAQ Generation** - AI tools and skills for product FAQs, buyer Q&A, objection handling, pre-sales answers, support macros, and listing question generation.
-- **Commerce AI Infrastructure** - Serving, MLOps, data pipelines, search/recommendation infrastructure, feature stores, and platform tooling for commerce AI.
-- **Commerce Evaluation & Growth Analytics** - Recommendation evaluation, A/B testing, attribution, conversion analytics, growth operations metrics, LLM quality checks, and commerce observability.
-- **Retail Robotics & Fulfillment** - Warehouse robots, inventory automation, shelf scanning, fulfillment, delivery, and embodied AI for retail operations.
+Each project has one primary task. Agent, MCP, Skill and AI labels can overlap and are inferred from names, descriptions and topics. Raw data retains discovery tags. Daily updates prioritize reviewed tools, then fill remaining slots by relevance and activity. Video production tools do not require commerce keywords.
+
+- **Product research** - Source products, compare competitor prices and analyze customer reviews.
+- **Listings & copy** - Audit listing titles, write bullet points and publish products in bulk.
+- **Product images & A+** - Create hero photos, gallery images and A+ content.
+- **Background removal** - Isolate a product and export a transparent cutout.
+- **Virtual try-on** - Preview clothing on models in photos or video.
+- **Subtitles & dubbing** - Transcribe speech, translate captions and dub videos for new markets.
+- **Talking avatars** - Create a talking presenter from a script or voice track.
+- **Video editing** - Trim footage, remix ads, add voiceovers and subtitles.
+- **Video generation** - Turn photos and scripts into product demos, storyboards and video ads.
+- **Ads & marketing** - Plan ad campaigns, improve SEO and run email marketing.
+- **Search & shopping** - Help buyers search by image, compare prices and discover products.
+- **Customer support** - Answer FAQs, handle live chat and check return or refund policies.
+- **Sales analytics** - Review sales reports, reconcile transactions and track campaign performance.
+- **Orders & inventory** - Manage orders, synchronize ERP inventory and simulate warehouse picking.
+- **Store automation** - Connect seller accounts and automate work across marketplaces.
+- **Platforms & APIs** - Build a storefront, integrate payments and connect APIs and data sources.
+- **Other resources** - General resources and projects without a clear store use case. Check the repository before use.
 
 ## Data Files
 

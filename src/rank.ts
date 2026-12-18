@@ -1,3 +1,4 @@
+import { trackedRepos } from "./workflows.js";
 import { CATEGORIES, COMMERCE_PLATFORM_KEYWORDS } from "./config.js";
 import { daysBetweenUtc } from "./date.js";
 import type { GitHubSearchItem, Project, RecentStarCount, Snapshot } from "./types.js";
@@ -12,11 +13,10 @@ export function addCandidate(candidates: Map<number, Candidate>, item: GitHubSea
     return;
   }
 
-  if (!isCommerceRelevant(item)) {
-    return;
-  }
-
-  if (!isAiOrSkillRelevant(item)) {
+  const media = /视频生成|视频剪辑|混剪|数字人|字幕翻译|视频翻译|图生视频|video generat|video edit|text to video|image to video|digital human|video dubbing|video translat|virtual try on|background remov/i.test(
+    [item.name, item.description, ...(item.topics ?? [])].join(" ").replace(/[-_]/g, " ")
+  );
+  if (!trackedRepos.has(item.full_name.toLowerCase()) && !media && !(isCommerceRelevant(item) && isAiOrSkillRelevant(item))) {
     return;
   }
 
@@ -86,6 +86,8 @@ export function applyDeltas(projects: Project[], snapshots: Snapshot[], today: s
       const weekly = deltaFrom(project, weeklyStars);
       return {
         ...project,
+        dailyMissing: !dailyStars.has(project.id),
+        weeklyMissing: !weeklyStars.has(project.id),
         dailyStars: daily,
         weeklyStars: weekly,
         dailyStarsCapped: false,
@@ -107,6 +109,8 @@ export function applyRecentStarCounts(projects: Project[], recentStars: Map<stri
 
       return {
         ...project,
+        dailyMissing: false,
+        weeklyMissing: false,
         dailyStars: recent.dailyStars,
         weeklyStars: recent.weeklyStars,
         dailyStarsCapped: recent.dailyStarsCapped,
@@ -193,7 +197,8 @@ function isCommerceRelevant(item: GitHubSearchItem): boolean {
     .toLowerCase();
 
   const relevanceKeywords = [
-    ...COMMERCE_PLATFORM_KEYWORDS,
+    ...COMMERCE_PLATFORM_KEYWORDS.filter(word => word !== "medusa"),
+    "带货", "商品视频", "广告视频", "电商视频", "product video", "video ad", "video ads", "product demos", "直播切片",
     "ecommerce",
     "e-commerce",
     "commerce",
@@ -265,7 +270,7 @@ function isCommerceRelevant(item: GitHubSearchItem): boolean {
     "转化"
   ] as const;
 
-  return relevanceKeywords.some((keyword) => text.includes(keyword.toLowerCase()));
+  return relevanceKeywords.some((keyword) => includesScopedKeyword(text, keyword));
 }
 
 function isAiOrSkillRelevant(item: GitHubSearchItem): boolean {
@@ -328,7 +333,7 @@ function isAiOrSkillRelevant(item: GitHubSearchItem): boolean {
     "自动化",
     "生成",
     "技能",
-    "运营"
+    "运营", "智能剪辑", "混剪", "图生视频"
   ] as const;
 
   return aiOrSkillKeywords.some((keyword) => includesScopedKeyword(text, keyword));

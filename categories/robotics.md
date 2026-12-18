@@ -9,11 +9,9 @@ Warehouse robots, inventory automation, shelf scanning, fulfillment, delivery, a
 - Projects tracked: 4
 - Recently active projects: 3
 - Docs or homepage signal: 2
-- Updated: Dec 17, 2026, 8:35 AM UTC
+- Updated: Dec 18, 2026, 3:13 AM UTC
 
-## Who This Helps
-
-Useful for builders following warehouse automation, shelf scanning, inventory systems, fulfillment, delivery, and embodied AI in retail operations.
+[Filter this directory](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=en&task=robotics)
 
 ## Trending Now
 

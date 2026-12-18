@@ -9,11 +9,9 @@
 - 收录项目：0
 - 近期活跃项目：0
 - 有文档或主页信号：0
-- 更新时间：Dec 17, 2026, 8:35 AM UTC
+- 更新时间：Dec 18, 2026, 3:13 AM UTC
 
-## 适合谁看
-
-适合生成商品 FAQ、买家问答、异议处理、售前回答、客服话术和详情页问题的团队。
+[进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=faq-generation)
 
 ## 当前热门
 

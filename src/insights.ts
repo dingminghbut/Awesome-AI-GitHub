@@ -12,7 +12,7 @@ export type ProjectSignal = {
 export function todaysPicks(projects: Project[], count = 5): Project[] {
   const selected: Project[] = [];
   const usedCategories = new Set<string>();
-  const sorted = [...projects].sort((a, b) => insightScore(b) - insightScore(a) || b.stars - a.stars);
+  const sorted = projects.filter(p => p.category !== "other").sort((a, b) => insightScore(b) - insightScore(a) || b.stars - a.stars);
 
   for (const project of sorted) {
     if (selected.length >= count) {
@@ -38,7 +38,7 @@ export function todaysPicks(projects: Project[], count = 5): Project[] {
 }
 
 export function weeklyDigestProjects(projects: Project[], count = 20): Project[] {
-  return [...projects]
+  return projects.filter(p => !p.weeklyMissing)
     .sort((a, b) => b.weeklyStars - a.weeklyStars || b.dailyStars - a.dailyStars || b.hotScore - a.hotScore || b.stars - a.stars)
     .slice(0, count);
 }
@@ -53,7 +53,7 @@ export function categoryGrowthSummary(data: ProjectsFile): Array<{
 }> {
   return data.categories
     .map((category) => {
-      const projects = data.projects.filter((project) => project.category === category.slug);
+      const projects = data.projects.filter((project) => project.category === category.slug && !project.weeklyMissing);
       return {
         slug: category.slug,
         nameEn: category.nameEn,
@@ -63,6 +63,7 @@ export function categoryGrowthSummary(data: ProjectsFile): Array<{
         dailyStars: projects.reduce((sum, project) => sum + project.dailyStars, 0)
       };
     })
+    .filter(category => category.count > 0)
     .sort((a, b) => b.weeklyStars - a.weeklyStars || b.dailyStars - a.dailyStars || b.count - a.count);
 }
 

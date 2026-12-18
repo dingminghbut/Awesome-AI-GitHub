@@ -9,11 +9,9 @@ AI tools and skills for product FAQs, buyer Q&A, objection handling, pre-sales a
 - Projects tracked: 0
 - Recently active projects: 0
 - Docs or homepage signal: 0
-- Updated: Dec 17, 2026, 8:35 AM UTC
+- Updated: Dec 18, 2026, 3:13 AM UTC
 
-## Who This Helps
-
-Useful for teams generating product FAQs, buyer Q&A, objection handling, pre-sales answers, support macros, and listing questions.
+[Filter this directory](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=en&task=faq-generation)
 
 ## Trending Now
 

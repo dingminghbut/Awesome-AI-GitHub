@@ -65,7 +65,8 @@ export class GitHubClient {
         const repository = data[state.alias] as GraphQlStargazerRepository | null | undefined;
         state.pages += 1;
 
-        if (!repository) {
+        if (!repository || (state.pages === 1 && !repository.stargazers.edges.length)) {
+          state.failed = true;
           state.done = true;
           continue;
         }

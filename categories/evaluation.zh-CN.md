@@ -9,11 +9,9 @@
 - 收录项目：0
 - 近期活跃项目：0
 - 有文档或主页信号：0
-- 更新时间：Dec 17, 2026, 8:35 AM UTC
+- 更新时间：Dec 18, 2026, 3:13 AM UTC
 
-## 适合谁看
-
-适合增长、数据和工程团队衡量推荐质量、排序、转化、归因、LLM 表现和可观测性。
+[进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=evaluation)
 
 ## 当前热门
 

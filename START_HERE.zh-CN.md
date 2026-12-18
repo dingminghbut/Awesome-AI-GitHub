@@ -6,19 +6,23 @@ Awesome AI GitHub 面向做 AI + 电商的人：不用每天手动刷多个榜�
 
 ## 按你的目标进入
 
-- 做导购助手、客服对话或商品问答：先看[电商 LLM 与导购客服](https://dingminghbut.github.io/Awesome-AI-GitHub/llm.html)。
-- 做店铺运营、运营技能、上架、定价、投放、SOP 或 CRM 自动化：先看[电商智能体与运营技能](https://dingminghbut.github.io/Awesome-AI-GitHub/agents.html)。
-- 做商品目录搜索、FAQ 或知识库检索：先看[商品 RAG 与知识检索](https://dingminghbut.github.io/Awesome-AI-GitHub/rag.html)。
-- 做商品图、广告素材、短视频或详情文案：先看[电商生成式内容](https://dingminghbut.github.io/Awesome-AI-GitHub/generative-ai.html)。
-- 做商品标题、关键词标题或标题优化：先看[标题生成](https://dingminghbut.github.io/Awesome-AI-GitHub/title-generation.html)。
-- 做 Amazon 五点、商品卖点或利益点文案：先看[五点描述生成](https://dingminghbut.github.io/Awesome-AI-GitHub/bullet-points.html)。
-- 做平台主图、首图、白底图或转化首图：先看[主图生成](https://dingminghbut.github.io/Awesome-AI-GitHub/main-image.html)。
-- 做附图、场景图、信息图、对比图或轮播图：先看[附图与场景图生成](https://dingminghbut.github.io/Awesome-AI-GitHub/secondary-images.html)。
-- 做 Amazon A+、品牌增强内容或富内容详情页：先看[A+ 页面生成](https://dingminghbut.github.io/Awesome-AI-GitHub/a-plus.html)。
-- 做商品 FAQ、买家问答、异议处理或客服话术：先看[FAQ 生成](https://dingminghbut.github.io/Awesome-AI-GitHub/faq-generation.html)。
-- 做推荐/搜索基础设施、模型服务或数据管线：先看[电商 AI 基础设施](https://dingminghbut.github.io/Awesome-AI-GitHub/ai-infra.html)。
-- 关注推荐质量、转化、归因或 LLM 表现：先看[电商评测与增长分析](https://dingminghbut.github.io/Awesome-AI-GitHub/evaluation.html)。
-- 探索仓储、库存、货架识别、配送或零售机器人：先看[零售机器人与履约自动化](https://dingminghbut.github.io/Awesome-AI-GitHub/robotics.html)。
+- [选品与竞品分析](https://dingminghbut.github.io/Awesome-AI-GitHub/research.html?lang=zh) · 查找货源、比较竞品价格、从买家评论中提炼需求。
+- [商品文案与上架](https://dingminghbut.github.io/Awesome-AI-GitHub/listing.html?lang=zh) · 优化 Listing 标题、五点描述和卖点，批量发布商品。
+- [商品图与 A+ 详情页](https://dingminghbut.github.io/Awesome-AI-GitHub/images.html?lang=zh) · 制作白底主图、附图、场景图和 A+ 页面。
+- [抠图与去背景](https://dingminghbut.github.io/Awesome-AI-GitHub/background.html?lang=zh) · 从原图中分离商品，去除背景并导出透明素材。
+- [虚拟试穿](https://dingminghbut.github.io/Awesome-AI-GitHub/tryon.html?lang=zh) · 用服装图和模特照预览试穿效果。
+- [字幕翻译与配音](https://dingminghbut.github.io/Awesome-AI-GitHub/localize.html?lang=zh) · 转写语音、翻译字幕，为不同市场制作配音版本。
+- [数字人口播](https://dingminghbut.github.io/Awesome-AI-GitHub/avatar.html?lang=zh) · 让数字人根据文案或音频讲解产品。
+- [视频剪辑](https://dingminghbut.github.io/Awesome-AI-GitHub/editing.html?lang=zh) · 剪切已有素材、混剪广告、添加配音和字幕。
+- [视频生成](https://dingminghbut.github.io/Awesome-AI-GitHub/video.html?lang=zh) · 从商品图或脚本生成带货视频、演示片和广告分镜。
+- [广告与引流](https://dingminghbut.github.io/Awesome-AI-GitHub/growth.html?lang=zh) · 规划广告投放、SEO 搜索优化和邮件营销。
+- [站内搜索与导购](https://dingminghbut.github.io/Awesome-AI-GitHub/shopping.html?lang=zh) · 让买家以图搜图、查找商品、比较价格和获取推荐。
+- [客服与售后](https://dingminghbut.github.io/Awesome-AI-GitHub/service.html?lang=zh) · 搭建客服机器人、回答常见问题、核对退换货和退款政策。
+- [销售与经营分析](https://dingminghbut.github.io/Awesome-AI-GitHub/analytics.html?lang=zh) · 分析销售报表、核对账目、跟踪营销效果。
+- [订单、库存与仓储](https://dingminghbut.github.io/Awesome-AI-GitHub/fulfillment.html?lang=zh) · 管理跨境订单、同步 ERP 库存、模拟仓库拣货。
+- [店铺运营与自动化](https://dingminghbut.github.io/Awesome-AI-GitHub/operations.html?lang=zh) · 连接店铺后台，自动处理跨平台运营任务。
+- [建站与平台集成](https://dingminghbut.github.io/Awesome-AI-GitHub/platform.html?lang=zh) · 搭建独立站，接入支付、数据采集和平台 API。
+- [其他工具与资料](https://dingminghbut.github.io/Awesome-AI-GitHub/other.html?lang=zh) · 通用工具或用途尚不明确的项目，使用前请核对仓库说明。
 
 ## 怎么看标签
 
@@ -43,25 +47,25 @@ Awesome AI GitHub 面向做 AI + 电商的人：不用每天手动刷多个榜�
 
 | 项目 | 分类 | 24 小时增星 | 7 天增星 |
 | --- | --- | ---: | ---: |
-| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 电商 AI 基础设施 | +127 | +1,018 |
-| [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | 商品 RAG 与知识检索 | +13 | +184 |
-| [wshobson/agents](https://github.com/wshobson/agents) | 电商智能体与运营技能 | +64 | +0 |
-| [xianyu110/ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) | A+ 页面生成 | +4 | +12 |
-| [zachshallbetter/adobe-mcp](https://github.com/zachshallbetter/adobe-mcp) | 电商生成式内容 | +2 | +8 |
-| [linbei0/EcomGen](https://github.com/linbei0/EcomGen) | 附图与场景图生成 | +1 | +6 |
-| [tgoai/tgo](https://github.com/tgoai/tgo) | 电商 LLM 与导购客服 | +0 | +5 |
+| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 建站与平台集成 | +127 | +1,018 |
+| [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | 站内搜索与导购 | +13 | +184 |
+| [feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | 商品文案与上架 | +8 | +68 |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 视频生成 | +5 | +63 |
+| [heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) | 店铺运营与自动化 | +9 | +44 |
+| [Gingiris-1031/gingiris-skills](https://github.com/Gingiris-1031/gingiris-skills) | 广告与引流 | +14 | +14 |
+| [Jakeschincariol/ecom-skill](https://github.com/Jakeschincariol/ecom-skill) | 选品与竞品分析 | +4 | +17 |
 
 ## 值得快速扫一眼的增长项目
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 电商 AI 基础设施 | 增长快, 近期活跃, 电商技能, 开源许可 | 21,228 | +127 | +1,018 | TypeScript | The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store. |
-| 2 | [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | 商品 RAG 与知识检索 | 增长快, 近期活跃, 电商技能, 开源许可 | 302 | +13 | +184 | TypeScript | AI Connect, TensorPass's open source SDK, runs a site's AI chat, a search bar that answers or an AI mode on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account. Visitors connect with the AI Wallet extension or the TensorPass app for iPhone and iPad. The SDK works with React, Web Components, MCP and OpenAI, Anthropic and Vercel AI SDKs. |
-| 3 | [feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | 电商智能体与运营技能 | 近期活跃, 电商技能, 开源许可, 适合自托管 | 1,793 | +8 | +68 | Python | 电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts. |
-| 4 | [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 电商智能体与运营技能 | 近期活跃, 电商技能, 开源许可, 有文档 | 1,699 | +5 | +63 | TypeScript | ClipForge（原『带货剪手』/ daihuo-jianshou）：开源 AI 带货短视频神器——上传一张商品图，AI 自动提炼卖点 + 写种草脚本 + 锁定商品原图不变形 + 配画面/配音/字幕，一键产出抖音小店 / 快手 / 小红书 / TikTok Shop 卖货短视频。0 成本批量出片、开源无水印、本地自部署。也支持一句话主题成片。Open-source AI e-commerce/UGC short-video generator. |
-| 5 | [filtalgo/Filtmall-Shopping-Skill](https://github.com/filtalgo/Filtmall-Shopping-Skill) | 电商智能体与运营技能 | 近期活跃, 电商技能, 开源许可, 有文档 | 912 | +9 | +61 | Python | Agent-native shopping for extreme value: verifiable same-product price evidence, checkout, orders, delivery, and after-sales. |
-| 6 | [nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) | 电商智能体与运营技能 | 近期活跃, 电商技能, 开源许可, 研究/评测 | 1,721 | +7 | +49 | Python | E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms. |
-| 7 | [heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) | 电商智能体与运营技能 | 电商技能, 开源许可, 偏生产可用 | 1,630 | +9 | +44 | Python | AI 跨境电商运营智能体工具箱 · 把运营 SOP 拆成 7 个可复用的 AI Agent 工作流，含 Prompt、模板与真实案例 |
-| 8 | [lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide](https://github.com/lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide) | 电商智能体与运营技能 | 近期活跃, 电商技能, 有文档, 有演示/应用 | 77 | +2 | +38 | Unknown | 第 6 届《财富》Brainstorm AI 峰会在旧金山举行，多位科技 CEO 预测下一购物季绝大多数消费者将使用 AI 智能体比价下单——深度解析跨境电商卖家与数字营销团队怎么用 CoreGold 虚拟卡 抢占智能体流量与海外投流先机。 |
-| 9 | [zarockfat/zgg-find-ecommerce-skills](https://github.com/zarockfat/zgg-find-ecommerce-skills) | 电商智能体与运营技能 | 近期活跃, 电商技能, 开源许可 | 293 | +5 | +31 | HTML | 张滚滚的电商 AI Skill 导航：按平台与需求发现开源技能，包含中文目录、可安装导航 Skill 和可视化网页。 |
-| 10 | [Clipcat-ai/clipcat-skill](https://github.com/Clipcat-ai/clipcat-skill) | 电商智能体与运营技能 | 电商技能, 有文档 | 675 | +1 | +25 | Unknown | AI TikTok Video Generator for Shop Sellers - find viral inspiration, replicate winning videos and publish to TikTok. \| Codex, ChatGPT, Claude Code, OpenClaw |
+| 1 | [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 建站与平台集成 | 增长快, 近期活跃, 电商技能, 开源许可 | 21,228 | +127 | +1,018 | TypeScript | The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store. |
+| 2 | [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect) | 站内搜索与导购 | 增长快, 近期活跃, 电商技能, 开源许可 | 302 | +13 | +184 | TypeScript | AI Connect, TensorPass's open source SDK, runs a site's AI chat, a search bar that answers or an AI mode on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account. Visitors connect with the AI Wallet extension or the TensorPass app for iPhone and iPad. The SDK works with React, Web Components, MCP and OpenAI, Anthropic and Vercel AI SDKs. |
+| 3 | [feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | 商品文案与上架 | 近期活跃, 电商技能, 开源许可, 适合自托管 | 1,793 | +8 | +68 | Python | 电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts. |
+| 4 | [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 视频生成 | 近期活跃, 电商技能, 开源许可, 有文档 | 1,699 | +5 | +63 | TypeScript | ClipForge（原『带货剪手』/ daihuo-jianshou）：开源 AI 带货短视频神器——上传一张商品图，AI 自动提炼卖点 + 写种草脚本 + 锁定商品原图不变形 + 配画面/配音/字幕，一键产出抖音小店 / 快手 / 小红书 / TikTok Shop 卖货短视频。0 成本批量出片、开源无水印、本地自部署。也支持一句话主题成片。Open-source AI e-commerce/UGC short-video generator. |
+| 5 | [filtalgo/Filtmall-Shopping-Skill](https://github.com/filtalgo/Filtmall-Shopping-Skill) | 站内搜索与导购 | 近期活跃, 电商技能, 开源许可, 有文档 | 912 | +9 | +61 | Python | Agent-native shopping for extreme value: verifiable same-product price evidence, checkout, orders, delivery, and after-sales. |
+| 6 | [nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) | 店铺运营与自动化 | 近期活跃, 电商技能, 开源许可, 研究/评测 | 1,721 | +7 | +49 | Python | E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms. |
+| 7 | [heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) | 店铺运营与自动化 | 电商技能, 开源许可, 偏生产可用 | 1,630 | +9 | +44 | Python | AI 跨境电商运营智能体工具箱 · 把运营 SOP 拆成 7 个可复用的 AI Agent 工作流，含 Prompt、模板与真实案例 |
+| 8 | [lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide](https://github.com/lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide) | 其他工具与资料 | 近期活跃, 电商技能, 有文档, 有演示/应用 | 77 | +2 | +38 | Unknown | 第 6 届《财富》Brainstorm AI 峰会在旧金山举行，多位科技 CEO 预测下一购物季绝大多数消费者将使用 AI 智能体比价下单——深度解析跨境电商卖家与数字营销团队怎么用 CoreGold 虚拟卡 抢占智能体流量与海外投流先机。 |
+| 9 | [zarockfat/zgg-find-ecommerce-skills](https://github.com/zarockfat/zgg-find-ecommerce-skills) | 店铺运营与自动化 | 近期活跃, 电商技能, 开源许可 | 293 | +5 | +31 | HTML | 张滚滚的电商 AI Skill 导航：按平台与需求发现开源技能，包含中文目录、可安装导航 Skill 和可视化网页。 |
+| 10 | [Clipcat-ai/clipcat-skill](https://github.com/Clipcat-ai/clipcat-skill) | 视频生成 | 电商技能, 有文档 | 675 | +1 | +25 | Unknown | AI TikTok Video Generator for Shop Sellers - find viral inspiration, replicate winning videos and publish to TikTok. \| Codex, ChatGPT, Claude Code, OpenClaw |

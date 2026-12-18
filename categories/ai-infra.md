@@ -9,11 +9,9 @@ Serving, MLOps, data pipelines, search/recommendation infrastructure, feature st
 - Projects tracked: 8
 - Recently active projects: 6
 - Docs or homepage signal: 6
-- Updated: Dec 17, 2026, 8:35 AM UTC
+- Updated: Dec 18, 2026, 3:13 AM UTC
 
-## Who This Helps
-
-Useful for people deploying commerce AI, recommendation/search infrastructure, model serving, MLOps, feature stores, and data pipelines.
+[Filter this directory](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=en&task=ai-infra)
 
 ## Trending Now
 

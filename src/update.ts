@@ -1,3 +1,4 @@
+import { trackedRepos, workflowFor } from "./workflows.js";
 import { CATEGORIES, SETTINGS, buildSearchJobs } from "./config.js";
 import { daysAgoUtc, todayUtc } from "./date.js";
 import { fetchOfficialDiscoverySeeds } from "./discovery.js";
@@ -21,6 +22,7 @@ const officialDiscoveryEnabled = process.env.OFFICIAL_DISCOVERY !== "false";
 type CandidateMap = Map<number, { item: GitHubSearchItem; matchedCategories: Set<string> }>;
 
 const OFFICIAL_DISCOVERY_SCOPE_KEYWORDS = [
+  "mcp",
   "ai",
   "artificial intelligence",
   "machine learning",
@@ -90,8 +92,25 @@ async function main(): Promise<void> {
     console.log("Official discovery sources disabled by OFFICIAL_DISCOVERY=false.");
   }
 
+  // Retain reviewed tools even if search rankings change or their descriptions omit commerce terms.
+  if (token) {
+    const found = new Set([...candidates.values()].map(c => c.item.full_name.toLowerCase()));
+    for (const repo of trackedRepos) {
+      if (found.has(repo)) continue;
+      try {
+        const item = await client.getRepository(repo);
+        if (item.full_name.toLowerCase() === repo) addCandidate(candidates, item);
+      } catch {
+        console.warn("Could not refresh " + repo);
+      }
+    }
+  }
   const snapshots = await readSnapshots();
-  let projects = applyDeltas(toProjects(candidates.values(), generatedAt), snapshots, today).slice(0, SETTINGS.maxProjects);
+  const ranked = applyDeltas(toProjects(candidates.values(), generatedAt), snapshots, today);
+  const priority = new Map(ranked.map(p => [p.id, trackedRepos.has(p.fullName.toLowerCase()) ? 2 : workflowFor(p) === "other" ? 0 : 1]));
+  const selected = new Set([...ranked].sort((a,b) => priority.get(b.id)! - priority.get(a.id)!)
+    .slice(0, SETTINGS.maxProjects).map(p => p.id));
+  let projects = ranked.filter(p => selected.has(p.id));
   if (token) {
     try {
       console.log(`Fetching recent stargazers for ${projects.length} repositories.`);

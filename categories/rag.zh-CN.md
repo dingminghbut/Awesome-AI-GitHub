@@ -9,11 +9,9 @@
 - 收录项目：10
 - 近期活跃项目：9
 - 有文档或主页信号：4
-- 更新时间：Dec 17, 2026, 8:35 AM UTC
+- 更新时间：Dec 18, 2026, 3:13 AM UTC
 
-## 适合谁看
-
-适合构建商品目录搜索、FAQ 助手、语义检索、向量索引和面向消费者或运营人员的知识系统。
+[进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=rag)
 
 ## 当前热门
 

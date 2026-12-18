@@ -1,3 +1,4 @@
+import { catalogCategories, sections, formatsFor } from "./workflows.js";
 import { catalogStyles, illustration } from "./catalog.js";
 import { CATEGORIES, REPOSITORY, SETTINGS } from "./config.js";
 import { formatDateTime } from "./date.js";
@@ -12,16 +13,16 @@ import type { Project, ProjectsFile } from "./types.js";
 
 export function renderEnglishReadme(data: ProjectsFile): string {
   const picks = todaysPicks(data.projects);
-  const topProjects = data.projects.slice(0, 30);
+  const topProjects = data.projects.filter(p => p.category !== "other").slice(0, 30);
   const topNew = newestProjects(data.projects, data.date).slice(0, 10);
 
-  return `[![Awesome AI GitHub · Commerce AI Index](docs/cover.svg)](${REPOSITORY.pagesUrl})
+  return `[![Awesome AI GitHub · Commerce AI Tools](docs/cover.svg)](${REPOSITORY.pagesUrl})
 
-Find GitHub projects for product photography, shopping assistants and store automation. Compare how many stars they gained this week.
+Explore tools for sourcing, listings, product photography, video production and store operations. Filter by Agent, MCP, Skill or AI.
 
 **[Browse all ${data.projects.length} projects](${REPOSITORY.pagesUrl})** · [Start Here](START_HERE.md) · [Weekly digest](reports/weekly-digest.md) · [Methodology](METHODOLOGY.md) · [Data](data/projects.json) · [中文](README.zh-CN.md)
 
-Updated ${formatDateTime(data.generatedAt)} UTC. A trailing + marks a lower bound.
+Updated ${formatDateTime(data.generatedAt)} UTC. A trailing + marks a lower bound. A dash means data is unavailable.
 
 ## Today's Picks
 
@@ -55,16 +56,16 @@ Know a useful AI project that should be tracked? [Suggest it here](https://githu
 
 export function renderChineseReadme(data: ProjectsFile): string {
   const picks = todaysPicks(data.projects);
-  const topProjects = data.projects.slice(0, 30);
+  const topProjects = data.projects.filter(p => p.category !== "other").slice(0, 30);
   const topNew = newestProjects(data.projects, data.date).slice(0, 10);
 
   return `[![Awesome AI GitHub · 电商开源项目索引](docs/cover.svg)](${REPOSITORY.pagesUrl}?lang=zh)
 
-从商品图制作到店铺自动化，按运营任务查找 GitHub 项目，比较最近一周的关注度。
+按选品、上架、商品图、视频制作和店铺运营等任务查找项目，可叠加 Agent、MCP、Skill 或 AI 筛选。
 
 **[浏览全部 ${data.projects.length} 个项目](${REPOSITORY.pagesUrl}?lang=zh)** · [从这里开始](START_HERE.zh-CN.md) · [周报](reports/weekly-digest.zh-CN.md) · [排名方法](METHODOLOGY.zh-CN.md) · [数据](data/projects.json) · [English](README.md)
 
-更新于 ${data.generatedAt.slice(0, 16).replace("T", " ")} UTC。数字末尾的 + 表示实际增星可能更高。
+更新于 ${data.generatedAt.slice(0, 16).replace("T", " ")} UTC。数字末尾的 + 表示实际增星可能更高，— 表示暂无数据。
 
 ## 今日精选
 
@@ -108,19 +109,7 @@ Awesome AI GitHub is designed for people building AI-powered commerce products, 
 
 ## Choose Your Path
 
-- Building shopping assistants, customer-service chat, or product Q&A: start with [Commerce LLM & Shopping Chat](${REPOSITORY.pagesUrl}llm.html).
-- Automating merchant operations, skills, listings, pricing, ads, SOPs, or CRM: start with [Commerce Agents & Ops Skills](${REPOSITORY.pagesUrl}agents.html).
-- Building catalog search, FAQ, or product knowledge retrieval: start with [Product RAG & Knowledge Search](${REPOSITORY.pagesUrl}rag.html).
-- Generating product images, ads, short videos, or listing copy: start with [Generative Commerce Content](${REPOSITORY.pagesUrl}generative-ai.html).
-- Optimizing product titles and keyword-rich listing titles: start with [Listing Title Generation](${REPOSITORY.pagesUrl}title-generation.html).
-- Writing Amazon five bullets and selling-point copy: start with [Five-Bullet Copy Generation](${REPOSITORY.pagesUrl}bullet-points.html).
-- Creating marketplace main images and conversion-focused hero visuals: start with [Main Image Generation](${REPOSITORY.pagesUrl}main-image.html).
-- Creating secondary images, lifestyle scenes, infographics, and carousel assets: start with [Secondary Image & Gallery Generation](${REPOSITORY.pagesUrl}secondary-images.html).
-- Building Amazon A+ content, enhanced brand modules, and rich detail pages: start with [A+ Content Generation](${REPOSITORY.pagesUrl}a-plus.html).
-- Generating product FAQs, buyer Q&A, objection handling, and support macros: start with [FAQ Generation](${REPOSITORY.pagesUrl}faq-generation.html).
-- Deploying commerce AI systems, recommendation/search infra, or data pipelines: start with [Commerce AI Infrastructure](${REPOSITORY.pagesUrl}ai-infra.html).
-- Measuring recommendation quality, conversion, attribution, or LLM behavior: start with [Commerce Evaluation & Growth Analytics](${REPOSITORY.pagesUrl}evaluation.html).
-- Exploring warehouse, inventory, shelf, delivery, or retail robotics: start with [Retail Robotics & Fulfillment](${REPOSITORY.pagesUrl}robotics.html).
+${data.categories.filter(c => c.count).map(c => "- [" + c.nameEn + "](" + REPOSITORY.pagesUrl + c.slug + ".html?lang=en)" + " · " + c.descriptionEn).join("\n")}
 
 ## How To Read The Signals
 
@@ -163,19 +152,7 @@ Awesome AI GitHub 面向做 AI + 电商的人：不用每天手动刷多个榜�
 
 ## 按你的目标进入
 
-- 做导购助手、客服对话或商品问答：先看[电商 LLM 与导购客服](${REPOSITORY.pagesUrl}llm.html)。
-- 做店铺运营、运营技能、上架、定价、投放、SOP 或 CRM 自动化：先看[电商智能体与运营技能](${REPOSITORY.pagesUrl}agents.html)。
-- 做商品目录搜索、FAQ 或知识库检索：先看[商品 RAG 与知识检索](${REPOSITORY.pagesUrl}rag.html)。
-- 做商品图、广告素材、短视频或详情文案：先看[电商生成式内容](${REPOSITORY.pagesUrl}generative-ai.html)。
-- 做商品标题、关键词标题或标题优化：先看[标题生成](${REPOSITORY.pagesUrl}title-generation.html)。
-- 做 Amazon 五点、商品卖点或利益点文案：先看[五点描述生成](${REPOSITORY.pagesUrl}bullet-points.html)。
-- 做平台主图、首图、白底图或转化首图：先看[主图生成](${REPOSITORY.pagesUrl}main-image.html)。
-- 做附图、场景图、信息图、对比图或轮播图：先看[附图与场景图生成](${REPOSITORY.pagesUrl}secondary-images.html)。
-- 做 Amazon A+、品牌增强内容或富内容详情页：先看[A+ 页面生成](${REPOSITORY.pagesUrl}a-plus.html)。
-- 做商品 FAQ、买家问答、异议处理或客服话术：先看[FAQ 生成](${REPOSITORY.pagesUrl}faq-generation.html)。
-- 做推荐/搜索基础设施、模型服务或数据管线：先看[电商 AI 基础设施](${REPOSITORY.pagesUrl}ai-infra.html)。
-- 关注推荐质量、转化、归因或 LLM 表现：先看[电商评测与增长分析](${REPOSITORY.pagesUrl}evaluation.html)。
-- 探索仓储、库存、货架识别、配送或零售机器人：先看[零售机器人与履约自动化](${REPOSITORY.pagesUrl}robotics.html)。
+${data.categories.filter(c => c.count).map(c => "- [" + c.nameZh + "](" + REPOSITORY.pagesUrl + c.slug + ".html?lang=zh)" + " · " + c.descriptionZh).join("\n")}
 
 ## 怎么看标签
 
@@ -207,7 +184,7 @@ ${projectTable(rising, "zh")}
 }
 
 export function renderPage(data: ProjectsFile): string {
-  const safeJson = JSON.stringify(data).replaceAll("<", "\\u003c");
+  const safeJson = JSON.stringify({ ...data, projects: data.projects.map(p => ({ ...p, formats: formatsFor(p) })) }).replaceAll("<", "\\u003c");
   const safePickIds = JSON.stringify(todaysPicks(data.projects).map((project) => project.id));
   const safeProjectSignals = JSON.stringify(
     Object.fromEntries(data.projects.map((project) => [project.id, projectSignals(project)]))
@@ -251,11 +228,38 @@ export function renderPage(data: ProjectsFile): string {
           <span>${formatNumber(data.summary.totalStars)} Stars</span>
         </div>
         <h1 data-i18n="heroTitle">Commerce AI Index</h1>
-        <p data-i18n="heroText"></p>
+        <input class="search" id="search" type="search" autocomplete="off" data-placeholder-en="Search tools or platforms" data-placeholder-zh="搜索工具、场景或平台">
+        <div class="quick"><button data-task="research" data-i18n="research"></button><button data-task="images" data-i18n="images"></button><button data-task="video" data-i18n="video"></button><button data-task="editing" data-i18n="editing"></button></div>
       </div>
       ${illustration}
     </section>
 
+    <section class="content-grid">
+      <aside class="filters">
+        <h2 data-i18n="categories"></h2>
+        <div class="chips" id="categoryChips"></div>
+        <select id="categorySelect"></select>
+      </aside>
+      <div class="panel">
+        <div class="panel-header">
+          <h2><span id="listTitle"></span> <span id="resultCount" aria-live="polite"></span></h2>
+          <select id="order">
+            <option value="default" data-i18n="defaultOrder"></option>
+            <option value="weeklyStars" data-i18n="weekly"></option>
+            <option value="stars" data-i18n="starOrder"></option>
+            <option value="pushedAt" data-i18n="recent"></option>
+          </select>
+        </div>
+        <div id="taskHelp" hidden><span></span> <a data-i18n="guides"></a></div>
+        <div id="formats" role="group">
+          <button data-format="all" data-i18n="allFormats"></button>
+          <button data-format="Agent">Agent</button><button data-format="MCP">MCP</button>
+          <button data-format="Skill">Skill</button><button data-format="AI">AI</button>
+        </div>
+        <p class="growth-note" data-i18n="missing"></p>
+        <div id="projectList"></div>
+      </div>
+    </section>
     <section aria-label="Today's picks">
       <div class="section-title">
         <h2 data-i18n="todaysPicks">Today's Picks</h2>
@@ -264,24 +268,6 @@ export function renderPage(data: ProjectsFile): string {
       <div class="pick-grid" id="pickList"></div>
     </section>
 
-    <section class="content-grid">
-      <aside class="filters">
-        <h2 data-i18n="categories"></h2>
-        <div class="chips" id="categoryChips"></div>
-        <select id="categorySelect"></select>
-        <details>
-          <summary data-i18n="guides"></summary>
-          <div id="categoryList"></div>
-        </details>
-      </aside>
-      <div class="panel">
-        <div class="panel-header">
-          <h2><span data-i18n="trending"></span> <span id="resultCount" aria-live="polite"></span></h2>
-          <input class="search" id="search" type="search" autocomplete="off" data-placeholder-en="Search projects, topics, languages" data-placeholder-zh="搜索项目、主题、编程语言">
-        </div>
-        <div id="projectList"></div>
-      </div>
-    </section>
       <div class="link-row">
         <a class="button" href="https://github.com/${REPOSITORY.owner}/${REPOSITORY.name}/issues/new?template=suggest-project.yml" data-i18n="suggestProject">Suggest project</a>
         <a class="button" href="${REPOSITORY.url}/blob/main/data/projects.json" data-i18n="openData">Open data</a>
@@ -295,7 +281,9 @@ export function renderPage(data: ProjectsFile): string {
     const labels = {
       en: {
         heroTitle: "Commerce AI Index",
-        heroText: "Find tools to create product images, answer shopper questions and automate store tasks.",
+        research:"Research", images:"Product images", video:"Generate video", editing:"Edit video",
+        missing:"— indicates unavailable growth data.",
+        defaultOrder:"Recommended", weekly:"7-day growth", starOrder:"Most stars", recent:"Last updated", sort:"Sort by", allFormats:"All types", reset:"Clear filters",
         startHere: "Start Here",
         weeklyDigest: "Weekly",
         methodology: "Methodology",
@@ -306,7 +294,7 @@ export function renderPage(data: ProjectsFile): string {
         picksNote: "Stars gained in 7 days · + at the end means at least",
         trending: "Project directory",
         categories: "Categories",
-        guides: "All category guides",
+        guides: "View guide ↗",
         all: "All projects",
         results: "results",
         noResults: "No matching projects.",
@@ -317,8 +305,10 @@ export function renderPage(data: ProjectsFile): string {
         pushed: "Pushed",
       },
       zh: {
-        heroTitle: "电商 AI 开源目录",
-        heroText: "找一款工具，帮你做商品图、回答买家提问，或自动处理店铺日常任务。",
+        heroTitle: "电商 AI 工具目录",
+        research:"选品分析", images:"商品图", video:"视频生成", editing:"视频剪辑",
+        missing:"增星栏的 — 表示暂无数据。",
+        defaultOrder:"综合排序", weekly:"近 7 天增星", starOrder:"累计 Stars", recent:"最近更新", sort:"排序", allFormats:"全部类型", reset:"清空筛选",
         startHere: "从这里开始",
         weeklyDigest: "周报",
         methodology: "排名方法",
@@ -328,8 +318,8 @@ export function renderPage(data: ProjectsFile): string {
         todaysPicks: "今日精选",
         picksNote: "近 7 天增星 · 末尾的 + 表示下限",
         trending: "项目目录",
-        categories: "按场景筛选",
-        guides: "全部分类指南",
+        categories: "按任务查找",
+        guides: "查看指南 ↗",
         all: "全部项目",
         results: "个结果",
         noResults: "没有匹配的项目。",
@@ -342,103 +332,111 @@ export function renderPage(data: ProjectsFile): string {
     };
 
     let language = initialLanguage();
-    let activeCategory = "all";
-    let query = "";
-
+    const sections = ${JSON.stringify(sections.map(s => ({ en: s.en, zh: s.zh, slugs: s.items.map(item => item.slug) })))};
+    const topics = new Map(data.categories.map(c => [c.slug, c]));
+    const params = new URLSearchParams(location.search);
+    const requested = params.get("task");
+    let activeCategory = topics.get(requested)?.count ? requested : "all";
+    let query = params.get("q") || "";
+    const formats = document.getElementById("formats");
+    let kind = [...formats.children].some(b => b.dataset.format === params.get("type")) ? params.get("type") : "all";
     const search = document.getElementById("search");
+    search.value = query;
+    const order = document.getElementById("order");
+    if (["weeklyStars", "stars", "pushedAt"].includes(params.get("sort"))) order.value = params.get("sort");
     const projectList = document.getElementById("projectList");
     const categorySelect = document.getElementById("categorySelect");
     const categoryChips = document.getElementById("categoryChips");
-    const categoryList = document.getElementById("categoryList");
     const pickList = document.getElementById("pickList");
     const resultCount = document.getElementById("resultCount");
     const languageEn = document.getElementById("languageEn");
     const languageZh = document.getElementById("languageZh");
 
-    function t(key) {
-      return labels[language][key];
-    }
-
-    function categoryName(category) {
-      return language === "zh" ? category.nameZh : category.nameEn;
-    }
-
-    function format(value) {
-      return new Intl.NumberFormat(language === "zh" ? "zh-CN" : "en").format(value);
-    }
+    function t(key) { return labels[language][key]; }
+    function categoryName(category) { return language === "zh" ? category.nameZh : category.nameEn; }
+    function format(value) { return new Intl.NumberFormat(language === "zh" ? "zh-CN" : "en").format(value); }
 
     function setLanguage(nextLanguage) {
       language = nextLanguage;
       localStorage.setItem("language", language);
-      syncUrlLanguage();
       render();
     }
 
     function render() {
       document.documentElement.lang = language === "zh" ? "zh-CN" : "en";
-      document.querySelectorAll("[data-i18n]").forEach((node) => {
-        node.textContent = t(node.dataset.i18n);
-      });
+      document.querySelectorAll("[data-i18n]").forEach(node => node.textContent = t(node.dataset.i18n));
       search.placeholder = language === "zh" ? search.dataset.placeholderZh : search.dataset.placeholderEn;
       search.setAttribute("aria-label", search.placeholder);
       categorySelect.setAttribute("aria-label", t("categories"));
+      order.setAttribute("aria-label", t("sort"));
       languageEn.classList.toggle("active", language === "en");
       languageZh.classList.toggle("active", language === "zh");
       updateLocalizedLinks();
-      renderCategoryChips();
-      renderCategoryList();
       renderPicks();
       renderProjects();
     }
 
-    function renderCategoryChips() {
-      const chips = [
-        { slug: "all", label: t("all"), count: data.projects.length },
-        ...data.categories.map((category) => ({
-          slug: category.slug,
-          label: categoryName(category),
-          count: data.projects.filter((p) => p.category === category.slug || p.categories.includes(category.slug)).length
-        })).filter((item) => item.count)
-      ];
-      categorySelect.replaceChildren(...chips.map(c => new Option(c.label + " (" + c.count + ")", c.slug)));
+    function renderFilters(matches) {
+      const counts = new Map([["all", matches.length]]);
+      for (const p of matches) counts.set(p.category, (counts.get(p.category) || 0) + 1);
+      const all = {slug:"all", nameEn:labels.en.all, nameZh:labels.zh.all};
+      const option = c => new Option(categoryName(c) + " (" + (counts.get(c.slug) || 0) + ")", c.slug);
+      const button = c => {
+        const selected = activeCategory === c.slug;
+        return '<button class="chip' + (selected ? ' active' : '') + '" aria-pressed="' + selected +
+          '" type="button" data-category="' + escapeHtml(c.slug) + '">' +
+          escapeHtml(categoryName(c)) + '<span class="count">' + (counts.get(c.slug) || 0) + '</span></button>';
+      };
+      categorySelect.replaceChildren(option(all));
+      let html = button(all);
+      for (const section of sections) {
+        const items = section.slugs.map(slug => topics.get(slug)).filter(c => c.count);
+        if (!items.length) continue;
+        const group = document.createElement("optgroup");
+        group.label = section[language];
+        group.append(...items.map(option));
+        categorySelect.append(group);
+        html += '<section><h3>' + escapeHtml(group.label) + '</h3>' + items.map(button).join("") + '</section>';
+      }
       categorySelect.value = activeCategory;
-      categoryChips.innerHTML = chips.map((chip) =>
-        '<button class="chip ' + (activeCategory === chip.slug ? "active" : "") +
-        '" aria-pressed="' + (activeCategory === chip.slug) + '" type="button" data-category="' + escapeHtml(chip.slug) + '">' +
-        escapeHtml(chip.label) + '<span class="count">' + chip.count + '</span></button>'
-      ).join("");
-    }
-
-    function renderCategoryList() {
-      categoryList.innerHTML = data.categories
-        .map((category) => (
-          '<a class="category-row" href="' + escapeHtml(localizedHref(category.slug + '.html')) + '">' +
-            escapeHtml(categoryName(category)) +
-          '</a>'
-        ))
-        .join("");
+      categoryChips.innerHTML = html;
+      const selected = topics.get(activeCategory);
+      document.getElementById("listTitle").textContent = selected ? categoryName(selected) : t("trending");
+      const help = document.getElementById("taskHelp");
+      help.hidden = !selected;
+      if (selected) {
+        help.querySelector("span").textContent = language === "zh" ? selected.descriptionZh : selected.descriptionEn;
+        help.querySelector("a").href = localizedHref(selected.slug + ".html");
+      }
     }
 
     function filteredProjects() {
-      const normalizedQuery = query.trim().toLowerCase();
-      return data.projects.filter((project) => {
-        const matchesCategory = activeCategory === "all" || project.category === activeCategory || project.categories.includes(activeCategory);
-        if (!matchesCategory) {
-          return false;
-        }
-        if (!normalizedQuery) {
-          return true;
-        }
-        const haystack = [project.fullName, project.description, project.language, project.license, project.topics.join(" ")].join(" ").toLowerCase();
-        return haystack.includes(normalizedQuery);
+      formats.setAttribute("aria-label", t("allFormats"));
+      for (const b of formats.children) b.setAttribute("aria-pressed", b.dataset.format === kind);
+      const terms = query.toLowerCase().replaceAll("亚马逊","amazon").replaceAll("卖家精灵","sellersprite").replaceAll("领星","lingxing").trim().split(/\\s+/);
+      const matches = data.projects.filter(p => {
+        if (kind !== "all" && !p.formats.includes(kind)) return false;
+        const c = topics.get(p.category);
+        const text = [p.fullName, p.description.replaceAll("亚马逊","amazon").replaceAll("卖家精灵","sellersprite").replaceAll("领星","lingxing"), p.language, p.license, p.topics.join(" "), p.formats.join(" "), c.nameZh, c.nameEn].join(" ").toLowerCase();
+        return terms.every(term => text.includes(term));
       });
+      renderFilters(matches);
+      const projects = matches.filter(p => activeCategory === "all" || p.category === activeCategory);
+      const key = order.value;
+      if (key === "pushedAt") projects.sort((a,b) => b.pushedAt.localeCompare(a.pushedAt));
+      else if (key === "stars" || key === "weeklyStars") projects.sort((a,b) => key === "weeklyStars" ? (b.weeklyMissing ? -1 : b[key]) - (a.weeklyMissing ? -1 : a[key]) : b[key] - a[key]);
+      else projects.sort((a,b) => Number(a.category === "other") - Number(b.category === "other"));
+      syncUrlLanguage();
+      return projects;
     }
+
+
 
     function renderProjects() {
       const projects = filteredProjects();
       resultCount.textContent = format(projects.length) + " " + t("results");
       if (projects.length === 0) {
-        projectList.innerHTML = '<div class="empty">' + t("noResults") + '</div>';
+        projectList.innerHTML = '<div class="empty">' + t("noResults") + ' <button id="reset">' + t("reset") + '</button></div>';
         return;
       }
 
@@ -451,7 +449,7 @@ export function renderPage(data: ProjectsFile): string {
             '<article class="project">' +
               '<span class="position">' + String(index + 1).padStart(2, '0') + '</span>' +
               '<div class="project-main">' +
-                '<div class="project-title"><a href="' + escapeHtml(project.url) + '">' + escapeHtml(project.fullName) + '</a><span class="badge">' + escapeHtml(categoryLabel) + '</span></div>' +
+                '<div class="project-title"><a href="' + escapeHtml(project.url) + '">' + escapeHtml(project.fullName) + '</a><span class="badge">' + escapeHtml([categoryLabel, ...project.formats].join(" · ")) + '</span></div>' +
                 '<p class="description">' + escapeHtml(project.description) + '</p>' +
                 '<div class="meta">' +
                   '<span>' + escapeHtml(project.language) + '</span>' +
@@ -462,8 +460,8 @@ export function renderPage(data: ProjectsFile): string {
               '</div>' +
               '<div class="metrics">' +
                 '<div class="metric"><strong>' + format(project.stars) + '</strong><span>' + t("starLabel") + '</span></div>' +
-                '<div class="metric gain"><strong>' + growth(project.dailyStars, project.dailyStarsCapped) + '</strong><span>' + t("dailyLabel") + '</span></div>' +
-                '<div class="metric gain"><strong>' + growth(project.weeklyStars, project.weeklyStarsCapped) + '</strong><span>' + t("weeklyLabel") + '</span></div>' +
+                '<div class="metric gain"><strong>' + (project.dailyMissing ? "—" : growth(project.dailyStars, project.dailyStarsCapped)) + '</strong><span>' + t("dailyLabel") + '</span></div>' +
+                '<div class="metric gain"><strong>' + (project.weeklyMissing ? "—" : growth(project.weeklyStars, project.weeklyStarsCapped)) + '</strong><span>' + t("weeklyLabel") + '</span></div>' +
               '</div>' +
             '</article>'
           );
@@ -483,7 +481,7 @@ export function renderPage(data: ProjectsFile): string {
           '<strong>' + escapeHtml(project.fullName) + '</strong>' +
           '<span class="badge">' + escapeHtml(category ? categoryName(category) : project.category) + '</span>' +
           '<i aria-hidden="true" style="--share:' + (100 * project.weeklyStars / max) + '%"></i>' +
-          '<b>' + growth(project.weeklyStars, project.weeklyStarsCapped) + '</b></a>';
+          '<b>' + (project.weeklyMissing ? "—" : growth(project.weeklyStars, project.weeklyStarsCapped)) + '</b></a>';
       }).join("");
     }
 
@@ -537,6 +535,10 @@ export function renderPage(data: ProjectsFile): string {
     function syncUrlLanguage() {
       const url = new URL(window.location.href);
       url.searchParams.set("lang", language);
+      for (const [key, value] of Object.entries({ task:activeCategory, type:kind, q:query.trim(), sort:order.value })) {
+        if (!value || (key !== "q" && (value === "all" || value === "default"))) url.searchParams.delete(key);
+        else url.searchParams.set(key, value);
+      }
       window.history.replaceState(null, "", url);
     }
 
@@ -545,27 +547,48 @@ export function renderPage(data: ProjectsFile): string {
       renderProjects();
     });
 
-    categorySelect.addEventListener("change", () => {
-      activeCategory = categorySelect.value;
+    function selectTask(task) {
+      activeCategory = task;
       renderProjects();
-      renderCategoryChips();
+    }
+    order.addEventListener("change", renderProjects);
+    formats.addEventListener("click", event => {
+      const button = event.target.closest("[data-format]");
+      if (!button) return;
+      kind = button.dataset.format;
+      renderProjects();
     });
-
-    categoryChips.addEventListener("click", (event) => {
+    projectList.addEventListener("click", event => {
+      if (event.target.id !== "reset") return;
+      search.value = query = "";
+      kind = "all";
+      selectTask("all");
+      search.focus();
+    });
+    for (const shortcut of document.querySelectorAll("[data-task]")) {
+      shortcut.hidden = !topics.get(shortcut.dataset.task)?.count;
+      shortcut.onclick = () => {
+        search.value = query = "";
+        kind = "all";
+        selectTask(shortcut.dataset.task);
+        document.querySelector(".content-grid").scrollIntoView({block:"start"});
+      };
+    }
+    categorySelect.onchange = () => selectTask(categorySelect.value);
+    categoryChips.addEventListener("click", event => {
       const button = event.target.closest("[data-category]");
-      if (!button) {
-        return;
-      }
-      activeCategory = button.dataset.category;
-      renderProjects();
-      renderCategoryChips();
-      categoryChips.querySelector(".active").focus({ preventScroll: true });
+      if (!button) return;
+      selectTask(button.dataset.category);
+      categoryChips.querySelector(".active").focus({ preventScroll:true });
+      if (document.querySelector(".panel-header").getBoundingClientRect().top < 0)
+        document.querySelector(".content-grid").scrollIntoView();
     });
 
     languageEn.addEventListener("click", () => setLanguage("en"));
     languageZh.addEventListener("click", () => setLanguage("zh"));
 
     render();
+    if (activeCategory !== "all") document.querySelector(".content-grid").scrollIntoView();
   </script>
 </body>
 </html>
@@ -599,6 +622,8 @@ Awesome AI GitHub is a daily AI open-source radar. It is designed to help people
 - These numbers are discovery signals, not financial, academic, or product-quality guarantees.
 
 ## Categories
+
+Each project has one primary task. Agent, MCP, Skill and AI labels can overlap and are inferred from names, descriptions and topics. Raw data retains discovery tags. Daily updates prioritize reviewed tools, then fill remaining slots by relevance and activity. Video production tools do not require commerce keywords.
 
 ${data.categories.map((category) => `- **${category.nameEn}** - ${category.descriptionEn}`).join("\n")}
 
@@ -639,6 +664,8 @@ Awesome AI GitHub 是一个每日 AI 开源雷达。目标不是只展示历史�
 - 这些数字是发现信号，不代表质量保证、投资建议或学术排名。
 
 ## 分类
+
+首页按主要任务归类，每个项目只计一次。Agent、MCP、Skill 和 AI 依据仓库名、描述与主题识别，可以重叠。原始数据保留采集标签。每日更新优先保留已核对用途的项目，再按热度补充新项目。视频制作等通用工具不要求包含电商关键词。
 
 ${data.categories.map((category) => `- **${category.nameZh}** - ${category.descriptionZh}`).join("\n")}
 
@@ -740,7 +767,7 @@ export function renderStartHerePage(data: ProjectsFile): string {
 }
 
 export function renderCategoryPage(data: ProjectsFile, categorySlug: string): string {
-  const category = CATEGORIES.find((item) => item.slug === categorySlug);
+  const category = [...catalogCategories, ...CATEGORIES].find((item) => item.slug === categorySlug);
   if (!category) {
     throw new Error(`Unknown category: ${categorySlug}`);
   }
@@ -754,7 +781,7 @@ export function renderCategoryPage(data: ProjectsFile, categorySlug: string): st
 }
 
 export function renderCategoryMarkdown(data: ProjectsFile, categorySlug: string, language: "en" | "zh"): string {
-  const category = CATEGORIES.find((item) => item.slug === categorySlug);
+  const category = [...catalogCategories, ...CATEGORIES].find((item) => item.slug === categorySlug);
   if (!category) {
     throw new Error(`Unknown category: ${categorySlug}`);
   }
@@ -762,8 +789,8 @@ export function renderCategoryMarkdown(data: ProjectsFile, categorySlug: string,
   const projects = data.projects
     .filter((project) => project.category === category.slug)
     .sort((a, b) => b.hotScore - a.hotScore || b.weeklyStars - a.weeklyStars || b.stars - a.stars);
-  const topProjects = projects.slice(0, 25);
-  const fastMovers = [...projects]
+  const topProjects = projects;
+  const fastMovers = projects.filter(p => !p.weeklyMissing)
     .sort((a, b) => b.weeklyStars - a.weeklyStars || b.dailyStars - a.dailyStars || b.hotScore - a.hotScore || b.stars - a.stars)
     .slice(0, 10);
   const activeCount = projects.filter((project) => projectSignals(project).some((signal) => signal.slug === "active")).length;
@@ -783,9 +810,7 @@ ${category.descriptionZh}
 - 有文档或主页信号：${formatNumber(docsCount)}
 - 更新时间：${formatDateTime(data.generatedAt)} UTC
 
-## 适合谁看
-
-${categoryAudience(category.slug, "zh")}
+[进入目录筛选项目](${REPOSITORY.pagesUrl}?lang=zh&task=${category.slug})
 
 ## 当前热门
 
@@ -810,9 +835,7 @@ ${category.descriptionEn}
 - Docs or homepage signal: ${formatNumber(docsCount)}
 - Updated: ${formatDateTime(data.generatedAt)} UTC
 
-## Who This Helps
-
-${categoryAudience(category.slug, "en")}
+[Filter this directory](${REPOSITORY.pagesUrl}?lang=en&task=${category.slug})
 
 ## Trending Now
 
@@ -829,7 +852,7 @@ function shortTable(projects: Project[], language: "en" | "zh"): string {
   const rows = projects.map((project) =>
     "| [" + escapeMarkdown(project.fullName) + "](" + project.url + ") | " +
     escapeMarkdown(projectSignalText(project, language)) + " | " + formatNumber(project.stars) +
-    " | " + formatGrowth(project.weeklyStars, project.weeklyStarsCapped) + " |"
+    " | " + (project.weeklyMissing ? "—" : formatGrowth(project.weeklyStars, project.weeklyStarsCapped)) + " |"
   );
   return ["| " + heading + " |", "| --- | --- | ---: | ---: |", ...rows].join("\n");
 }
@@ -841,7 +864,7 @@ function projectTable(projects: Project[], language: "en" | "zh"): string {
       : ["#", "Repository", "Category", "Signals", "Stars", "+24h", "+7d", "Language", "Description"];
 
   const rows = projects.map((project, index) => {
-    const category = CATEGORIES.find((item) => item.slug === project.category);
+    const category = [...catalogCategories, ...CATEGORIES].find((item) => item.slug === project.category);
     const categoryName = language === "zh" ? category?.nameZh : category?.nameEn;
     return [
       String(index + 1),
@@ -849,8 +872,8 @@ function projectTable(projects: Project[], language: "en" | "zh"): string {
       escapeMarkdown(categoryName ?? project.category),
       escapeMarkdown(projectSignalText(project, language)),
       formatNumber(project.stars),
-      formatGrowth(project.dailyStars, project.dailyStarsCapped),
-      formatGrowth(project.weeklyStars, project.weeklyStarsCapped),
+      (project.dailyMissing ? "—" : formatGrowth(project.dailyStars, project.dailyStarsCapped)),
+      (project.weeklyMissing ? "—" : formatGrowth(project.weeklyStars, project.weeklyStarsCapped)),
       escapeMarkdown(project.language),
       escapeMarkdown(project.description)
     ];
@@ -866,49 +889,12 @@ function projectTable(projects: Project[], language: "en" | "zh"): string {
 function picksList(projects: Project[], language: "en" | "zh"): string {
   const heading = language === "zh" ? "项目 | 分类 | 24 小时增星 | 7 天增星" : "Repository | Category | Stars in 24h | Stars in 7 days";
   const rows = projects.map((project) => {
-    const category = CATEGORIES.find((item) => item.slug === project.category);
+    const category = [...catalogCategories, ...CATEGORIES].find((item) => item.slug === project.category);
     const name = language === "zh" ? category?.nameZh : category?.nameEn;
     return "| [" + escapeMarkdown(project.fullName) + "](" + project.url + ") | " + escapeMarkdown(name ?? project.category) +
-      " | " + formatGrowth(project.dailyStars, project.dailyStarsCapped) + " | " + formatGrowth(project.weeklyStars, project.weeklyStarsCapped) + " |";
+      " | " + (project.dailyMissing ? "—" : formatGrowth(project.dailyStars, project.dailyStarsCapped)) + " | " + (project.weeklyMissing ? "—" : formatGrowth(project.weeklyStars, project.weeklyStarsCapped)) + " |";
   });
   return ["| " + heading + " |", "| --- | --- | ---: | ---: |", ...rows].join("\n");
-}
-
-function categoryAudience(slug: string, language: "en" | "zh"): string {
-  const text = {
-    en: {
-      llm: "Useful for teams building shopping assistants, customer-service copilots, product Q&A, review summarization, and prompt workflows for merchants.",
-      agents: "Useful for teams automating merchant operations, reusable operations skills, product listings, pricing, ads, SOPs, CRM, order handling, and cross-tool commerce workflows.",
-      rag: "Useful for builders creating product catalog search, FAQ assistants, semantic retrieval, vector indexes, and knowledge systems for shoppers or operators.",
-      "generative-ai": "Useful for creators and engineers generating product photos, backgrounds, ad creatives, listing copy, short videos, and campaign assets.",
-      "title-generation": "Useful for operators and builders generating keyword-rich marketplace titles, SEO titles, and title optimization workflows.",
-      "bullet-points": "Useful for Amazon sellers and listing teams writing five bullets, selling points, feature-benefit copy, and concise listing copy.",
-      "main-image": "Useful for teams producing marketplace main images, product hero visuals, white-background shots, and conversion-focused primary images.",
-      "secondary-images": "Useful for teams generating product gallery assets, lifestyle scenes, comparison images, infographics, detail images, and carousel creatives.",
-      "a-plus": "Useful for Amazon and marketplace teams building A+ content, enhanced brand content, brand story modules, and rich product detail pages.",
-      "faq-generation": "Useful for teams generating product FAQs, buyer Q&A, objection handling, pre-sales answers, support macros, and listing questions.",
-      "ai-infra": "Useful for people deploying commerce AI, recommendation/search infrastructure, model serving, MLOps, feature stores, and data pipelines.",
-      evaluation: "Useful for growth, data, and engineering teams measuring recommendation quality, ranking, conversion, attribution, LLM behavior, and observability.",
-      robotics: "Useful for builders following warehouse automation, shelf scanning, inventory systems, fulfillment, delivery, and embodied AI in retail operations."
-    },
-    zh: {
-      llm: "适合做导购助手、客服副驾、商品问答、评价总结和商家提示词工作流的团队。",
-      agents: "适合自动化店铺运营、可复用运营技能、商品上架、定价、广告投放、SOP、CRM、订单处理和跨工具电商流程的团队。",
-      rag: "适合构建商品目录搜索、FAQ 助手、语义检索、向量索引和面向消费者或运营人员的知识系统。",
-      "generative-ai": "适合生成商品图、背景图、广告素材、详情文案、短视频和营销活动资产的创作者与工程师。",
-      "title-generation": "适合生成关键词商品标题、平台标题、SEO 标题和标题优化工作流的运营者与开发者。",
-      "bullet-points": "适合 Amazon 卖家和 Listing 团队生成五点描述、商品卖点、功能利益点和精炼列表文案。",
-      "main-image": "适合制作平台主图、商品首图、白底图和转化导向主视觉的团队。",
-      "secondary-images": "适合生成商品附图、场景图、对比图、信息图、详情图和轮播素材的团队。",
-      "a-plus": "适合 Amazon 和跨境平台团队制作 A+ 内容、品牌增强内容、品牌故事模块和富内容详情页。",
-      "faq-generation": "适合生成商品 FAQ、买家问答、异议处理、售前回答、客服话术和详情页问题的团队。",
-      "ai-infra": "适合负责电商 AI 部署、推荐/搜索基础设施、模型服务、MLOps、特征平台和数据管线的人。",
-      evaluation: "适合增长、数据和工程团队衡量推荐质量、排序、转化、归因、LLM 表现和可观测性。",
-      robotics: "适合关注仓储自动化、货架识别、库存系统、履约配送和零售运营具身智能的开发者。"
-    }
-  } as const;
-
-  return text[language][slug as keyof (typeof text)["en"]] ?? (language === "zh" ? "适合想快速了解该方向开源生态的人。" : "Useful for people who want a quick view of this open-source area.");
 }
 
 function newestProjects(projects: Project[], referenceDate: string): Project[] {

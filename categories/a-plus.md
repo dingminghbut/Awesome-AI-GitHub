@@ -6,14 +6,12 @@ AI tools and skills for Amazon A+ content, enhanced brand content, product detai
 
 ## Category Snapshot
 
-- Projects tracked: 4
+- Projects tracked: 5
 - Recently active projects: 2
 - Docs or homepage signal: 2
-- Updated: Dec 17, 2026, 8:35 AM UTC
+- Updated: Dec 18, 2026, 3:13 AM UTC
 
-## Who This Helps
-
-Useful for Amazon and marketplace teams building A+ content, enhanced brand content, brand story modules, and rich product detail pages.
+[Filter this directory](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=en&task=a-plus)
 
 ## Trending Now
 
@@ -23,6 +21,7 @@ Useful for Amazon and marketplace teams building A+ content, enhanced brand cont
 | 2 | [motiful/product-shots](https://github.com/motiful/product-shots) | A+ Content Generation | Commerce skill, Open license, Docs available | 200 | +0 | +10 | Python | Open-source Claude Code skills that turn one product photo into a full set of e-commerce visuals — main images, A+ detail pages, multi-angle shoots, social posts, and ad creatives. For cross-border sellers on Amazon, Shopify, TikTok Shop. |
 | 3 | [dlazy-ai/ecommerce-skills](https://github.com/dlazy-ai/ecommerce-skills) | A+ Content Generation | Recently active, Commerce skill, Open license | 111 | +0 | +6 | JavaScript | 面向电商视觉生产的 Agent 技能库：26 个可组合的 skill.md，覆盖平铺图 → 模特上身 → 裂变套图 → 详情页 → 主图视频 → 投前质检 → 平台合规校验。不锁后端，dLazy / OpenAI / Gemini / fal / Replicate / 火山方舟自带 key 即可，不用摄影棚、不约模特。 |
 | 4 | [AJbeckliy/detail-flow-V2-Ajie](https://github.com/AJbeckliy/detail-flow-V2-Ajie) | A+ Content Generation | Recently active, Commerce skill, Open license | 331 | +0 | +3 | Python | A reusable Codex skill for planning, generating, auditing, and delivering ecommerce product detail pages. |
+| 5 | [coolqoo/1click-ecom-detailpage](https://github.com/coolqoo/1click-ecom-detailpage) | A+ Content Generation | Commerce skill | 571 | — | — | Python | 一键生成高转化跨境电商主图与商品详情页的 AI Agent Skill |
 
 ## Fast Movers In This Category
 

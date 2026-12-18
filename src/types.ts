@@ -98,6 +98,8 @@ export type Project = {
   weeklyStars: number;
   dailyStarsCapped: boolean;
   weeklyStarsCapped: boolean;
+  dailyMissing?: boolean;
+  weeklyMissing?: boolean;
   starGrowthSource: "stargazers" | "snapshots";
   hotScore: number;
   fetchedAt: string;

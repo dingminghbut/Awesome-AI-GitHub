@@ -9,11 +9,9 @@ Catalog retrieval, semantic product search, FAQ knowledge bases, vector indexing
 - Projects tracked: 10
 - Recently active projects: 9
 - Docs or homepage signal: 4
-- Updated: Dec 17, 2026, 8:35 AM UTC
+- Updated: Dec 18, 2026, 3:13 AM UTC
 
-## Who This Helps
-
-Useful for builders creating product catalog search, FAQ assistants, semantic retrieval, vector indexes, and knowledge systems for shoppers or operators.
+[Filter this directory](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=en&task=rag)
 
 ## Trending Now
 

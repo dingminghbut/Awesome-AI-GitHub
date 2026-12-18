@@ -9,11 +9,9 @@
 - 收录项目：8
 - 近期活跃项目：6
 - 有文档或主页信号：6
-- 更新时间：Dec 17, 2026, 8:35 AM UTC
+- 更新时间：Dec 18, 2026, 3:13 AM UTC
 
-## 适合谁看
-
-适合负责电商 AI 部署、推荐/搜索基础设施、模型服务、MLOps、特征平台和数据管线的人。
+[进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=ai-infra)
 
 ## 当前热门
 

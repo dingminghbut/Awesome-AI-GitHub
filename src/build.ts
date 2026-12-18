@@ -1,3 +1,4 @@
+import { organize, catalogCategories } from "./workflows.js";
 import { cover } from "./catalog.js";
 import { fromRoot, readProjectsData, writeText } from "./fs.js";
 import { CATEGORIES } from "./config.js";
@@ -19,7 +20,8 @@ import {
 } from "./render.js";
 
 async function main(): Promise<void> {
-  const data = await readProjectsData();
+  const raw = await readProjectsData();
+  const data = organize(raw);
   await writeText(fromRoot("docs", "cover.svg"), cover);
   await writeText(fromRoot("README.md"), renderEnglishReadme(data));
   await writeText(fromRoot("README.zh-CN.md"), renderChineseReadme(data));
@@ -33,10 +35,11 @@ async function main(): Promise<void> {
   await writeText(fromRoot("docs", "start-here.html"), renderStartHerePage(data));
   await writeText(fromRoot("docs", "methodology.html"), renderMethodologyPage(data));
   await writeText(fromRoot("docs", "weekly.html"), renderWeeklyPage(data));
-  for (const category of CATEGORIES) {
-    await writeText(fromRoot("docs", `${category.slug}.html`), renderCategoryPage(data, category.slug));
-    await writeText(fromRoot("categories", `${category.slug}.md`), renderCategoryMarkdown(data, category.slug, "en"));
-    await writeText(fromRoot("categories", `${category.slug}.zh-CN.md`), renderCategoryMarkdown(data, category.slug, "zh"));
+  for (const category of [...catalogCategories, ...CATEGORIES]) {
+    const source = catalogCategories.some(c => c.slug === category.slug) ? data : raw;
+    await writeText(fromRoot("docs", `${category.slug}.html`), renderCategoryPage(source, category.slug));
+    await writeText(fromRoot("categories", `${category.slug}.md`), renderCategoryMarkdown(source, category.slug, "en"));
+    await writeText(fromRoot("categories", `${category.slug}.zh-CN.md`), renderCategoryMarkdown(source, category.slug, "zh"));
   }
   await writeText(fromRoot("docs", ".nojekyll"), "");
   console.log("Generated README, start-here, methodology, weekly digest, category pages, and Pages output.");

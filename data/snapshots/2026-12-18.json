@@ -1,0 +1,678 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T03:13:30.266Z",
+  "projects": [
+    {
+      "id": 1206390571,
+      "fullName": "debpalash/VoiceStudio",
+      "stars": 129534,
+      "forks": 14581,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-18T03:06:53Z"
+    },
+    {
+      "id": 1177402105,
+      "fullName": "heygen-com/hyperframes",
+      "stars": 109693,
+      "forks": 10214,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-18T02:38:57Z"
+    },
+    {
+      "id": 1195360525,
+      "fullName": "OpenMontageInc/OpenMontage",
+      "stars": 89339,
+      "forks": 12224,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T17:16:34Z"
+    },
+    {
+      "id": 1316470719,
+      "fullName": "hypit-ai/hypit",
+      "stars": 33169,
+      "forks": 3965,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T20:19:51Z"
+    },
+    {
+      "id": 1305663861,
+      "fullName": "Vincentwei1021/video-shotcraft",
+      "stars": 27710,
+      "forks": 2509,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T15:52:51Z"
+    },
+    {
+      "id": 1145022970,
+      "fullName": "HBAI-Ltd/Toonflow-app",
+      "stars": 24742,
+      "forks": 4541,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T14:19:20Z"
+    },
+    {
+      "id": 1235403234,
+      "fullName": "nexu-io/openmotion",
+      "stars": 20219,
+      "forks": 2027,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-18T00:34:29Z"
+    },
+    {
+      "id": 1203468533,
+      "fullName": "palmier-io/palmier-pro",
+      "stars": 14866,
+      "forks": 1171,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T01:43:49Z"
+    },
+    {
+      "id": 1404197626,
+      "fullName": "openfilm/openfilm",
+      "stars": 10881,
+      "forks": 1118,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T19:19:04Z"
+    },
+    {
+      "id": 1456871094,
+      "fullName": "Forward-Future/scarlet",
+      "stars": 2074,
+      "forks": 242,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T17:07:29Z"
+    },
+    {
+      "id": 1441521221,
+      "fullName": "wquguru/cicada",
+      "stars": 4725,
+      "forks": 783,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-12T15:53:49Z"
+    },
+    {
+      "id": 1155383451,
+      "fullName": "AgriciDaniel/claude-ads",
+      "stars": 11868,
+      "forks": 1697,
+      "category": "agents",
+      "pushedAt": "2026-12-13T10:35:50Z"
+    },
+    {
+      "id": 1091534692,
+      "fullName": "ATH-MaaS/Pixelle-Video",
+      "stars": 30969,
+      "forks": 4472,
+      "category": "generative-ai",
+      "pushedAt": "2026-06-14T12:40:58Z"
+    },
+    {
+      "id": 1433904617,
+      "fullName": "andyhuo520/digital-human-koubo",
+      "stars": 2361,
+      "forks": 526,
+      "category": "generative-ai",
+      "pushedAt": "2026-10-31T12:05:46Z"
+    },
+    {
+      "id": 1119542383,
+      "fullName": "mutonby/openshorts",
+      "stars": 10651,
+      "forks": 2270,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-18T00:21:38Z"
+    },
+    {
+      "id": 840286946,
+      "fullName": "Huanshere/VideoLingo",
+      "stars": 19680,
+      "forks": 2177,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T10:56:14Z"
+    },
+    {
+      "id": 1301135370,
+      "fullName": "0xsline/OpenChatCut",
+      "stars": 3662,
+      "forks": 567,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-16T12:25:35Z"
+    },
+    {
+      "id": 904490600,
+      "fullName": "krillinai/OpenCreator",
+      "stars": 15121,
+      "forks": 1732,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-15T11:40:29Z"
+    },
+    {
+      "id": 907627874,
+      "fullName": "duixcom/Duix-Avatar",
+      "stars": 16835,
+      "forks": 2888,
+      "category": "generative-ai",
+      "pushedAt": "2026-04-21T07:06:36Z"
+    },
+    {
+      "id": 699432836,
+      "fullName": "jianchang512/pyvideotrans",
+      "stars": 20130,
+      "forks": 2535,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T14:06:15Z"
+    },
+    {
+      "id": 1037687477,
+      "fullName": "MeiGen-AI/InfiniteTalk",
+      "stars": 8569,
+      "forks": 1479,
+      "category": "generative-ai",
+      "pushedAt": "2026-05-22T02:35:51Z"
+    },
+    {
+      "id": 1298977090,
+      "fullName": "JimLiu/baocut",
+      "stars": 1995,
+      "forks": 211,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T10:32:10Z"
+    },
+    {
+      "id": 1212068500,
+      "fullName": "datascale-ai/opentalking",
+      "stars": 3492,
+      "forks": 685,
+      "category": "generative-ai",
+      "pushedAt": "2026-09-04T01:52:59Z"
+    },
+    {
+      "id": 1231403659,
+      "fullName": "liangdabiao/ecom-details-image",
+      "stars": 2112,
+      "forks": 279,
+      "category": "secondary-images",
+      "pushedAt": "2026-11-27T00:15:10Z"
+    },
+    {
+      "id": 803733455,
+      "fullName": "buxuku/SmartSub",
+      "stars": 6362,
+      "forks": 521,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-10T06:48:33Z"
+    },
+    {
+      "id": 801459371,
+      "fullName": "duixcom/Duix-Mobile",
+      "stars": 8384,
+      "forks": 1248,
+      "category": "generative-ai",
+      "pushedAt": "2026-08-05T09:54:40Z"
+    },
+    {
+      "id": 1481447534,
+      "fullName": "Ryze-AI-Adgent/shopify-mcp",
+      "stars": 270,
+      "forks": 0,
+      "category": "agents",
+      "pushedAt": "2026-12-03T00:15:18Z"
+    },
+    {
+      "id": 657577902,
+      "fullName": "imgly/background-removal-js",
+      "stars": 7403,
+      "forks": 486,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-04T09:16:28Z"
+    },
+    {
+      "id": 1370241502,
+      "fullName": "opencoredev/bg0",
+      "stars": 524,
+      "forks": 54,
+      "category": "main-image",
+      "pushedAt": "2026-12-11T19:41:25Z"
+    },
+    {
+      "id": 888615536,
+      "fullName": "1038lab/ComfyUI-RMBG",
+      "stars": 2290,
+      "forks": 147,
+      "category": "main-image",
+      "pushedAt": "2026-12-16T23:16:12Z"
+    },
+    {
+      "id": 1170833156,
+      "fullName": "liangdabiao/amazon-sorftime-research-MCP-skill",
+      "stars": 1521,
+      "forks": 249,
+      "category": "agents",
+      "pushedAt": "2026-11-30T00:51:10Z"
+    },
+    {
+      "id": 683336280,
+      "fullName": "pluja/anysub",
+      "stars": 3119,
+      "forks": 188,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-15T15:55:56Z"
+    },
+    {
+      "id": 774682866,
+      "fullName": "yisol/IDM-VTON",
+      "stars": 5292,
+      "forks": 826,
+      "category": "generative-ai",
+      "pushedAt": "2026-10-27T15:25:41Z"
+    },
+    {
+      "id": 273734636,
+      "fullName": "minar09/awesome-virtual-try-on",
+      "stars": 3238,
+      "forks": 386,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-13T21:12:12Z"
+    },
+    {
+      "id": 1481450359,
+      "fullName": "Ryze-AI-Adgent/shopify-ads-skills",
+      "stars": 133,
+      "forks": 0,
+      "category": "agents",
+      "pushedAt": "2026-12-03T00:19:21Z"
+    },
+    {
+      "id": 706012006,
+      "fullName": "Kedreamix/Linly-Talker",
+      "stars": 3488,
+      "forks": 551,
+      "category": "generative-ai",
+      "pushedAt": "2026-02-10T05:17:05Z"
+    },
+    {
+      "id": 1153563416,
+      "fullName": "dgtldept/claude-marketing",
+      "stars": 264,
+      "forks": 53,
+      "category": "agents",
+      "pushedAt": "2026-12-15T20:02:10Z"
+    },
+    {
+      "id": 1369663769,
+      "fullName": "nexscope-ai/ecommerce-ai-tools",
+      "stars": 175,
+      "forks": 6,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-08T10:47:55Z"
+    },
+    {
+      "id": 1040315335,
+      "fullName": "withoutbg/withoutbg-python",
+      "stars": 1320,
+      "forks": 68,
+      "category": "main-image",
+      "pushedAt": "2026-11-21T20:10:41Z"
+    },
+    {
+      "id": 925617132,
+      "fullName": "chattermate/chattermate.chat",
+      "stars": 204,
+      "forks": 80,
+      "category": "agents",
+      "pushedAt": "2026-12-17T19:37:04Z"
+    },
+    {
+      "id": 823175328,
+      "fullName": "Zheng-Chong/CatVTON-Page",
+      "stars": 1910,
+      "forks": 244,
+      "category": "generative-ai",
+      "pushedAt": "2026-11-12T01:35:43Z"
+    },
+    {
+      "id": 1421166573,
+      "fullName": "orylite/lindyson-ai",
+      "stars": 51,
+      "forks": 22,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-14T22:42:41Z"
+    },
+    {
+      "id": 1168889954,
+      "fullName": "rxpelle/kdp-scout",
+      "stars": 112,
+      "forks": 30,
+      "category": "agents",
+      "pushedAt": "2026-12-13T23:45:52Z"
+    },
+    {
+      "id": 1230459924,
+      "fullName": "coolqoo/1click-ecom-detailpage",
+      "stars": 571,
+      "forks": 78,
+      "category": "a-plus",
+      "pushedAt": "2026-05-16T16:55:25Z"
+    },
+    {
+      "id": 1177410139,
+      "fullName": "itallstartedwithaidea/advertising-hub",
+      "stars": 65,
+      "forks": 22,
+      "category": "agents",
+      "pushedAt": "2026-12-15T15:20:04Z"
+    },
+    {
+      "id": 1310971691,
+      "fullName": "SupercmoHQ/superCMO-skills",
+      "stars": 377,
+      "forks": 46,
+      "category": "agents",
+      "pushedAt": "2026-11-16T22:06:47Z"
+    },
+    {
+      "id": 1279216221,
+      "fullName": "zhengzhentao86/reverse-video-prompt",
+      "stars": 73,
+      "forks": 15,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-10T10:57:13Z"
+    },
+    {
+      "id": 1140185975,
+      "fullName": "vivy-yi/xiaohongshu-skills",
+      "stars": 596,
+      "forks": 89,
+      "category": "agents",
+      "pushedAt": "2026-01-23T00:46:17Z"
+    },
+    {
+      "id": 1242545912,
+      "fullName": "Deltologic/datadoe-mcp",
+      "stars": 18,
+      "forks": 1,
+      "category": "agents",
+      "pushedAt": "2026-12-17T14:58:20Z"
+    },
+    {
+      "id": 1241246510,
+      "fullName": "brajendrak00068/agentic-ai-video-production",
+      "stars": 14,
+      "forks": 1,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-17T13:05:06Z"
+    },
+    {
+      "id": 1172606690,
+      "fullName": "OrcaQubits/agentic-commerce-skills-plugins",
+      "stars": 44,
+      "forks": 18,
+      "category": "agents",
+      "pushedAt": "2026-12-10T17:28:15Z"
+    },
+    {
+      "id": 1329758650,
+      "fullName": "Kianzzz/book-sales-video",
+      "stars": 260,
+      "forks": 53,
+      "category": "generative-ai",
+      "pushedAt": "2026-08-10T11:39:49Z"
+    },
+    {
+      "id": 1079782890,
+      "fullName": "apiguru-app/amazon-scraper-v2",
+      "stars": 252,
+      "forks": 51,
+      "category": "agents",
+      "pushedAt": "2026-11-28T11:53:33Z"
+    },
+    {
+      "id": 992344255,
+      "fullName": "vivoCameraResearch/Magic-TryOn",
+      "stars": 628,
+      "forks": 63,
+      "category": "generative-ai",
+      "pushedAt": "2026-04-30T04:29:47Z"
+    },
+    {
+      "id": 1205663202,
+      "fullName": "zach22-1999/amazon-skills",
+      "stars": 282,
+      "forks": 59,
+      "category": "agents",
+      "pushedAt": "2026-10-15T09:50:27Z"
+    },
+    {
+      "id": 1344948661,
+      "fullName": "Jingyi-Wu-Richael/replicate-video-ad",
+      "stars": 118,
+      "forks": 11,
+      "category": "generative-ai",
+      "pushedAt": "2026-08-24T12:59:02Z"
+    },
+    {
+      "id": 1227887170,
+      "fullName": "yehyakin/hermes-skills",
+      "stars": 10,
+      "forks": 3,
+      "category": "generative-ai",
+      "pushedAt": "2026-12-07T02:34:11Z"
+    },
+    {
+      "id": 958329576,
+      "fullName": "GeLi2001/shopify-mcp",
+      "stars": 253,
+      "forks": 124,
+      "category": "agents",
+      "pushedAt": "2026-04-05T00:29:07Z"
+    },
+    {
+      "id": 1223010147,
+      "fullName": "agentcentral-to/agent-central-mcp",
+      "stars": 7,
+      "forks": 0,
+      "category": "agents",
+      "pushedAt": "2026-12-05T18:37:57Z"
+    },
+    {
+      "id": 1373493582,
+      "fullName": "beatra-ai/ai-product-photography-skill",
+      "stars": 22,
+      "forks": 6,
+      "category": "generative-ai",
+      "pushedAt": "2026-11-28T13:40:30Z"
+    },
+    {
+      "id": 1198685525,
+      "fullName": "Shopify/agent-skills",
+      "stars": 116,
+      "forks": 25,
+      "category": "agents",
+      "pushedAt": "2026-06-17T02:38:22Z"
+    },
+    {
+      "id": 1380586578,
+      "fullName": "amzn/selling-partner-agentic-toolkit",
+      "stars": 65,
+      "forks": 12,
+      "category": "agents",
+      "pushedAt": "2026-11-11T21:22:57Z"
+    },
+    {
+      "id": 1250070490,
+      "fullName": "RoshanGH/mixcut-windows",
+      "stars": 92,
+      "forks": 17,
+      "category": "generative-ai",
+      "pushedAt": "2026-09-22T06:07:57Z"
+    },
+    {
+      "id": 1245267327,
+      "fullName": "WANGLEVY9/VidForge",
+      "stars": 92,
+      "forks": 5,
+      "category": "generative-ai",
+      "pushedAt": "2026-10-21T05:48:46Z"
+    },
+    {
+      "id": 1078757361,
+      "fullName": "neopen/video-clip-agent",
+      "stars": 49,
+      "forks": 6,
+      "category": "generative-ai",
+      "pushedAt": "2026-11-23T09:42:13Z"
+    },
+    {
+      "id": 1359574802,
+      "fullName": "bhavykhatri/amazon-seller-mcp",
+      "stars": 6,
+      "forks": 2,
+      "category": "agents",
+      "pushedAt": "2026-11-30T18:22:56Z"
+    },
+    {
+      "id": 1185169397,
+      "fullName": "RoshanGH/mixed_cut",
+      "stars": 67,
+      "forks": 17,
+      "category": "generative-ai",
+      "pushedAt": "2026-10-26T09:42:39Z"
+    },
+    {
+      "id": 1276791982,
+      "fullName": "Vanszs/Tiktok-Agentic-Video",
+      "stars": 57,
+      "forks": 17,
+      "category": "generative-ai",
+      "pushedAt": "2026-06-22T09:46:31Z"
+    },
+    {
+      "id": 1287936258,
+      "fullName": "liangdabiao/sellersprite-rpa-skills",
+      "stars": 56,
+      "forks": 8,
+      "category": "agents",
+      "pushedAt": "2026-11-14T15:03:04Z"
+    },
+    {
+      "id": 1318009903,
+      "fullName": "yongyingZou/codex-tiktok-video-factory",
+      "stars": 48,
+      "forks": 4,
+      "category": "generative-ai",
+      "pushedAt": "2026-08-19T06:17:58Z"
+    },
+    {
+      "id": 1180497619,
+      "fullName": "lujiaheng-artpivot/openclaw-ecommerce-ad-skills",
+      "stars": 57,
+      "forks": 16,
+      "category": "generative-ai",
+      "pushedAt": "2026-03-13T05:17:25Z"
+    },
+    {
+      "id": 1248334419,
+      "fullName": "liangdabiao/claudesdk-amazon-skills-chat",
+      "stars": 52,
+      "forks": 10,
+      "category": "agents",
+      "pushedAt": "2026-05-29T05:40:34Z"
+    },
+    {
+      "id": 1100799185,
+      "fullName": "mkhsu2002/EC-Designer",
+      "stars": 59,
+      "forks": 34,
+      "category": "generative-ai",
+      "pushedAt": "2026-10-07T03:33:30Z"
+    },
+    {
+      "id": 1466905560,
+      "fullName": "somewherelostt/unfold",
+      "stars": 13,
+      "forks": 1,
+      "category": "generative-ai",
+      "pushedAt": "2026-11-22T19:08:50Z"
+    },
+    {
+      "id": 1148295635,
+      "fullName": "mansournorouzi/amazon-sp-mcp",
+      "stars": 53,
+      "forks": 9,
+      "category": "agents",
+      "pushedAt": "2026-10-17T16:53:41Z"
+    },
+    {
+      "id": 1210330669,
+      "fullName": "zach22-1999/lingxing-mcp",
+      "stars": 46,
+      "forks": 15,
+      "category": "agents",
+      "pushedAt": "2026-07-14T06:35:47Z"
+    },
+    {
+      "id": 1071558560,
+      "fullName": "Shopify/dev-mcp-gemini-cli",
+      "stars": 30,
+      "forks": 4,
+      "category": "agents",
+      "pushedAt": "2026-04-07T18:00:17Z"
+    },
+    {
+      "id": 1249943377,
+      "fullName": "SamurAIGPT/amazon-product-studio",
+      "stars": 21,
+      "forks": 15,
+      "category": "generative-ai",
+      "pushedAt": "2026-09-02T15:03:07Z"
+    },
+    {
+      "id": 1309280330,
+      "fullName": "EbrahimElbagory/claude-fba",
+      "stars": 18,
+      "forks": 5,
+      "category": "agents",
+      "pushedAt": "2026-07-24T18:50:44Z"
+    },
+    {
+      "id": 1222212748,
+      "fullName": "WOHUPA/Amazon-Skills",
+      "stars": 17,
+      "forks": 2,
+      "category": "agents",
+      "pushedAt": "2026-09-14T08:43:57Z"
+    },
+    {
+      "id": 1283848435,
+      "fullName": "kakawaa/Shopro-AI",
+      "stars": 12,
+      "forks": 22,
+      "category": "bullet-points",
+      "pushedAt": "2026-06-28T11:23:33Z"
+    },
+    {
+      "id": 1331782815,
+      "fullName": "nexscope-ai/amazon-data-api",
+      "stars": 10,
+      "forks": 0,
+      "category": "agents",
+      "pushedAt": "2026-11-11T05:54:54Z"
+    },
+    {
+      "id": 1344995501,
+      "fullName": "kritikmodi/product-video-as-code",
+      "stars": 7,
+      "forks": 1,
+      "category": "generative-ai",
+      "pushedAt": "2026-10-28T11:23:45Z"
+    },
+    {
+      "id": 1134320243,
+      "fullName": "MarceauSolutions/amazon-seller-mcp",
+      "stars": 6,
+      "forks": 5,
+      "category": "agents",
+      "pushedAt": "2026-01-14T15:01:52Z"
+    }
+  ]
+}

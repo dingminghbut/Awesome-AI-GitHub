@@ -1,3 +1,4 @@
+import { organize, workflowFor, formatsFor } from "./workflows.js";
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { CATEGORIES } from "./config.js";
@@ -6,6 +7,17 @@ import { fromRoot, readProjectsData } from "./fs.js";
 async function main(): Promise<void> {
   const data = await readProjectsData();
   const errors: string[] = [];
+  const catalog = organize(data);
+  for (const category of catalog.categories) {
+    const html = await readFile(fromRoot("docs", category.slug + ".html"), "utf8");
+    if (!html.includes(category.nameZh) || !html.includes(category.nameEn)) errors.push("Missing guide: " + category.slug);
+  }
+  for (const [name, expected] of Object.entries({ "video-editor": "editing", "image-to-video": "video", "virtual-try-on": "tryon", "video-dubbing": "localize" })) {
+    const result = workflowFor({ name, fullName: "example/" + name, description: "", topics: [] });
+    if (result !== expected) errors.push("Wrong workflow for " + name);
+  }
+  const tags = formatsFor({name: "shopify-mcp", description: "AI agent skills", topics: []});
+  if (tags.length !== 4) errors.push("Multiple tool formats should be recognized.");
 
   if (data.projects.length === 0) {
     errors.push("No projects found in data/projects.json.");

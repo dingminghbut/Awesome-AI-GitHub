@@ -6,14 +6,12 @@
 
 ## 分类快照
 
-- 收录项目：4
+- 收录项目：5
 - 近期活跃项目：2
 - 有文档或主页信号：2
-- 更新时间：Dec 17, 2026, 8:35 AM UTC
+- 更新时间：Dec 18, 2026, 3:13 AM UTC
 
-## 适合谁看
-
-适合 Amazon 和跨境平台团队制作 A+ 内容、品牌增强内容、品牌故事模块和富内容详情页。
+[进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=a-plus)
 
 ## 当前热门
 
@@ -23,6 +21,7 @@
 | 2 | [motiful/product-shots](https://github.com/motiful/product-shots) | A+ 页面生成 | 电商技能, 开源许可, 有文档 | 200 | +0 | +10 | Python | Open-source Claude Code skills that turn one product photo into a full set of e-commerce visuals — main images, A+ detail pages, multi-angle shoots, social posts, and ad creatives. For cross-border sellers on Amazon, Shopify, TikTok Shop. |
 | 3 | [dlazy-ai/ecommerce-skills](https://github.com/dlazy-ai/ecommerce-skills) | A+ 页面生成 | 近期活跃, 电商技能, 开源许可 | 111 | +0 | +6 | JavaScript | 面向电商视觉生产的 Agent 技能库：26 个可组合的 skill.md，覆盖平铺图 → 模特上身 → 裂变套图 → 详情页 → 主图视频 → 投前质检 → 平台合规校验。不锁后端，dLazy / OpenAI / Gemini / fal / Replicate / 火山方舟自带 key 即可，不用摄影棚、不约模特。 |
 | 4 | [AJbeckliy/detail-flow-V2-Ajie](https://github.com/AJbeckliy/detail-flow-V2-Ajie) | A+ 页面生成 | 近期活跃, 电商技能, 开源许可 | 331 | +0 | +3 | Python | A reusable Codex skill for planning, generating, auditing, and delivering ecommerce product detail pages. |
+| 5 | [coolqoo/1click-ecom-detailpage](https://github.com/coolqoo/1click-ecom-detailpage) | A+ 页面生成 | 电商技能 | 571 | — | — | Python | 一键生成高转化跨境电商主图与商品详情页的 AI Agent Skill |
 
 ## 本分类增长项目
 

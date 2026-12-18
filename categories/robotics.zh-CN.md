@@ -9,11 +9,9 @@
 - 收录项目：4
 - 近期活跃项目：3
 - 有文档或主页信号：2
-- 更新时间：Dec 17, 2026, 8:35 AM UTC
+- 更新时间：Dec 18, 2026, 3:13 AM UTC
 
-## 适合谁看
-
-适合关注仓储自动化、货架识别、库存系统、履约配送和零售运营具身智能的开发者。
+[进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=robotics)
 
 ## 当前热门
 
