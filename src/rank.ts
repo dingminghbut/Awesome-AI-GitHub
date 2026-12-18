@@ -353,17 +353,7 @@ function escapeRegExp(value: string): string {
 
 function findBaseline(snapshots: Snapshot[], today: string, days: number): Snapshot | null {
   const targetDate = dateBefore(today, days);
-  const olderThanTarget = snapshots
-    .filter((snapshot) => snapshot.date <= targetDate)
-    .sort((a, b) => b.date.localeCompare(a.date));
-
-  if (olderThanTarget[0]) {
-    return olderThanTarget[0];
-  }
-
-  return snapshots
-    .filter((snapshot) => snapshot.date < today)
-    .sort((a, b) => b.date.localeCompare(a.date))[0] ?? null;
+  return snapshots.find(snapshot => snapshot.date === targetDate) ?? null;
 }
 
 function snapshotStars(snapshot: Snapshot | null): Map<number, number> {

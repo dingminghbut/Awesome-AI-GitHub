@@ -1,3 +1,4 @@
+import { recognizedLicense } from "./facets.js";
 import { CATEGORIES, COMMERCE_PLATFORM_KEYWORDS, COMMERCE_SKILL_KEYWORDS } from "./config.js";
 import { daysBetweenUtc } from "./date.js";
 import type { Project, ProjectsFile } from "./types.js";
@@ -98,11 +99,11 @@ export function projectSignals(project: Project): ProjectSignal[] {
     signals.push({ slug: "active", en: "Recently active", zh: "近期活跃" });
   }
 
-  if (containsAny(text, [...COMMERCE_SKILL_KEYWORDS, ...COMMERCE_PLATFORM_KEYWORDS, "seller", "merchant", "commerce", "retail"])) {
+  if (containsAny(text, ["skill", "技能"]) && containsAny(text, [...COMMERCE_SKILL_KEYWORDS, ...COMMERCE_PLATFORM_KEYWORDS, "seller", "merchant", "commerce", "retail"])) {
     signals.push({ slug: "commerce-skill", en: "Commerce skill", zh: "电商技能" });
   }
 
-  if (project.license !== "Unknown" && project.license !== "NOASSERTION") {
+  if (recognizedLicense(project.license)) {
     signals.push({ slug: "open-license", en: "Open license", zh: "开源许可" });
   }
 

@@ -74,6 +74,7 @@ export type GitHubSearchResponse = {
 };
 
 export type Project = {
+  addedAt?: string;
   id: number;
   name: string;
   fullName: string;

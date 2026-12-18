@@ -1,4 +1,6 @@
-import { catalogCategories, sections, formatsFor } from "./workflows.js";
+import { navigation, taskLabels, roots } from "./directory.js";
+import { facets, facetOptions } from "./facets.js";
+import { catalogCategories } from "./workflows.js";
 import { catalogStyles, illustration } from "./catalog.js";
 import { CATEGORIES, REPOSITORY, SETTINGS } from "./config.js";
 import { formatDateTime } from "./date.js";
@@ -38,9 +40,7 @@ ${shortTable(topNew, "en")}
 
 ## Categories
 
-${data.categories
-  .map((category) => `- [**${category.nameEn}**](${REPOSITORY.pagesUrl}${category.slug}.html) (${category.count}) - ${category.descriptionEn}`)
-  .join("\n")}
+${paths(data,"en")}
 
 ## Contributing
 
@@ -81,9 +81,7 @@ ${shortTable(topNew, "zh")}
 
 ## 分类
 
-${data.categories
-  .map((category) => `- [**${category.nameZh}**](${REPOSITORY.pagesUrl}${category.slug}.html) (${category.count}) - ${category.descriptionZh}`)
-  .join("\n")}
+${paths(data,"zh")}
 
 ## 参与贡献
 
@@ -109,7 +107,7 @@ Awesome AI GitHub is designed for people building AI-powered commerce products, 
 
 ## Choose Your Path
 
-${data.categories.filter(c => c.count).map(c => "- [" + c.nameEn + "](" + REPOSITORY.pagesUrl + c.slug + ".html?lang=en)" + " · " + c.descriptionEn).join("\n")}
+${paths(data,"en")}
 
 ## How To Read The Signals
 
@@ -152,7 +150,7 @@ Awesome AI GitHub 面向做 AI + 电商的人：不用每天手动刷多个榜�
 
 ## 按你的目标进入
 
-${data.categories.filter(c => c.count).map(c => "- [" + c.nameZh + "](" + REPOSITORY.pagesUrl + c.slug + ".html?lang=zh)" + " · " + c.descriptionZh).join("\n")}
+${paths(data,"zh")}
 
 ## 怎么看标签
 
@@ -184,7 +182,12 @@ ${projectTable(rising, "zh")}
 }
 
 export function renderPage(data: ProjectsFile): string {
-  const safeJson = JSON.stringify({ ...data, projects: data.projects.map(p => ({ ...p, formats: formatsFor(p) })) }).replaceAll("<", "\\u003c");
+  const featured = new Set(["xianyu110/ecommerce-image-skills","superjack2050/1688-cli","amzn/selling-partner-agentic-toolkit","AgriciDaniel/claude-ads","heygen-com/hyperframes","jianchang512/pyvideotrans","tesseract-ocr/tesseract","n8n-io/n8n","shopware/shopware","Bytedesk/bytedesk","CoderAndyLee/amz-review-analysis-skill","yapengl490-cmd/order-policy-assistant","imgly/background-removal-js","xianyu110/ecommerce-video-skills","GeLi2001/shopify-mcp","nexscope-ai/Amazon-Skills","nplszfl/OmniTradeERP","microsoft/playwright"]);
+  const projects = data.projects.map(p => {
+    const {id,fullName,description,url,language,license,category,stars,weeklyStars,dailyStars,dailyMissing,weeklyMissing,weeklyStarsCapped,dailyStarsCapped,pushedAt,topics} = p;
+    return {id,fullName,description,url,language,license,category,stars,weeklyStars,dailyStars,dailyMissing,weeklyMissing,weeklyStarsCapped,dailyStarsCapped,pushedAt,topics,addedAt:p.addedAt ?? p.fetchedAt,...taskLabels(p),tags:facets(p),featured:featured.has(fullName)};
+  });
+  const safeJson = JSON.stringify({ ...data, projects }).replaceAll("<", "\\u003c");
   const safePickIds = JSON.stringify(todaysPicks(data.projects).map((project) => project.id));
   const safeProjectSignals = JSON.stringify(
     Object.fromEntries(data.projects.map((project) => [project.id, projectSignals(project)]))
@@ -211,6 +214,8 @@ export function renderPage(data: ProjectsFile): string {
       <div class="top-actions">
         <button class="button active" id="languageEn" type="button">EN</button>
         <button class="button" id="languageZh" type="button">中文</button>
+        <a class="button" href="workflows.html" data-localized-link="workflows.html" data-i18n="recipes">Workflows</a>
+        <a class="button" href="https://github.com/dingminghbut/Awesome-AI-GitHub/issues/new?template=suggest-project.yml" data-i18n="suggestProject">Suggest project</a>
         <a class="button" href="start-here.html" data-localized-link="start-here.html" data-i18n="startHere">Start Here</a>
         <a class="button" href="weekly.html" data-localized-link="weekly.html" data-i18n="weeklyDigest">Weekly</a>
         <a class="button" href="methodology.html" data-localized-link="methodology.html" data-i18n="methodology">Methodology</a>
@@ -242,22 +247,27 @@ export function renderPage(data: ProjectsFile): string {
       </aside>
       <div class="panel">
         <div class="panel-header">
-          <h2><span id="listTitle"></span> <span id="resultCount" aria-live="polite"></span></h2>
+          <h2><span tabindex="-1" id="listTitle"></span> <span id="resultCount" aria-live="polite"></span></h2>
           <select id="order">
             <option value="default" data-i18n="defaultOrder"></option>
+            <option value="dailyStars" data-i18n="dayOrder"></option>
+            <option value="addedAt" data-i18n="newOrder"></option>
+            <option value="picks" data-i18n="editors"></option>
             <option value="weeklyStars" data-i18n="weekly"></option>
             <option value="stars" data-i18n="starOrder"></option>
             <option value="pushedAt" data-i18n="recent"></option>
           </select>
         </div>
         <div id="taskHelp" hidden><span></span> <a data-i18n="guides"></a></div>
-        <div id="formats" role="group">
-          <button data-format="all" data-i18n="allFormats"></button>
-          <button data-format="Agent">Agent</button><button data-format="MCP">MCP</button>
-          <button data-format="Skill">Skill</button><button data-format="AI">AI</button>
+        <div id="subnav" hidden></div>
+        <div id="facets"></div>
+        <div class="tools">
+          <span data-i18n="missing"></span>
+          <a href="workflows.html" data-localized-link="workflows.html" data-i18n="recipes"></a>
+          <button type="button" id="clear" data-i18n="reset"></button>
         </div>
-        <p class="growth-note" data-i18n="missing"></p>
         <div id="projectList"></div>
+        <div id="pager" hidden><button data-i18n="prev"></button><span></span><button data-i18n="next"></button></div>
       </div>
     </section>
     <section aria-label="Today's picks">
@@ -282,7 +292,8 @@ export function renderPage(data: ProjectsFile): string {
       en: {
         heroTitle: "Commerce AI Index",
         research:"Research", images:"Product images", video:"Generate video", editing:"Edit video",
-        missing:"— indicates unavailable growth data.",
+        missing:"Tags reflect repo descriptions. A dash means growth is unknown.",
+        recipes:"Workflows",multi:"Subtasks can overlap. Each repository is counted once in its main category.",prev:"Previous",next:"Next",dayOrder:"24h growth",newOrder:"Recently added",editors:"Editor’s picks",
         defaultOrder:"Recommended", weekly:"7-day growth", starOrder:"Most stars", recent:"Last updated", sort:"Sort by", allFormats:"All types", reset:"Clear filters",
         startHere: "Start Here",
         weeklyDigest: "Weekly",
@@ -307,7 +318,8 @@ export function renderPage(data: ProjectsFile): string {
       zh: {
         heroTitle: "电商 AI 工具目录",
         research:"选品分析", images:"商品图", video:"视频生成", editing:"视频剪辑",
-        missing:"增星栏的 — 表示暂无数据。",
+        missing:"标签按仓库资料识别，子类可重叠。增星栏的 — 表示暂无数据。",
+        recipes:"运营工作流",multi:"每个项目只归入一个一级类目，可匹配多个子类。",prev:"上一页",next:"下一页",dayOrder:"今日增长",newOrder:"最新收录",editors:"编辑精选",
         defaultOrder:"综合排序", weekly:"近 7 天增星", starOrder:"累计 Stars", recent:"最近更新", sort:"排序", allFormats:"全部类型", reset:"清空筛选",
         startHere: "从这里开始",
         weeklyDigest: "周报",
@@ -332,18 +344,40 @@ export function renderPage(data: ProjectsFile): string {
     };
 
     let language = initialLanguage();
-    const sections = ${JSON.stringify(sections.map(s => ({ en: s.en, zh: s.zh, slugs: s.items.map(item => item.slug) })))};
+    const roots = ${JSON.stringify(navigation)}.filter(r => data.projects.some(p => p.root === r.slug));
     const topics = new Map(data.categories.map(c => [c.slug, c]));
     const params = new URLSearchParams(location.search);
     const requested = params.get("task");
-    let activeCategory = topics.get(requested)?.count ? requested : "all";
+    const root = roots.find(r => r.slug === requested || r.children.includes(requested));
+    let activeCategory = root?.slug || "all";
+    let sub = root?.sub.some(s => s.id === params.get("sub")) ? params.get("sub") :
+      root && root.slug !== requested ? root.sub[root.children.indexOf(requested)].id : "all";
     let query = params.get("q") || "";
-    const formats = document.getElementById("formats");
-    let kind = [...formats.children].some(b => b.dataset.format === params.get("type")) ? params.get("type") : "all";
+    const options = ${JSON.stringify(facetOptions)};
+    options.license = ["known","unknown"];
+    const fields = Object.keys(options);
+    const names = {
+      zh:{ platform:"平台",type:"工具类型",usage:"使用方式",env:"适配环境",license:"许可证",known:"常见开源许可",unknown:"其他或待核实",noCode:"无需编程",local:"本地 / 自托管",online:"在线 / 网页",api:"提及 API 密钥",API:"API / SDK",Desktop:"桌面应用",Web:"网页应用",Extension:"浏览器插件",Model:"模型",Dataset:"数据集",Workflow:"工作流",Prompt:"提示词",Awesome:"资源合集",Taobao:"淘宝",Tmall:"天猫",JD:"京东",Pinduoduo:"拼多多",Douyin:"抖音",Kuaishou:"快手",Xiaohongshu:"小红书",Lingxing:"领星",Jushuitan:"聚水潭",SellerSprite:"卖家精灵",Feishu:"飞书",TikTok:"TikTok",Amazon:"Amazon 亚马逊",Rakuten:"Rakuten 乐天"},
+      en:{ platform:"Platform",type:"Tool type",usage:"Usage",env:"Environment",license:"License",known:"Common open licenses",unknown:"Other / unverified",noCode:"No code",local:"Local / self-hosted",online:"Online / web",api:"API key mentioned",API:"API / SDK",Desktop:"Desktop app",Web:"Web app",Extension:"Browser extension",Awesome:"Awesome list" }
+    };
+    function label(value) { return names[language][value] || value; }
+    const filters = document.getElementById("facets");
+    const choices = {};
+    for (const key of fields) {
+      const select = document.createElement("select");
+      select.id = "filter-" + key;
+      select.dataset.key = key;
+      const wrapper = document.createElement("label");
+      wrapper.append(document.createElement("span"),select);
+      filters.append(wrapper);
+      choices[key] = options[key].includes(params.get(key)) ? params.get(key) : "all";
+    }
+    const size = 24;
+    let page = Math.max(1, Number.parseInt(params.get("page"),10)||1);
+    const order = document.getElementById("order");
+    if ([...order.options].some(o => o.value === params.get("sort"))) order.value = params.get("sort");
     const search = document.getElementById("search");
     search.value = query;
-    const order = document.getElementById("order");
-    if (["weeklyStars", "stars", "pushedAt"].includes(params.get("sort"))) order.value = params.get("sort");
     const projectList = document.getElementById("projectList");
     const categorySelect = document.getElementById("categorySelect");
     const categoryChips = document.getElementById("categoryChips");
@@ -351,6 +385,39 @@ export function renderPage(data: ProjectsFile): string {
     const resultCount = document.getElementById("resultCount");
     const languageEn = document.getElementById("languageEn");
     const languageZh = document.getElementById("languageZh");
+    const pager = document.getElementById("pager");
+    const normalized = text => text.toLowerCase().replaceAll("亚马逊","amazon").replaceAll("卖家精灵","sellersprite").replaceAll("领星","lingxing").trim();
+    const index = data.projects.map(p => {
+      const c = topics.get(p.category);
+      const parent = roots.find(r => r.slug === p.root);
+      const related = parent.sub.filter(s => p.sub.includes(s.id)).flatMap(s => [s.zh,s.en]);
+      const tags = fields.flatMap(k => p.tags[k]).flatMap(v => [v,names.zh[v] || "",names.en[v] || ""]);
+      return normalized([p.fullName,p.description,p.language,p.license,...p.topics,...tags,...related,parent.zh,parent.en,c.nameZh,c.nameEn].join(" "));
+    });
+    function refreshFacets(rows) {
+      for (const key of fields) {
+        const select = document.getElementById("filter-" + key);
+        const subset = rows.filter(p => (activeCategory === "all" || p.root === activeCategory && (sub === "all" || p.sub.includes(sub))) && matchesFields(p,key));
+        const counts = new Map();
+        for (const p of subset) for (const item of p.tags[key]) counts.set(item,1+(counts.get(item)||0));
+        select.parentElement.firstChild.textContent = label(key);
+        select.setAttribute("aria-label",label(key));
+        const all = new Option((language === "zh" ? "全部" : "All") + " (" + subset.length + ")","all");
+        const entries = options[key].map(value => {
+          const count = counts.get(value)||0;
+          const option = new Option(label(value) + " (" + count + ")",value);
+          option.disabled = !count && value !== choices[key];
+          return option;
+        });
+        select.replaceChildren(all,...entries.sort((a,b) => Number(a.disabled)-Number(b.disabled)));
+        select.value = choices[key];
+        select.classList.toggle("selected", choices[key] !== "all");
+      }
+    }
+    function matchesFields(p,skip) {
+      return fields.every(key => key === skip || choices[key] === "all" || p.tags[key].includes(choices[key]));
+    }
+
 
     function t(key) { return labels[language][key]; }
     function categoryName(category) { return language === "zh" ? category.nameZh : category.nameEn; }
@@ -378,58 +445,59 @@ export function renderPage(data: ProjectsFile): string {
 
     function renderFilters(matches) {
       const counts = new Map([["all", matches.length]]);
-      for (const p of matches) counts.set(p.category, (counts.get(p.category) || 0) + 1);
-      const all = {slug:"all", nameEn:labels.en.all, nameZh:labels.zh.all};
-      const option = c => new Option(categoryName(c) + " (" + (counts.get(c.slug) || 0) + ")", c.slug);
-      const button = c => {
+      for (const p of matches) counts.set(p.root, (counts.get(p.root)||0)+1);
+      const items = [{ slug:"all", zh:labels.zh.all, en:labels.en.all }, ...roots];
+      categorySelect.replaceChildren(...items.map(c => new Option(c[language] + " (" + (counts.get(c.slug)||0) + ")", c.slug)));
+      categorySelect.value = activeCategory;
+      categoryChips.innerHTML = items.map(c => {
         const selected = activeCategory === c.slug;
         return '<button class="chip' + (selected ? ' active' : '') + '" aria-pressed="' + selected +
-          '" type="button" data-category="' + escapeHtml(c.slug) + '">' +
-          escapeHtml(categoryName(c)) + '<span class="count">' + (counts.get(c.slug) || 0) + '</span></button>';
-      };
-      categorySelect.replaceChildren(option(all));
-      let html = button(all);
-      for (const section of sections) {
-        const items = section.slugs.map(slug => topics.get(slug)).filter(c => c.count);
-        if (!items.length) continue;
-        const group = document.createElement("optgroup");
-        group.label = section[language];
-        group.append(...items.map(option));
-        categorySelect.append(group);
-        html += '<section><h3>' + escapeHtml(group.label) + '</h3>' + items.map(button).join("") + '</section>';
+          '" type="button" data-category="' + c.slug + '">' + escapeHtml(c[language]) +
+          '<span class="count">' + (counts.get(c.slug)||0) + '</span></button>';
+      }).join("");
+      const chosen = roots.find(r => r.slug === activeCategory);
+      document.getElementById("listTitle").textContent = chosen ? chosen[language] : t("trending");
+      const subnav = document.getElementById("subnav");
+      subnav.hidden = !chosen?.sub.length;
+      if (chosen) {
+        const parts = [{id:"all",zh:"全部",en:"All"},...chosen.sub.filter(s => data.projects.some(p => p.sub.includes(s.id)))];
+        subnav.innerHTML = parts.map(part => {
+          const count = matches.filter(p => p.root === activeCategory && (part.id === "all" || p.sub.includes(part.id))).length;
+          return '<button type="button" aria-pressed="' + (part.id === sub) + '" data-sub="' + part.id + '">' +
+            escapeHtml(part[language]) + ' <small>' + count + '</small></button>';
+        }).join("");
       }
-      categorySelect.value = activeCategory;
-      categoryChips.innerHTML = html;
-      const selected = topics.get(activeCategory);
-      document.getElementById("listTitle").textContent = selected ? categoryName(selected) : t("trending");
       const help = document.getElementById("taskHelp");
-      help.hidden = !selected;
-      if (selected) {
-        help.querySelector("span").textContent = language === "zh" ? selected.descriptionZh : selected.descriptionEn;
-        help.querySelector("a").href = localizedHref(selected.slug + ".html");
+      help.hidden = !chosen;
+      if (chosen) {
+        help.querySelector("span").textContent = chosen.children.length > 1 ? t("multi") :
+          topics.get(chosen.slug)[language === "zh" ? "descriptionZh" : "descriptionEn"];
+        help.querySelector("a").href = localizedHref(chosen.slug + ".html");
       }
     }
 
     function filteredProjects() {
-      formats.setAttribute("aria-label", t("allFormats"));
-      for (const b of formats.children) b.setAttribute("aria-pressed", b.dataset.format === kind);
-      const terms = query.toLowerCase().replaceAll("亚马逊","amazon").replaceAll("卖家精灵","sellersprite").replaceAll("领星","lingxing").trim().split(/\\s+/);
-      const matches = data.projects.filter(p => {
-        if (kind !== "all" && !p.formats.includes(kind)) return false;
-        const c = topics.get(p.category);
-        const text = [p.fullName, p.description.replaceAll("亚马逊","amazon").replaceAll("卖家精灵","sellersprite").replaceAll("领星","lingxing"), p.language, p.license, p.topics.join(" "), p.formats.join(" "), c.nameZh, c.nameEn].join(" ").toLowerCase();
-        return terms.every(term => text.includes(term));
-      });
-      renderFilters(matches);
-      const projects = matches.filter(p => activeCategory === "all" || p.category === activeCategory);
+      const terms = normalized(query).split(/\\s+/);
       const key = order.value;
-      if (key === "pushedAt") projects.sort((a,b) => b.pushedAt.localeCompare(a.pushedAt));
-      else if (key === "stars" || key === "weeklyStars") projects.sort((a,b) => key === "weeklyStars" ? (b.weeklyMissing ? -1 : b[key]) - (a.weeklyMissing ? -1 : a[key]) : b[key] - a[key]);
-      else projects.sort((a,b) => Number(a.category === "other") - Number(b.category === "other"));
+      const rows = data.projects.filter((p,i) =>
+        (key !== "picks" || p.featured) && (key !== "weeklyStars" || !p.weeklyMissing) &&
+        (key !== "dailyStars" || !p.dailyMissing) && terms.every(term => index[i].includes(term)));
+      refreshFacets(rows);
+      const matches = rows.filter(p => matchesFields(p));
+      renderFilters(matches);
+      const projects = matches.filter(p => activeCategory === "all" || p.root === activeCategory && (sub === "all" || p.sub.includes(sub)));
+      if (key === "pushedAt" || key === "addedAt") projects.sort((a,b) => b[key].localeCompare(a[key]));
+      else if (["stars","weeklyStars","dailyStars"].includes(key)) projects.sort((a,b) => b[key] - a[key]);
+      else projects.sort((a,b) => Number(a.category === "other") - Number(b.category === "other") || Number(b.featured) - Number(a.featured));
+      const pages = Math.max(1,Math.ceil(projects.length/size));
+      page = Math.min(page,pages);
+      pager.hidden = pages === 1;
+      pager.querySelector("span").textContent = page + " / " + pages;
+      pager.firstElementChild.disabled = page === 1;
+      pager.lastElementChild.disabled = page === pages;
       syncUrlLanguage();
       return projects;
     }
-
 
 
     function renderProjects() {
@@ -440,20 +508,20 @@ export function renderPage(data: ProjectsFile): string {
         return;
       }
 
-      projectList.innerHTML = projects
+      projectList.innerHTML = projects.slice((page-1)*size,page*size)
         .map((project, index) => {
-          const category = data.categories.find((item) => item.slug === project.category);
-          const categoryLabel = category ? categoryName(category) : project.category;
+          const category = roots.find(r => r.slug === project.root);
+          const categoryLabel = category?.[language] ?? project.category;
           const signals = signalBadges(project);
           return (
             '<article class="project">' +
-              '<span class="position">' + String(index + 1).padStart(2, '0') + '</span>' +
+              '<span class="position">' + String((page-1)*size + index + 1).padStart(2, '0') + '</span>' +
               '<div class="project-main">' +
-                '<div class="project-title"><a href="' + escapeHtml(project.url) + '">' + escapeHtml(project.fullName) + '</a><span class="badge">' + escapeHtml([categoryLabel, ...project.formats].join(" · ")) + '</span></div>' +
+                '<div class="project-title"><a href="' + escapeHtml(project.url) + '">' + escapeHtml(project.fullName) + '</a><span class="badge">' + escapeHtml([categoryLabel, ...project.tags.platform.slice(0,3).map(label), ...project.tags.type.map(label), ...project.tags.usage.map(label), ...project.tags.env.map(label)].join(" · ")) + '</span></div>' +
                 '<p class="description">' + escapeHtml(project.description) + '</p>' +
                 '<div class="meta">' +
                   '<span>' + escapeHtml(project.language) + '</span>' +
-                  '<span>' + escapeHtml(project.license) + '</span>' +
+                  '<span>' + escapeHtml(project.tags.license[0] === "unknown" ? label("unknown") : project.license) + '</span>' +
                   '<span>' + t("pushed") + ' ' + escapeHtml(project.pushedAt.slice(0, 10)) + '</span>' +
                 '</div>' +
                 signals +
@@ -535,45 +603,62 @@ export function renderPage(data: ProjectsFile): string {
     function syncUrlLanguage() {
       const url = new URL(window.location.href);
       url.searchParams.set("lang", language);
-      for (const [key, value] of Object.entries({ task:activeCategory, type:kind, q:query.trim(), sort:order.value })) {
+      for (const [key, value] of Object.entries({ task:activeCategory, sub, ...choices, page:page === 1 ? "" : page, q:query.trim(), sort:order.value })) {
         if (!value || (key !== "q" && (value === "all" || value === "default"))) url.searchParams.delete(key);
         else url.searchParams.set(key, value);
       }
       window.history.replaceState(null, "", url);
     }
 
-    search.addEventListener("input", (event) => {
-      query = event.target.value;
-      renderProjects();
-    });
-
-    function selectTask(task) {
-      activeCategory = task;
-      renderProjects();
-    }
-    order.addEventListener("change", renderProjects);
-    formats.addEventListener("click", event => {
-      const button = event.target.closest("[data-format]");
-      if (!button) return;
-      kind = button.dataset.format;
-      renderProjects();
-    });
-    projectList.addEventListener("click", event => {
-      if (event.target.id !== "reset") return;
+    function change() { page = 1; renderProjects(); }
+    function clearAll(task = "all") {
       search.value = query = "";
-      kind = "all";
-      selectTask("all");
-      search.focus();
+      for (const key of fields) choices[key] = "all";
+      const parent = roots.find(r => r.slug === task || r.children.includes(task));
+      activeCategory = parent?.slug || "all";
+      sub = parent && parent.slug !== task ? parent.sub[parent.children.indexOf(task)].id : "all";
+      order.value = "default";
+      change();
+    }
+    function selectTask(task) {
+      const parent = roots.find(r => r.slug === task || r.children.includes(task));
+      activeCategory = parent?.slug || "all";
+      sub = parent && parent.slug !== task ? parent.sub[parent.children.indexOf(task)].id : "all";
+      change();
+    }
+    search.addEventListener("input", () => {query = search.value; change()});
+    order.onchange = change;
+    filters.onchange = event => {
+      choices[event.target.dataset.key] = event.target.value;
+      change();
+    };
+    document.getElementById("clear").onclick = () => clearAll();
+    projectList.addEventListener("click", event => {
+      if (event.target.id === "reset") clearAll();
     });
+    pager.onclick = event => {
+      if (event.target.tagName !== "BUTTON") return;
+      page += event.target === pager.firstElementChild ? -1 : 1;
+      renderProjects();
+      document.querySelector(".panel-header").scrollIntoView();
+      document.getElementById("listTitle").focus({preventScroll:true});
+    };
     for (const shortcut of document.querySelectorAll("[data-task]")) {
-      shortcut.hidden = !topics.get(shortcut.dataset.task)?.count;
+      shortcut.hidden = !roots.some(r => r.slug === shortcut.dataset.task || r.children.includes(shortcut.dataset.task));
       shortcut.onclick = () => {
-        search.value = query = "";
-        kind = "all";
-        selectTask(shortcut.dataset.task);
+        clearAll(shortcut.dataset.task);
         document.querySelector(".content-grid").scrollIntoView({block:"start"});
       };
     }
+
+
+    document.getElementById("subnav").onclick = event => {
+      const target = event.target.closest("button");
+      if (!target) return;
+      sub = target.dataset.sub;
+      change();
+      document.querySelector('#subnav [aria-pressed="true"]').focus({preventScroll:true});
+    };
     categorySelect.onchange = () => selectTask(categorySelect.value);
     categoryChips.addEventListener("click", event => {
       const button = event.target.closest("[data-category]");
@@ -618,12 +703,12 @@ Awesome AI GitHub is a daily AI open-source radar. It is designed to help people
 ## Growth Numbers
 
 - A value like \`+200+\` means GitHub returned at least 200 recent stars. The trailing \`+\` appears when the updater hits the configured recent-stargazer page limit.
-- When recent stargazer lookup is unavailable, the updater falls back to daily snapshots.
+- Daily refreshes compare public star counts with snapshots from one or seven days earlier. A dash means no comparable observation.
 - These numbers are discovery signals, not financial, academic, or product-quality guarantees.
 
 ## Categories
 
-Each project has one primary task. Agent, MCP, Skill and AI labels can overlap and are inferred from names, descriptions and topics. Raw data retains discovery tags. Daily updates prioritize reviewed tools, then fill remaining slots by relevance and activity. Video production tools do not require commerce keywords.
+Each project has one primary task. Subtasks, platforms, types and usage labels are inferred from public descriptions, topics and names. A mention does not confirm compatibility. New search entries require a recognized license identifier. Other licenses and missing metadata are listed separately. Automated daily searches rotate through the query list every three days. The oldest 180 records are rechecked each run when authenticated. The catalog limit is 3,000.
 
 ${data.categories.map((category) => `- **${category.nameEn}** - ${category.descriptionEn}`).join("\n")}
 
@@ -660,12 +745,12 @@ Awesome AI GitHub 是一个每日 AI 开源雷达。目标不是只展示历史�
 ## 增星数字说明
 
 - \`+200+\` 表示 GitHub 至少返回了 200 个近期 stars；末尾 \`+\` 代表触达了当前抓取上限。
-- 如果最近 stargazer 查询失败，脚本会退回每日快照差值。
+- 每日刷新时只对比前一天或七天前的星数快照。没有可比数据时显示 —。
 - 这些数字是发现信号，不代表质量保证、投资建议或学术排名。
 
 ## 分类
 
-首页按主要任务归类，每个项目只计一次。Agent、MCP、Skill 和 AI 依据仓库名、描述与主题识别，可以重叠。原始数据保留采集标签。每日更新优先保留已核对用途的项目，再按热度补充新项目。视频制作等通用工具不要求包含电商关键词。
+每个项目只归入一个一级类目，子类可重叠。平台、使用方式和适配环境根据仓库名、主题和简介识别，表示资料中有相关线索，兼容性请以项目文档为准。新增项目须识别出常见开源许可证，旧项目的其他许可和缺失信息单独列出。每天轮换搜索，三天覆盖一轮，每次在授权可用时复查最久未更新的 180 个项目。目录上限为 3,000。
 
 ${data.categories.map((category) => `- **${category.nameZh}** - ${category.descriptionZh}`).join("\n")}
 
@@ -789,7 +874,7 @@ export function renderCategoryMarkdown(data: ProjectsFile, categorySlug: string,
   const projects = data.projects
     .filter((project) => project.category === category.slug)
     .sort((a, b) => b.hotScore - a.hotScore || b.weeklyStars - a.weeklyStars || b.stars - a.stars);
-  const topProjects = projects;
+  const topProjects = projects.slice(0,30);
   const fastMovers = projects.filter(p => !p.weeklyMissing)
     .sort((a, b) => b.weeklyStars - a.weeklyStars || b.dailyStars - a.dailyStars || b.hotScore - a.hotScore || b.stars - a.stars)
     .slice(0, 10);
@@ -907,7 +992,7 @@ function newestProjects(projects: Project[], referenceDate: string): Project[] {
 }
 
 function escapeMarkdown(value: string): string {
-  return value.replaceAll("|", "\\|").replaceAll("\n", " ").trim();
+  return value.replaceAll("<", "‹").replaceAll(">", "›").replaceAll("[", "［").replaceAll("]", "］").replaceAll("|", "\\|").replaceAll("\n", " ").trim();
 }
 
 function formatNumber(value: number): string {
@@ -1197,7 +1282,7 @@ function inlineMarkdown(value: string): string {
   let html = escapeHtml(value);
   html = html.replace(/`([^`]+)`/g, "<code>$1</code>");
   html = html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
-  html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
+  html = html.replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2">$1</a>');
   return html;
 }
 
@@ -1208,4 +1293,52 @@ function escapeHtml(value: string): string {
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#039;");
+}
+
+function paths(data: ProjectsFile, lang: "zh" | "en", only?: string) {
+  const lines: string[] = [];
+  for (const root of roots) {
+    if (only && root.slug !== only) continue;
+    const items = data.projects.filter(p => root.children.includes(p.category));
+    if (!items.length) continue;
+    const href = REPOSITORY.pagesUrl + "?lang=" + lang + "&task=" + root.slug;
+    lines.push("- [" + root[lang] + " (" + items.length + ")](" + href + ") · " + root.sub.flatMap(item => {
+      const count = items.filter(p => taskLabels(p).sub.includes(item.id)).length;
+      return count ? ["[" + item[lang] + "](" + href + "&sub=" + item.id + ")"] : [];
+    }).join(" / "));
+  }
+  return lines.join("\n");
+}
+
+const sequences = [
+  ["上架新品", "Launch a product", "research", "sourcing", "listing", "visual", "growth"],
+  ["制作跨境短视频", "Localize a video ad", "production&sub=production-1", "production&sub=production-2", "audio", "localize", "social"],
+  ["从评论改进商品", "Improve a listing", "reviews", "service", "listing", "analytics"],
+  ["运营直播间", "Plan a shopping stream", "creator", "production&sub=production-3", "live", "crm"],
+  ["复盘店铺利润", "Review store margins", "integration", "analytics", "finance", "fulfillment"],
+  ["搭建独立站", "Launch a storefront", "platform", "shopping", "crm", "compliance", "operations"]
+];
+
+export function renderWorkflows(data: ProjectsFile, only?: string) {
+  const root = roots.find(r => r.slug === only);
+  function body(lang: "zh" | "en") {
+    const title = root?.[lang] ?? (lang === "zh" ? "电商运营工作流" : "Commerce workflows");
+    const lines = ["# " + title,"",lang === "zh" ? "点击步骤查看对应工具。一级类目按主要用途计数，子类可以重叠。" : "Select a step to find tools. Main categories are exclusive. Subtasks may overlap.",""];
+    if (!root) for (const row of sequences) {
+      lines.push("## " + row[lang === "zh" ? 0 : 1], "");
+      lines.push(row.slice(2).map((query,index) => {
+        const [slug,sub] = query.split("&sub=");
+        const task = roots.find(r => r.slug === slug)!;
+        const name = task.sub.find(s => s.id === sub)?.[lang] ?? task[lang];
+        return "[" + (index+1) + ". " + name + "](" + REPOSITORY.pagesUrl + "?lang=" + lang + "&task=" + query + ")";
+      }).join(" → "), "");
+    }
+    lines.push(lang==="zh"?"## 任务目录":"## Task directory","",paths(data,lang,only));
+    if (root) for (const slug of root.children) {
+      const c = catalogCategories.find(c => c.slug === slug)!;
+      lines.push("- [" + (lang === "zh" ? c.nameZh : c.nameEn) + "](" + REPOSITORY.pagesUrl + c.slug + ".html?lang=" + lang + ")");
+    }
+    return lines.join("\n");
+  }
+  return renderArticlePage({title:root?.en ?? "Workflows",titleZh:root?.zh ?? "运营工作流",bodyEn:body("en"),bodyZh:body("zh")});
 }

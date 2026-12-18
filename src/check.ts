@@ -1,3 +1,4 @@
+import { roots,taskLabels } from "./directory.js";
 import { organize, workflowFor, formatsFor } from "./workflows.js";
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
@@ -8,6 +9,13 @@ async function main(): Promise<void> {
   const data = await readProjectsData();
   const errors: string[] = [];
   const catalog = organize(data);
+  const ids = new Set(catalog.projects.map(p => p.id));
+  if (ids.size !== catalog.projects.length) errors.push("Duplicate repository IDs");
+  const mapped = catalog.projects.map(taskLabels);
+  for (const r of roots.filter(r => r.slug !== "other")) {
+    if (!mapped.some(m => m.root === r.slug)) errors.push("Empty category: " + r.slug);
+    if (!existsSync(fromRoot("docs", r.slug + ".html"))) errors.push("Missing root guide: " + r.slug);
+  }
   for (const category of catalog.categories) {
     const html = await readFile(fromRoot("docs", category.slug + ".html"), "utf8");
     if (!html.includes(category.nameZh) || !html.includes(category.nameEn)) errors.push("Missing guide: " + category.slug);

@@ -20,30 +20,42 @@ Awesome AI GitHub is a daily AI open-source radar. It is designed to help people
 ## Growth Numbers
 
 - A value like `+200+` means GitHub returned at least 200 recent stars. The trailing `+` appears when the updater hits the configured recent-stargazer page limit.
-- When recent stargazer lookup is unavailable, the updater falls back to daily snapshots.
+- Daily refreshes compare public star counts with snapshots from one or seven days earlier. A dash means no comparable observation.
 - These numbers are discovery signals, not financial, academic, or product-quality guarantees.
 
 ## Categories
 
-Each project has one primary task. Agent, MCP, Skill and AI labels can overlap and are inferred from names, descriptions and topics. Raw data retains discovery tags. Daily updates prioritize reviewed tools, then fill remaining slots by relevance and activity. Video production tools do not require commerce keywords.
+Each project has one primary task. Subtasks, platforms, types and usage labels are inferred from public descriptions, topics and names. A mention does not confirm compatibility. New search entries require a recognized license identifier. Other licenses and missing metadata are listed separately. Automated daily searches rotate through the query list every three days. The oldest 180 records are rechecked each run when authenticated. The catalog limit is 3,000.
 
-- **Product research** - Source products, compare competitor prices and analyze customer reviews.
-- **Listings & copy** - Audit listing titles, write bullet points and publish products in bulk.
-- **Product images & A+** - Create hero photos, gallery images and A+ content.
-- **Background removal** - Isolate a product and export a transparent cutout.
-- **Virtual try-on** - Preview clothing on models in photos or video.
-- **Subtitles & dubbing** - Transcribe speech, translate captions and dub videos for new markets.
-- **Talking avatars** - Create a talking presenter from a script or voice track.
-- **Video editing** - Trim footage, remix ads, add voiceovers and subtitles.
-- **Video generation** - Turn photos and scripts into product demos, storyboards and video ads.
-- **Ads & marketing** - Plan ad campaigns, improve SEO and run email marketing.
-- **Search & shopping** - Help buyers search by image, compare prices and discover products.
-- **Customer support** - Answer FAQs, handle live chat and check return or refund policies.
-- **Sales analytics** - Review sales reports, reconcile transactions and track campaign performance.
-- **Orders & inventory** - Manage orders, synchronize ERP inventory and simulate warehouse picking.
-- **Store automation** - Connect seller accounts and automate work across marketplaces.
-- **Platforms & APIs** - Build a storefront, integrate payments and connect APIs and data sources.
-- **Other resources** - General resources and projects without a clear store use case. Check the repository before use.
+- **Market research** - Product research, trends and competitor price tracking
+- **Sourcing** - Find suppliers, compare quotes and manage dropshipping
+- **Reviews & feedback** - Identify recurring complaints and product improvements
+- **Listings & copy** - Audit titles, bullet points, keywords and publish listings
+- **Product imagery** - Create listings, improve product photos and upscale images
+- **Background removal** - Isolate objects and export cutouts
+- **Virtual try-on** - Preview garments on virtual models
+- **3D & branding** - Model products, render packaging and design logos
+- **Video generation** - Turn text, storyboards and images into video ads
+- **Video editing** - Edit footage, remix clips and export cuts
+- **Talking avatars** - Animate a presenter from a voice track
+- **Audio & music** - Synthesize speech, create music and clean audio
+- **Localization** - Translate images, listings and captions or dub videos
+- **Ads & acquisition** - Manage paid traffic, bids, ROAS and ad budgets
+- **Social media** - Plan, schedule and publish social content
+- **Creators & affiliates** - Manage creator outreach, affiliates and referrals
+- **Live commerce** - Assist streams, interact with viewers and clip replays
+- **Shopping assistants** - Search catalogs and recommend products
+- **Customer support** - Customer support, tickets, returns and refunds
+- **CRM & retention** - Build loyalty, recover carts and manage email marketing
+- **Sales analytics** - Forecast sales and analyze traffic, orders and attribution
+- **Finance & profit** - Track margins, invoices, expenses and accounting
+- **Inventory & shipping** - Forecast demand, manage stock and track shipments
+- **Compliance & risk** - Screen trademarks, patents, content and transaction risk
+- **Storefronts** - Build storefronts and checkout flows
+- **Automation** - Automate browser and spreadsheet tasks
+- **Integrations** - Connect marketplaces, ERP, webhooks and MCP servers
+- **AI infrastructure** - Read documents, run local models and manage vector databases
+- **Other resources** - Resources without a clear primary task
 
 ## Data Files
 

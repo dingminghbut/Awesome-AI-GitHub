@@ -117,29 +117,41 @@
 <h2>Growth Numbers</h2>
 <ul>
 <li>A value like <code>+200+</code> means GitHub returned at least 200 recent stars. The trailing <code>+</code> appears when the updater hits the configured recent-stargazer page limit.</li>
-<li>When recent stargazer lookup is unavailable, the updater falls back to daily snapshots.</li>
+<li>Daily refreshes compare public star counts with snapshots from one or seven days earlier. A dash means no comparable observation.</li>
 <li>These numbers are discovery signals, not financial, academic, or product-quality guarantees.</li>
 </ul>
 <h2>Categories</h2>
-<p>Each project has one primary task. Agent, MCP, Skill and AI labels can overlap and are inferred from names, descriptions and topics. Raw data retains discovery tags. Daily updates prioritize reviewed tools, then fill remaining slots by relevance and activity. Video production tools do not require commerce keywords.</p>
+<p>Each project has one primary task. Subtasks, platforms, types and usage labels are inferred from public descriptions, topics and names. A mention does not confirm compatibility. New search entries require a recognized license identifier. Other licenses and missing metadata are listed separately. Automated daily searches rotate through the query list every three days. The oldest 180 records are rechecked each run when authenticated. The catalog limit is 3,000.</p>
 <ul>
-<li><strong>Product research</strong> - Source products, compare competitor prices and analyze customer reviews.</li>
-<li><strong>Listings &amp; copy</strong> - Audit listing titles, write bullet points and publish products in bulk.</li>
-<li><strong>Product images &amp; A+</strong> - Create hero photos, gallery images and A+ content.</li>
-<li><strong>Background removal</strong> - Isolate a product and export a transparent cutout.</li>
-<li><strong>Virtual try-on</strong> - Preview clothing on models in photos or video.</li>
-<li><strong>Subtitles &amp; dubbing</strong> - Transcribe speech, translate captions and dub videos for new markets.</li>
-<li><strong>Talking avatars</strong> - Create a talking presenter from a script or voice track.</li>
-<li><strong>Video editing</strong> - Trim footage, remix ads, add voiceovers and subtitles.</li>
-<li><strong>Video generation</strong> - Turn photos and scripts into product demos, storyboards and video ads.</li>
-<li><strong>Ads &amp; marketing</strong> - Plan ad campaigns, improve SEO and run email marketing.</li>
-<li><strong>Search &amp; shopping</strong> - Help buyers search by image, compare prices and discover products.</li>
-<li><strong>Customer support</strong> - Answer FAQs, handle live chat and check return or refund policies.</li>
-<li><strong>Sales analytics</strong> - Review sales reports, reconcile transactions and track campaign performance.</li>
-<li><strong>Orders &amp; inventory</strong> - Manage orders, synchronize ERP inventory and simulate warehouse picking.</li>
-<li><strong>Store automation</strong> - Connect seller accounts and automate work across marketplaces.</li>
-<li><strong>Platforms &amp; APIs</strong> - Build a storefront, integrate payments and connect APIs and data sources.</li>
-<li><strong>Other resources</strong> - General resources and projects without a clear store use case. Check the repository before use.</li>
+<li><strong>Market research</strong> - Product research, trends and competitor price tracking</li>
+<li><strong>Sourcing</strong> - Find suppliers, compare quotes and manage dropshipping</li>
+<li><strong>Reviews &amp; feedback</strong> - Identify recurring complaints and product improvements</li>
+<li><strong>Listings &amp; copy</strong> - Audit titles, bullet points, keywords and publish listings</li>
+<li><strong>Product imagery</strong> - Create listings, improve product photos and upscale images</li>
+<li><strong>Background removal</strong> - Isolate objects and export cutouts</li>
+<li><strong>Virtual try-on</strong> - Preview garments on virtual models</li>
+<li><strong>3D &amp; branding</strong> - Model products, render packaging and design logos</li>
+<li><strong>Video generation</strong> - Turn text, storyboards and images into video ads</li>
+<li><strong>Video editing</strong> - Edit footage, remix clips and export cuts</li>
+<li><strong>Talking avatars</strong> - Animate a presenter from a voice track</li>
+<li><strong>Audio &amp; music</strong> - Synthesize speech, create music and clean audio</li>
+<li><strong>Localization</strong> - Translate images, listings and captions or dub videos</li>
+<li><strong>Ads &amp; acquisition</strong> - Manage paid traffic, bids, ROAS and ad budgets</li>
+<li><strong>Social media</strong> - Plan, schedule and publish social content</li>
+<li><strong>Creators &amp; affiliates</strong> - Manage creator outreach, affiliates and referrals</li>
+<li><strong>Live commerce</strong> - Assist streams, interact with viewers and clip replays</li>
+<li><strong>Shopping assistants</strong> - Search catalogs and recommend products</li>
+<li><strong>Customer support</strong> - Customer support, tickets, returns and refunds</li>
+<li><strong>CRM &amp; retention</strong> - Build loyalty, recover carts and manage email marketing</li>
+<li><strong>Sales analytics</strong> - Forecast sales and analyze traffic, orders and attribution</li>
+<li><strong>Finance &amp; profit</strong> - Track margins, invoices, expenses and accounting</li>
+<li><strong>Inventory &amp; shipping</strong> - Forecast demand, manage stock and track shipments</li>
+<li><strong>Compliance &amp; risk</strong> - Screen trademarks, patents, content and transaction risk</li>
+<li><strong>Storefronts</strong> - Build storefronts and checkout flows</li>
+<li><strong>Automation</strong> - Automate browser and spreadsheet tasks</li>
+<li><strong>Integrations</strong> - Connect marketplaces, ERP, webhooks and MCP servers</li>
+<li><strong>AI infrastructure</strong> - Read documents, run local models and manage vector databases</li>
+<li><strong>Other resources</strong> - Resources without a clear primary task</li>
 </ul>
 <h2>Data Files</h2>
 <p>This project publishes Markdown, JSON, and HTML artifacts so the list remains easy to browse, fork, and audit.</p>
@@ -164,29 +176,41 @@
 <h2>增星数字说明</h2>
 <ul>
 <li><code>+200+</code> 表示 GitHub 至少返回了 200 个近期 stars；末尾 <code>+</code> 代表触达了当前抓取上限。</li>
-<li>如果最近 stargazer 查询失败，脚本会退回每日快照差值。</li>
+<li>每日刷新时只对比前一天或七天前的星数快照。没有可比数据时显示 —。</li>
 <li>这些数字是发现信号，不代表质量保证、投资建议或学术排名。</li>
 </ul>
 <h2>分类</h2>
-<p>首页按主要任务归类，每个项目只计一次。Agent、MCP、Skill 和 AI 依据仓库名、描述与主题识别，可以重叠。原始数据保留采集标签。每日更新优先保留已核对用途的项目，再按热度补充新项目。视频制作等通用工具不要求包含电商关键词。</p>
+<p>每个项目只归入一个一级类目，子类可重叠。平台、使用方式和适配环境根据仓库名、主题和简介识别，表示资料中有相关线索，兼容性请以项目文档为准。新增项目须识别出常见开源许可证，旧项目的其他许可和缺失信息单独列出。每天轮换搜索，三天覆盖一轮，每次在授权可用时复查最久未更新的 180 个项目。目录上限为 3,000。</p>
 <ul>
-<li><strong>选品与竞品分析</strong> - 查找货源、比较竞品价格、从买家评论中提炼需求。</li>
-<li><strong>商品文案与上架</strong> - 优化 Listing 标题、五点描述和卖点，批量发布商品。</li>
-<li><strong>商品图与 A+ 详情页</strong> - 制作白底主图、附图、场景图和 A+ 页面。</li>
-<li><strong>抠图与去背景</strong> - 从原图中分离商品，去除背景并导出透明素材。</li>
-<li><strong>虚拟试穿</strong> - 用服装图和模特照预览试穿效果。</li>
-<li><strong>字幕翻译与配音</strong> - 转写语音、翻译字幕，为不同市场制作配音版本。</li>
-<li><strong>数字人口播</strong> - 让数字人根据文案或音频讲解产品。</li>
-<li><strong>视频剪辑</strong> - 剪切已有素材、混剪广告、添加配音和字幕。</li>
-<li><strong>视频生成</strong> - 从商品图或脚本生成带货视频、演示片和广告分镜。</li>
-<li><strong>广告与引流</strong> - 规划广告投放、SEO 搜索优化和邮件营销。</li>
-<li><strong>站内搜索与导购</strong> - 让买家以图搜图、查找商品、比较价格和获取推荐。</li>
-<li><strong>客服与售后</strong> - 搭建客服机器人、回答常见问题、核对退换货和退款政策。</li>
-<li><strong>销售与经营分析</strong> - 分析销售报表、核对账目、跟踪营销效果。</li>
-<li><strong>订单、库存与仓储</strong> - 管理跨境订单、同步 ERP 库存、模拟仓库拣货。</li>
-<li><strong>店铺运营与自动化</strong> - 连接店铺后台，自动处理跨平台运营任务。</li>
-<li><strong>建站与平台集成</strong> - 搭建独立站，接入支付、数据采集和平台 API。</li>
-<li><strong>其他工具与资料</strong> - 通用工具或用途尚不明确的项目，使用前请核对仓库说明。</li>
+<li><strong>市场与选品</strong> - 选品、趋势、价格监控与竞品分析</li>
+<li><strong>采购与供应链</strong> - 1688 找货、供应商评估与代发货</li>
+<li><strong>评论与买家反馈</strong> - 差评归因、情感分析和产品改进</li>
+<li><strong>Listing 与上架</strong> - 标题、五点描述、关键词优化与批量上架</li>
+<li><strong>商品图与 A+ 页面</strong> - 制作主图、附图和详情页，修复或放大图片</li>
+<li><strong>抠图与去背景</strong> - 分离主体、替换背景与导出透明素材</li>
+<li><strong>AI 模特与试穿</strong> - 换装、虚拟试衣与服装展示</li>
+<li><strong>3D 与包装设计</strong> - 商品建模、渲染、包装、Logo 与 AR 展示</li>
+<li><strong>视频生成</strong> - 从文案、分镜或图片生成演示片和广告</li>
+<li><strong>视频剪辑</strong> - 剪切素材、混剪广告和自动成片</li>
+<li><strong>数字人口播</strong> - 用脚本和语音制作数字人讲解</li>
+<li><strong>音频与音乐</strong> - 语音合成、背景音乐、音效与降噪</li>
+<li><strong>跨境翻译与配音</strong> - 翻译图片、商品文案、视频字幕和跨境配音</li>
+<li><strong>广告投放与优化</strong> - Amazon PPC、Google Ads、Meta 和 TikTok 广告</li>
+<li><strong>社交媒体运营</strong> - 选题、内容排期、发布与互动</li>
+<li><strong>达人与联盟营销</strong> - 查找达人、建联和跟踪推广效果</li>
+<li><strong>直播电商</strong> - 直播助手、互动、直播切片与复盘</li>
+<li><strong>搜索与智能导购</strong> - 站内搜索、商品推荐与购物助手</li>
+<li><strong>客服与售后</strong> - 智能客服、工单、退货与退款核对</li>
+<li><strong>用户与会员运营</strong> - 会员、客户画像、复购、弃购召回和邮件营销</li>
+<li><strong>销售与经营分析</strong> - 销售预测、经营报表、营销归因和流量看板</li>
+<li><strong>财务与利润</strong> - 利润核算、费用、发票、汇率与对账</li>
+<li><strong>库存与物流</strong> - 补货、FBA、仓储、运费与物流跟踪</li>
+<li><strong>合规与风控</strong> - 商标、专利、敏感词和交易风险排查</li>
+<li><strong>独立站与商城</strong> - 搭建独立站、商城前端与结账流程</li>
+<li><strong>运营自动化</strong> - 浏览器、表格、RPA 和跨平台工作流</li>
+<li><strong>系统集成与 API</strong> - 连接平台、ERP、飞书与电商 MCP 服务</li>
+<li><strong>AI 基础工具</strong> - OCR、文档解析、本地模型和向量数据库</li>
+<li><strong>其他资料</strong> - 用途不明确的资料，使用前请核对仓库说明</li>
 </ul>
 <h2>数据文件</h2>
 <p>项目发布 Markdown、JSON 和 HTML 产物，方便浏览、fork 和检查。</p>

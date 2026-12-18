@@ -1,37 +1,7 @@
 import type { Project, ProjectsFile } from "./types.js";
-
-// Workflows are independent of the overlapping tags used to discover repositories.
-export const sections = [
-  { zh: "选品与上架", en: "Products", items: [
-    { slug: "research", nameZh: "选品与竞品分析", nameEn: "Product research", pattern: /选品|竞品|评论分析|product research|competitor analysis|review analysis|market research/i },
-    { slug: "listing", nameZh: "商品文案与上架", nameEn: "Listings & copy", pattern: /批量上架|商品文案|五点描述|商品标题|listing optimization|listing audit|product description|catalog enrichment/i },
-  ] },
-  { zh: "商品视觉", en: "Product visuals", items: [
-    { slug: "images", nameZh: "商品图与 A+ 详情页", nameEn: "Product images & A+", pattern: /商品图|主图|详情页|电商出图|product image|product photo|image generation|a\+ content/i },
-    { slug: "background", nameZh: "抠图与去背景", nameEn: "Background removal", pattern: /抠图|去背景|background remov|remove background|rmbg/i },
-    { slug: "tryon", nameZh: "虚拟试穿", nameEn: "Virtual try-on", pattern: /虚拟试穿|虚拟试衣|virtual try on|vton/i }
-  ] },
-  { zh: "视频制作", en: "Video", items: [
-    { slug: "localize", nameZh: "字幕翻译与配音", nameEn: "Subtitles & dubbing", pattern: /字幕翻译|视频翻译|配音|subtitl|dubbing|video translation/i },
-    { slug: "avatar", nameZh: "数字人口播", nameEn: "Talking avatars", pattern: /数字人|口播|digital human|talking head|talking avatar|ai avatar/i },
-    { slug: "editing", nameZh: "视频剪辑", nameEn: "Video editing", pattern: /剪辑|混剪|直播切片|自动字幕|video edit|video cut|auto captions|video montage/i },
-    { slug: "video", nameZh: "视频生成", nameEn: "Video generation", pattern: /带货视频|短视频|图生视频|视频生成|video generat|product video|video ads|text to video|image to video/i }
-  ] },
-  { zh: "获客与转化", en: "Customers", items: [
-    { slug: "growth", nameZh: "广告与引流", nameEn: "Ads & marketing", pattern: /广告投放|引流|marketing|advertising|\bseo\b/i },
-    { slug: "shopping", nameZh: "站内搜索与导购", nameEn: "Search & shopping", pattern: /商品检索|导购|比价|shopping assistant|product search|recommendation system/i },
-    { slug: "service", nameZh: "客服与售后", nameEn: "Customer support", pattern: /智能客服|售后|customer (service|support)|live chat|helpdesk/i }
-  ] },
-  { zh: "店铺管理", en: "Store management", items: [
-    { slug: "analytics", nameZh: "销售与经营分析", nameEn: "Sales analytics", pattern: /经营分析|销售分析|店铺分析|sales analytics|sales report|business intelligence/i },
-    { slug: "fulfillment", nameZh: "订单、库存与仓储", nameEn: "Orders & inventory", pattern: /库存管理|仓储|订单管理|warehouse|inventory management|order fulfillment|\berp\b/i },
-    { slug: "operations", nameZh: "店铺运营与自动化", nameEn: "Store automation", pattern: /店铺运营|跨境电商|电商运营|amazon seller|seller tools|ecommerce skills|shopify admin/i }
-  ] },
-  { zh: "技术与资源", en: "Tools & resources", items: [
-    { slug: "platform", nameZh: "建站与平台集成", nameEn: "Platforms & APIs", pattern: /建站|支付接口|电商平台|commerce platform|headless commerce|shopify|woocommerce|magento|\bmcp\b/i },
-    { slug: "other", nameZh: "其他工具与资料", nameEn: "Other resources", pattern: /(?!)/i }
-  ] }
-];
+import { sections } from "./tasks.js";
+export { sections };
+export { formatsFor } from "./facets.js";
 
 const reviewed = new Map<string, string>();
 function assign(slug: string, repos: string[]) {
@@ -344,39 +314,24 @@ const mediaTasks = ["localize", "avatar", "editing", "video", "tryon", "backgrou
 const matchOrder = [...workflows].sort((a, b) => Number(mediaTasks.includes(b.slug)) - Number(mediaTasks.includes(a.slug)));
 export function workflowFor(project: Pick<Project, "fullName" | "name" | "description" | "topics">): string {
   const manual = reviewed.get(project.fullName.toLowerCase());
-  if (manual) return manual;
+  if ("category" in project && workflows.some(task => task.slug === project.category) && typeof project.category === "string") return project.category;
+  if (manual) {
+    const precise: Record<string,string> = {
+      "1688-cli":"sourcing", "amz-review-analysis-skill":"reviews", "tiktok-creator-sop-tool":"creator",
+      "cultiv-tiktok-ai-affiliate-platform":"creator", "email-marketing-bible":"crm", "email-marketing-skills":"crm",
+      "groundhogg":"crm", "opentryon":"tryon", "bct-compliance":"compliance", "Ledgerify":"finance",
+      "shopify-mcp":"integration", "amazon-seller-mcp":"integration", "amazon-sp-mcp":"integration",
+      "lingxing-mcp":"integration", "xiaohongshu-skills":"social", "adobe-mcp":"design"
+    };
+    return precise[project.name] ?? manual;
+  }
   const title = project.name.replace(/[-_]/g, " ");
   const details = [project.description, ...project.topics].join(" ").replace(/[-_]/g, " ");
   return matchOrder.find(item => item.pattern.test(title))?.slug ??
     matchOrder.find(item => item.pattern.test(details))?.slug ?? "other";
 }
 
-// Examples double as search terms in both languages.
-const hints: Record<string, [string, string]> = {
-  research: ["查找货源、比较竞品价格、从买家评论中提炼需求。", "Source products, compare competitor prices and analyze customer reviews."],
-  listing: ["优化 Listing 标题、五点描述和卖点，批量发布商品。", "Audit listing titles, write bullet points and publish products in bulk."],
-  images: ["制作白底主图、附图、场景图和 A+ 页面。", "Create hero photos, gallery images and A+ content."],
-  background: ["从原图中分离商品，去除背景并导出透明素材。", "Isolate a product and export a transparent cutout."],
-  tryon: ["用服装图和模特照预览试穿效果。", "Preview clothing on models in photos or video."],
-  avatar: ["让数字人根据文案或音频讲解产品。", "Create a talking presenter from a script or voice track."],
-  localize: ["转写语音、翻译字幕，为不同市场制作配音版本。", "Transcribe speech, translate captions and dub videos for new markets."],
-  video: ["从商品图或脚本生成带货视频、演示片和广告分镜。", "Turn photos and scripts into product demos, storyboards and video ads."],
-  editing: ["剪切已有素材、混剪广告、添加配音和字幕。", "Trim footage, remix ads, add voiceovers and subtitles."],
-  growth: ["规划广告投放、SEO 搜索优化和邮件营销。", "Plan ad campaigns, improve SEO and run email marketing."],
-  shopping: ["让买家以图搜图、查找商品、比较价格和获取推荐。", "Help buyers search by image, compare prices and discover products."],
-  service: ["搭建客服机器人、回答常见问题、核对退换货和退款政策。", "Answer FAQs, handle live chat and check return or refund policies."],
-  analytics: ["分析销售报表、核对账目、跟踪营销效果。", "Review sales reports, reconcile transactions and track campaign performance."],
-  fulfillment: ["管理跨境订单、同步 ERP 库存、模拟仓库拣货。", "Manage orders, synchronize ERP inventory and simulate warehouse picking."],
-  operations: ["连接店铺后台，自动处理跨平台运营任务。", "Connect seller accounts and automate work across marketplaces."],
-  platform: ["搭建独立站，接入支付、数据采集和平台 API。", "Build a storefront, integrate payments and connect APIs and data sources."],
-  other: ["通用工具或用途尚不明确的项目，使用前请核对仓库说明。", "General resources and projects without a clear store use case. Check the repository before use."]
-};
-
-export const catalogCategories = workflows.map(item => {
-  const hint = hints[item.slug];
-  if (!hint) throw new Error("Missing workflow help for " + item.slug);
-  return { slug: item.slug, nameZh: item.nameZh, nameEn: item.nameEn, descriptionZh: hint[0], descriptionEn: hint[1] };
-});
+export const catalogCategories = workflows.map(({pattern,...category}) => category);
 
 export function organize(source: ProjectsFile): ProjectsFile {
   const projects = source.projects.map(project => {
@@ -388,14 +343,4 @@ export function organize(source: ProjectsFile): ProjectsFile {
   }));
   if (categories.reduce((sum, c) => sum + c.count, 0) !== projects.length) throw new Error("Invalid workflow assignment");
   return { ...source, projects, categories, summary: { ...source.summary, categories: categories.length } };
-}
-
-export function formatsFor(project: Pick<Project, "name" | "description" | "topics">): string[] {
-  const text = [project.name, ...project.topics, project.description].join(" ").replace(/[-_]/g, " ");
-  const formats = [];
-  if (/\bagents?\b|\bagentic\b|智能体/i.test(text)) formats.push("Agent");
-  if (/\bmcp\b|model context protocol/i.test(text)) formats.push("MCP");
-  if (/\bskills?\b|技能包|技能库|技能集合/i.test(text)) formats.push("Skill");
-  if (/\b(ai|llms?|gpt|chatgpt|claude|codex|openai|genai)\b|人工智能|大模型|智能体|生成式|图生视频|智能剪辑/i.test(text)) formats.push("AI");
-  return formats;
 }

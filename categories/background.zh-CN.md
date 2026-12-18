@@ -2,14 +2,14 @@
 
 [返回在线榜单](https://dingminghbut.github.io/Awesome-AI-GitHub/) | [从这里开始](https://dingminghbut.github.io/Awesome-AI-GitHub/start-here.html) | [推荐项目](https://github.com/dingminghbut/Awesome-AI-GitHub/issues/new?template=suggest-project.yml)
 
-从原图中分离商品，去除背景并导出透明素材。
+分离主体、替换背景与导出透明素材
 
 ## 分类快照
 
 - 收录项目：4
 - 近期活跃项目：4
 - 有文档或主页信号：4
-- 更新时间：Dec 18, 2026, 3:13 AM UTC
+- 更新时间：Dec 18, 2026, 3:45 AM UTC
 
 [进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=background)
 

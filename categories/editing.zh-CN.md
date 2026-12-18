@@ -2,14 +2,14 @@
 
 [返回在线榜单](https://dingminghbut.github.io/Awesome-AI-GitHub/) | [从这里开始](https://dingminghbut.github.io/Awesome-AI-GitHub/start-here.html) | [推荐项目](https://github.com/dingminghbut/Awesome-AI-GitHub/issues/new?template=suggest-project.yml)
 
-剪切已有素材、混剪广告、添加配音和字幕。
+剪切素材、混剪广告和自动成片
 
 ## 分类快照
 
-- 收录项目：19
-- 近期活跃项目：16
-- 有文档或主页信号：16
-- 更新时间：Dec 18, 2026, 3:13 AM UTC
+- 收录项目：105
+- 近期活跃项目：64
+- 有文档或主页信号：68
+- 更新时间：Dec 18, 2026, 3:45 AM UTC
 
 [进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=editing)
 
@@ -20,22 +20,33 @@
 | 1 | [xianyu110/ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) | 视频剪辑 | 近期活跃, 电商技能, 开源许可, 有文档 | 192 | +1 | +13 | Python | 12 个电商短视频 Agent Skills：3秒钩子、卖点分镜、图生视频提示词、edge-tts 配音、字幕花字、ffmpeg 自动成片、抖音/TikTok Shop/视频号导出、直播切片、多语言配音、封面A/B · Claude Code / Codex / Cursor |
 | 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 109,693 | — | — | TypeScript | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
 | 3 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 89,339 | — | — | Python | Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering. |
-| 4 | [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 20,219 | — | — | TypeScript | The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy. |
-| 5 | [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 14,866 | — | — | Swift | macOS video editor built for AI |
-| 6 | [openfilm/openfilm](https://github.com/openfilm/openfilm) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 10,881 | — | — | JavaScript | The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes. |
-| 7 | [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet) | 视频剪辑 | 近期活跃, 开源许可 | 2,074 | — | — | TypeScript | Scarlet is an AI video editor for macOS and Windows. |
-| 8 | [liveswap/awesome-live-face-swap](https://github.com/liveswap/awesome-live-face-swap) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 适合入门 | 49 | +0 | +10 | HTML | 2026 curated directory of real-time webcam AI face swap tools (cloud no-GPU & local open-source), live anime filters, virtual try-on, virtual camera routing, OBS 16:9/9:16 templates & lip-sync calibration tools. |
-| 9 | [mutonby/openshorts](https://github.com/mutonby/openshorts) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 10,651 | — | — | Python | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents. |
-| 10 | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 适合自托管 | 3,662 | — | — | TypeScript | Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering. |
-| 11 | [omnimux-ai/omnimux-client](https://github.com/omnimux-ai/omnimux-client) | 视频剪辑 | 近期活跃, 电商技能, 开源许可, 有文档 | 182 | +0 | +4 | JavaScript | Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。 |
-| 12 | [JimLiu/baocut](https://github.com/JimLiu/baocut) | 视频剪辑 | 近期活跃, 有文档 | 1,995 | — | — | TypeScript | BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate. |
-| 13 | [brajendrak00068/agentic-ai-video-production](https://github.com/brajendrak00068/agentic-ai-video-production) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 14 | — | — | TypeScript | Levea OpenClaw AI Video Editor & MCP Server: autonomous natural-language video editing for viral clips, TikTok, Reels, YouTube Shorts, auto captions, subtitles, 9:16 vertical reframe, silence removal, B-roll, motion graphics, multicam, chroma key, color grading & MP4 export. |
-| 14 | [yehyakin/hermes-skills](https://github.com/yehyakin/hermes-skills) | 视频剪辑 | 近期活跃, 电商技能, 开源许可 | 10 | — | — | TypeScript | Hermes Agent Skills - 电商直播专用技能集合（竞品分析、视频剪辑、话术审核） |
-| 15 | [RoshanGH/mixcut-windows](https://github.com/RoshanGH/mixcut-windows) | 视频剪辑 | 电商技能, 开源许可, 有文档 | 92 | — | — | C# | AI 广告视频混剪工具 (Windows 版) - C# + WPF + .NET 8，对齐 macOS 原版 MixCut |
-| 16 | [neopen/video-clip-agent](https://github.com/neopen/video-clip-agent) | 视频剪辑 | 近期活跃, 开源许可, 有文档 | 49 | — | — | Python | 视频混剪智能体（PenClip）：根据用户描述，自动完成对多个视频的各种剪辑合成。利用AI技术（情绪分析、视觉分析、语音识别等）对多个视频片段内容分析、筛选过滤、拆分裁剪、添加特效和背景音乐。AI-driven video mashup agent: analyze, filter, trim, and composite multiple videos based on natural language descriptions. |
-| 17 | [RoshanGH/mixed_cut](https://github.com/RoshanGH/mixed_cut) | 视频剪辑 | 电商技能, 开源许可, 有文档, 有演示/应用 | 67 | — | — | Swift | AI 广告视频混剪工具 · macOS 原生 · 智能分镜 / 配音克隆 / 分镜头 AI 画面替换 · 开箱即用 |
-| 18 | [yongyingZou/codex-tiktok-video-factory](https://github.com/yongyingZou/codex-tiktok-video-factory) | 视频剪辑 | 电商技能, 开源许可 | 48 | — | — | Python | 免费开源的 TikTok Shop AI 带货视频混剪工具｜完整分析商品素材，生成多语言口播、视频剪辑、封面、文案与标签｜支持 Codex Skill、FFmpeg、TikTok 视频批量制作 |
-| 19 | [somewherelostt/unfold](https://github.com/somewherelostt/unfold) | 视频剪辑 | 近期活跃, 有文档, 有演示/应用 | 13 | — | — | TypeScript | An AI video editor for product demos and creator footage. Powered by Kimi on Cerebras through OpenClaw. |
+| 4 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 24,451 | — | — | Python | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 |
+| 5 | [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 20,219 | — | — | TypeScript | The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy. |
+| 6 | [storytold/filmcraft](https://github.com/storytold/filmcraft) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 20,047 | — | — | Rust | FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust |
+| 7 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 17,510 | — | — | Python | Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. |
+| 8 | [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 14,866 | — | — | Swift | macOS video editor built for AI |
+| 9 | [openfilm/openfilm](https://github.com/openfilm/openfilm) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 10,881 | — | — | JavaScript | The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes. |
+| 10 | [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet) | 视频剪辑 | 近期活跃, 开源许可 | 2,074 | — | — | TypeScript | Scarlet is an AI video editor for macOS and Windows. |
+| 11 | [liveswap/awesome-live-face-swap](https://github.com/liveswap/awesome-live-face-swap) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 适合入门 | 49 | +0 | +10 | HTML | 2026 curated directory of real-time webcam AI face swap tools (cloud no-GPU & local open-source), live anime filters, virtual try-on, virtual camera routing, OBS 16:9/9:16 templates & lip-sync calibration tools. |
+| 12 | [Ebony-Vinyl/EAC-design-world](https://github.com/Ebony-Vinyl/EAC-design-world) | 视频剪辑 | 近期活跃, 开源许可, 偏生产可用, 适合自托管 | 2,183 | — | — | JavaScript | DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出 |
+| 13 | [mutonby/openshorts](https://github.com/mutonby/openshorts) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 10,651 | — | — | Python | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents. |
+| 14 | [blotato/contentskills](https://github.com/blotato/contentskills) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 880 | — | — | JavaScript | Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS. |
+| 15 | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 适合自托管 | 3,662 | — | — | TypeScript | Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering. |
+| 16 | [Augani/openreel-video](https://github.com/Augani/openreel-video) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 6,815 | — | — | TypeScript | OpenReel Video - Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, no installation, no cloud uploads, no watermarks. |
+| 17 | [omnimux-ai/omnimux-client](https://github.com/omnimux-ai/omnimux-client) | 视频剪辑 | 近期活跃, 电商技能, 开源许可, 有文档 | 182 | +0 | +4 | JavaScript | Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。 |
+| 18 | [diffusionstudio/editor](https://github.com/diffusionstudio/editor) | 视频剪辑 | 开源许可, 有文档, 有演示/应用 | 3,690 | — | — | TypeScript | The VS Code of video editing, built for agents. |
+| 19 | [Hao0321/Editkin](https://github.com/Hao0321/Editkin) | 视频剪辑 | 近期活跃, 开源许可, 适合自托管 | 1,450 | — | — | TypeScript | Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands |
+| 20 | [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor) | 视频剪辑 | 近期活跃, 开源许可, 有文档 | 1,423 | — | — | Python | Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 21 styles. |
+| 21 | [CutWire-Studios/Drift](https://github.com/CutWire-Studios/Drift) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 适合入门 | 2,632 | — | — | C++ | Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg. |
+| 22 | [jd-opensource/JoyAI-Video-Edit](https://github.com/jd-opensource/JoyAI-Video-Edit) | 视频剪辑 | 近期活跃, 开源许可 | 2,277 | — | — | Python | ［Official Repo］ JoyAI-Video-Edit: Real-Time Open-Ended Video Editing with Autoregressive Diffusion |
+| 23 | [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 有演示/应用 | 3,419 | — | — | TypeScript | A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native rendering, and a frame-accurate timeline — all free and open source under MIT. |
+| 24 | [YILS-LIN/short-video-factory](https://github.com/YILS-LIN/short-video-factory) | 视频剪辑 | 近期活跃, 开源许可, 有文档, 偏生产可用 | 6,503 | — | — | TypeScript | 一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short videos, AI batch automatic cliping, beautiful cross platform desktop tool |
+| 25 | [JimLiu/baocut](https://github.com/JimLiu/baocut) | 视频剪辑 | 近期活跃, 有文档 | 1,995 | — | — | TypeScript | BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate. |
+| 26 | [linyqh/NarratoAI](https://github.com/linyqh/NarratoAI) | 视频剪辑 | 开源许可, 有文档, 偏生产可用 | 12,138 | — | — | Python | 利用 AI 大模型，一键解说并剪辑视频 |
+| 27 | [pireel/pireel](https://github.com/pireel/pireel) | 视频剪辑 | 近期活跃, 开源许可, 有文档 | 1,585 | — | — | TypeScript | Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative. |
+| 28 | [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) | 视频剪辑 | 近期活跃, 开源许可, 有文档 | 1,876 | — | — | TypeScript | Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt. |
+| 29 | [FireRedTeam/FireRed-OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) | 视频剪辑 | 开源许可 | 3,835 | — | — | Python | FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestration. It facilitates transparent, human-in-the-loop creation with reusable Style Skills for consistent, professional storytelling. |
+| 30 | [bearcraft-studios/capcraft-android](https://github.com/bearcraft-studios/capcraft-android) | 视频剪辑 | 开源许可, 有演示/应用 | 739 | — | — | Rust | An open-source mobile video editor in Rust while using Kotlin as the UI framework. |
 
 ## 本分类增长项目
 

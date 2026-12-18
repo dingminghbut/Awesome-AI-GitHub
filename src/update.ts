@@ -1,147 +1,100 @@
-import { trackedRepos, workflowFor } from "./workflows.js";
-import { CATEGORIES, SETTINGS, buildSearchJobs } from "./config.js";
+import { catalogCategories, organize, trackedRepos, workflowFor } from "./workflows.js";
+import { searches } from "./discovery-plan.js";
+import { accept } from "./selection.js";
+import { SETTINGS } from "./config.js";
 import { daysAgoUtc, todayUtc } from "./date.js";
-import { fetchOfficialDiscoverySeeds } from "./discovery.js";
-import { fromRoot, readSnapshots, writeJson } from "./fs.js";
+import { fromRoot, readProjectsData, readSnapshots, writeJson } from "./fs.js";
 import { GitHubClient } from "./github.js";
-import { addCandidate, applyDeltas, applyRecentStarCounts, toProjects, toSnapshot } from "./rank.js";
-import type { GitHubSearchItem, OfficialDiscoverySeed, ProjectsFile } from "./types.js";
+import { applyDeltas, toProjects, toSnapshot } from "./rank.js";
+import type { GitHubSearchItem, Project, ProjectsFile } from "./types.js";
 
 const args = new Set(process.argv.slice(2));
 const dryRun = args.has("--dry-run");
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
 const generatedAt = new Date().toISOString();
 const today = todayUtc();
-const activeSince = daysAgoUtc(SETTINGS.activeDays);
-const sinceDaily = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
-const sinceWeekly = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString();
-const delayMs = Number(process.env.SEARCH_DELAY_MS ?? (token ? 300 : 6500));
+const delayMs = Number(process.env.SEARCH_DELAY_MS ?? (token ? 2100 : 6500));
 const repoDelayMs = Number(process.env.REPO_FETCH_DELAY_MS ?? (token ? 100 : 1200));
-const officialDiscoveryEnabled = process.env.OFFICIAL_DISCOVERY !== "false";
-
-type CandidateMap = Map<number, { item: GitHubSearchItem; matchedCategories: Set<string> }>;
-
-const OFFICIAL_DISCOVERY_SCOPE_KEYWORDS = [
-  "mcp",
-  "ai",
-  "artificial intelligence",
-  "machine learning",
-  "ml",
-  "llm",
-  "gpt",
-  "chatgpt",
-  "openai",
-  "claude",
-  "agent",
-  "agents",
-  "copilot",
-  "rag",
-  "embedding",
-  "vector",
-  "semantic",
-  "generative",
-  "diffusion",
-  "computer vision",
-  "recommendation",
-  "recommender",
-  "automation",
-  "workflow",
-  "skill",
-  "skills",
-  "playbook",
-  "prompt",
-  "chatbot",
-  "bot",
-  "analytics",
-  "attribution",
-  "ab testing",
-  "robot",
-  "robotics",
-  "vision",
-  "智能",
-  "智能体",
-  "大模型",
-  "自动化",
-  "生成",
-  "技能",
-  "运营"
-] as const;
 
 async function main(): Promise<void> {
-  const jobs = buildSearchJobs(activeSince);
   const client = new GitHubClient({ token });
-  const candidates: CandidateMap = new Map();
-
-  console.log(`Fetching ${jobs.length} GitHub search slices since ${activeSince}.`);
-  console.log(token ? "Using authenticated GitHub API requests." : "No token found; using slower unauthenticated requests.");
-
-  for (const [index, job] of jobs.entries()) {
-    console.log(`[${index + 1}/${jobs.length}] ${job.categorySlug} ${job.sort}: ${job.query}`);
-    const result = await client.searchRepositories(job.query, job.sort, SETTINGS.perPage);
-    for (const item of result.items) {
-      addCandidate(candidates, item, job.categorySlug);
-    }
-    if (index < jobs.length - 1 && delayMs > 0) {
-      await sleep(delayMs);
-    }
-  }
-
-  if (officialDiscoveryEnabled) {
-    await addOfficialDiscoveryCandidates(client, candidates);
-  } else {
-    console.log("Official discovery sources disabled by OFFICIAL_DISCOVERY=false.");
-  }
-
-  // Retain reviewed tools even if search rankings change or their descriptions omit commerce terms.
-  if (token) {
-    const found = new Set([...candidates.values()].map(c => c.item.full_name.toLowerCase()));
-    for (const repo of trackedRepos) {
-      if (found.has(repo)) continue;
-      try {
-        const item = await client.getRepository(repo);
-        if (item.full_name.toLowerCase() === repo) addCandidate(candidates, item);
-      } catch {
-        console.warn("Could not refresh " + repo);
-      }
-    }
-  }
-  const snapshots = await readSnapshots();
-  const ranked = applyDeltas(toProjects(candidates.values(), generatedAt), snapshots, today);
-  const priority = new Map(ranked.map(p => [p.id, trackedRepos.has(p.fullName.toLowerCase()) ? 2 : workflowFor(p) === "other" ? 0 : 1]));
-  const selected = new Set([...ranked].sort((a,b) => priority.get(b.id)! - priority.get(a.id)!)
-    .slice(0, SETTINGS.maxProjects).map(p => p.id));
-  let projects = ranked.filter(p => selected.has(p.id));
-  if (token) {
+  const previous = await readProjectsData();
+  const old = new Map(previous.projects.map(p => [p.id,p]));
+  const fetched = new Map<number, { item: GitHubSearchItem; matchedCategories: Set<string> }>();
+  const assignments = new Map<number, string>();
+  const allQueries = Object.entries(searches).flatMap(([task, queries]) => queries.map(query => ({ task, query })));
+  const day = Math.floor(Date.parse(today) / 86400000);
+  // Rotate through every search in three days and recheck existing entries independently.
+  const jobs = allQueries.filter((_, index) => index % 3 === day % 3);
+  let successes = 0;
+  for (const {task, query} of jobs) {
     try {
-      console.log(`Fetching recent stargazers for ${projects.length} repositories.`);
-      const recentStars = await client.recentStarCounts(
-        projects.map((project) => project.fullName),
-        sinceDaily,
-        sinceWeekly
-      );
-      projects = applyRecentStarCounts(projects, recentStars).slice(0, SETTINGS.maxProjects);
-    } catch (error) {
-      console.warn("Recent stargazer lookup failed; falling back to snapshot deltas.");
-      console.warn(error);
+      const result = await client.searchRepositories(query + " archived:false fork:false stars:>=3 pushed:>=" + daysAgoUtc(730), day % 2 ? "stars" : "updated", 65);
+      successes++;
+      for (const item of result.items) {
+        const category = accept(item,task);
+        if (!category || fetched.has(item.id)) continue;
+        fetched.set(item.id, {item, matchedCategories:new Set()});
+        assignments.set(item.id, old.get(item.id)?.category ?? category);
+      }
+    } catch {
+      console.warn("Search unavailable: " + query);
     }
-  } else {
-    console.log("No token found; skipping recent stargazer lookup and using snapshot deltas.");
+    await sleep(delayMs);
   }
-  const data = buildProjectsFile(projects);
-  const snapshot = toSnapshot(projects, today, generatedAt);
-
-  if (dryRun) {
-    console.log(`Dry run complete. ${projects.length} projects found.`);
-    for (const [index, project] of projects.slice(0, 10).entries()) {
-      console.log(`${index + 1}. ${project.fullName} stars=${project.stars} +24h=${project.dailyStars} +7d=${project.weeklyStars}`);
+  if (!successes) throw new Error("All GitHub searches failed. Preserving the last catalog.");
+  if (token) {
+    const oldest = previous.projects.filter(p => !fetched.has(p.id)).sort((a,b) => a.fetchedAt.localeCompare(b.fetchedAt));
+    const daily = previous.projects.filter(p => trackedRepos.has(p.fullName.toLowerCase()) && !fetched.has(p.id));
+    const queue = new Set([...daily, ...oldest.slice(0,180)]);
+    for (const project of queue) {
+      try {
+        const item = await client.getRepository(project.fullName);
+        if (item.archived || item.disabled || item.fork || item.id !== project.id) {
+          old.delete(project.id);
+          continue;
+        }
+        fetched.set(item.id,{item,matchedCategories:new Set()});
+        assignments.set(item.id,project.category);
+      } catch (error) {
+        // Only remove a missing public repository on a confirmed 404/410, never on quota errors.
+        if (error instanceof Error && /lookup failed \((404|410)\)/.test(error.message)) old.delete(project.id);
+      }
+      await sleep(repoDelayMs);
     }
-    return;
   }
-
-  await writeJson(fromRoot("data", "projects.json"), data);
-  await writeJson(fromRoot("data", "snapshots", `${today}.json`), snapshot);
-  console.log(`Wrote ${projects.length} projects to data/projects.json and data/snapshots/${today}.json.`);
+  if (old.size < previous.projects.length * 0.95) throw new Error("Unexpected removal volume. Preserving catalog.");
+  const refreshed = toProjects(fetched.values(), generatedAt).map(p => {
+    const category = assignments.get(p.id) ?? workflowFor(p);
+    return { ...p, category, categories:[category], addedAt:old.get(p.id)?.addedAt ?? old.get(p.id)?.fetchedAt ?? generatedAt };
+  });
+  const unique = new Map<string,Project>();
+  for (const p of [...old.values(), ...refreshed]) unique.set(p.fullName.toLowerCase(), p);
+  const current = new Map([...unique.values()].map(p => [p.id,p]));
+  const ranked = applyDeltas([...current.values()], await readSnapshots(), today);
+  // Scores only use fresh measurements. Never carry a stale growth window forward.
+  for (const p of ranked) {
+    if (!fetched.has(p.id)) {
+      p.dailyStars = p.weeklyStars = 0;
+      p.dailyMissing = p.weeklyMissing = true;
+      p.hotScore = Math.log10(1 + p.stars);
+    }
+  }
+  ranked.sort((a,b) => b.hotScore-a.hotScore || b.stars-a.stars);
+  const protectedIds = new Set(ranked.filter(p => trackedRepos.has(p.fullName.toLowerCase())).map(p=>p.id));
+  for (const c of catalogCategories) {
+    for (const p of ranked.filter(p => p.category === c.slug).slice(0, 15)) protectedIds.add(p.id);
+  }
+  const ids = new Set([...protectedIds, ...ranked.map(p=>p.id)].slice(0,SETTINGS.maxProjects));
+  const projects = ranked.filter(p=>ids.has(p.id));
+  const data = organize(buildProjectsFile(projects));
+  const snapshot = toSnapshot(data.projects.filter(p=>p.fetchedAt.startsWith(today)),today,generatedAt);
+  console.log("Catalog:",projects.length,"Fresh:",snapshot.projects.length);
+  if (dryRun) return;
+  await writeJson(fromRoot("data","projects.json"),data);
+  await writeJson(fromRoot("data","snapshots",today+".json"),snapshot);
 }
+
 
 function buildProjectsFile(projects: ReturnType<typeof applyDeltas>): ProjectsFile {
   const totalStars = projects.reduce((sum, project) => sum + project.stars, 0);
@@ -159,11 +112,11 @@ function buildProjectsFile(projects: ReturnType<typeof applyDeltas>): ProjectsFi
       totalProjects: projects.length,
       totalStars,
       totalForks,
-      categories: CATEGORIES.length,
+      categories: catalogCategories.length,
       topDailyGrowth: Math.max(0, ...projects.map((project) => project.dailyStars)),
       topWeeklyGrowth: Math.max(0, ...projects.map((project) => project.weeklyStars))
     },
-    categories: CATEGORIES.map((category) => ({
+    categories: catalogCategories.map((category) => ({
       slug: category.slug,
       nameEn: category.nameEn,
       nameZh: category.nameZh,
@@ -173,102 +126,6 @@ function buildProjectsFile(projects: ReturnType<typeof applyDeltas>): ProjectsFi
     })),
     projects
   };
-}
-
-async function addOfficialDiscoveryCandidates(client: GitHubClient, candidates: CandidateMap): Promise<void> {
-  const seeds = await fetchOfficialDiscoverySeeds();
-  const selectedSeeds = selectBalancedSeeds(seeds, SETTINGS.officialDiscoveryRepoLimit);
-  const before = candidates.size;
-  let lookedUp = 0;
-  let inScope = 0;
-
-  console.log(`Official discovery found ${seeds.length} unique repo seeds (${summarizeSeeds(seeds)}).`);
-  console.log(`Looking up ${selectedSeeds.length} official discovery repositories.`);
-
-  for (const [index, seed] of selectedSeeds.entries()) {
-    try {
-      const item = await client.getRepository(seed.fullName);
-      lookedUp += 1;
-      if (!officialDiscoveryMatchesScope(item)) {
-        continue;
-      }
-      inScope += 1;
-      addCandidate(candidates, item, seed.categorySlug);
-    } catch (error) {
-      console.warn(`Skipping official discovery seed ${seed.fullName} from ${seed.label}.`);
-      console.warn(error);
-    }
-
-    if (index < selectedSeeds.length - 1 && repoDelayMs > 0) {
-      await sleep(repoDelayMs);
-    }
-  }
-
-  console.log(`Official discovery looked up ${lookedUp}/${selectedSeeds.length}; ${inScope} matched AI/skill scope; candidate pool ${before} -> ${candidates.size}.`);
-}
-
-function selectBalancedSeeds(seeds: OfficialDiscoverySeed[], limit: number): OfficialDiscoverySeed[] {
-  const groups = new Map<string, OfficialDiscoverySeed[]>();
-  for (const seed of seeds) {
-    const group = groups.get(seed.label);
-    if (group) {
-      group.push(seed);
-    } else {
-      groups.set(seed.label, [seed]);
-    }
-  }
-
-  const selected: OfficialDiscoverySeed[] = [];
-  while (selected.length < limit && [...groups.values()].some((group) => group.length > 0)) {
-    for (const group of groups.values()) {
-      const seed = group.shift();
-      if (!seed) {
-        continue;
-      }
-      selected.push(seed);
-      if (selected.length >= limit) {
-        break;
-      }
-    }
-  }
-
-  return selected;
-}
-
-function summarizeSeeds(seeds: OfficialDiscoverySeed[]): string {
-  const counts = new Map<string, number>();
-  for (const seed of seeds) {
-    counts.set(seed.source, (counts.get(seed.source) ?? 0) + 1);
-  }
-
-  return [...counts.entries()].map(([source, count]) => `${source}=${count}`).join(", ");
-}
-
-function officialDiscoveryMatchesScope(item: GitHubSearchItem): boolean {
-  const text = [
-    item.name,
-    item.full_name,
-    item.description ?? "",
-    item.homepage ?? "",
-    item.language ?? "",
-    ...(item.topics ?? [])
-  ]
-    .join(" ")
-    .toLowerCase();
-
-  return OFFICIAL_DISCOVERY_SCOPE_KEYWORDS.some((keyword) => includesKeyword(text, keyword));
-}
-
-function includesKeyword(text: string, keyword: string): boolean {
-  const normalizedKeyword = keyword.toLowerCase();
-  if (/^[a-z0-9+#.-]+$/.test(normalizedKeyword)) {
-    return new RegExp(`(^|[^a-z0-9])${escapeRegExp(normalizedKeyword)}(?=$|[^a-z0-9])`).test(text);
-  }
-  return text.includes(normalizedKeyword);
-}
-
-function escapeRegExp(value: string): string {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
 function sleep(ms: number): Promise<void> {

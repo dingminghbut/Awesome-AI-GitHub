@@ -149,4 +149,46 @@ select { max-width:100%; display:none }
   .panel-header h2 { font-size:18px }
   .content-grid { margin-top:20px }
 }
+#facets { display:grid; grid-template-columns:1.25fr 1fr 1.1fr 1fr 1.1fr; gap:10px }
+#facets label { display:block; min-width:0; font-size:12px; color:var(--muted); font-weight:600 }
+#facets select { display:block; width:100%; min-width:0; margin:5px 0 0; padding:9px 5px; font-size:13px; font-weight:400; color:#17244a; text-overflow:ellipsis; border-color:#d1d9e9; background:white }
+#facets select.selected { background:var(--tint); color:var(--blue); border-color:#7f99e4 }
+#subnav:not([hidden]),#pager:not([hidden]),.tools { display:flex; align-items:center; gap:8px; flex-wrap:wrap }
+#subnav { margin:0 0 18px }
+#subnav button,#pager button { padding:6px 10px; font-size:13px; background:#f2f5fa; border-radius:5px }
+#subnav small { margin-left:3px; font-variant-numeric:tabular-nums }
+#subnav [aria-pressed=true] { background:var(--blue); color:white }
+#pager { justify-content:center; margin:18px 0; font-size:13px }
+#pager button:disabled { opacity:.5; cursor:default }
+.tools { margin:12px 0; justify-content:space-between; font-size:12px; color:var(--muted) }
+.tools button,.tools a { padding:4px 0; color:var(--blue) }
+.tools span { flex:1; min-width:180px }
+#listTitle:focus { outline:none }
+.panel-header { scroll-margin-top:20px }
+.filters { position:sticky; top:12px; align-self:start; max-height:calc(100vh - 24px); overflow-y:auto; scrollbar-width:thin; padding-right:10px; scrollbar-color:#c3cee4 transparent }
+.chip { padding:8px 10px }
+.chip[data-category=research],.chip[data-category=visual],.chip[data-category=production],.chip[data-category=growth],.chip[data-category=reviews],.chip[data-category=platform] { margin-top:9px; border-top:1px solid var(--line); padding-top:10px }
+.project .badge { display:block; width:100%; margin-top:2px }
+.description { overflow-wrap:anywhere }
+.signal-list { color:#53617d }
+#taskHelp a { margin-left:6px }
+@media(max-width:940px){
+  .filters { position:static; overflow:visible; max-height:none; padding:0 }
+  #facets { grid-template-columns:repeat(3,minmax(0,1fr)) }
+}
+@media(max-width:580px){
+  #facets { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
+  #facets label:first-child { grid-column:1/-1 }
+  #facets select { margin-top:2px }
+  .tools { gap:6px }
+  .tools span { flex-basis:100% }
+  #subnav { gap:5px }
+  #subnav button { font-size:12px; padding:6px }
+}
+
+@media(max-width:680px){
+  .top-actions [data-i18n="suggestProject"] { display:none }
+  .top-actions { justify-content:space-between; width:100%; gap:4px }
+  #languageEn { margin-right:0 }
+}
 `;

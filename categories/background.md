@@ -2,14 +2,14 @@
 
 [Back to dashboard](https://dingminghbut.github.io/Awesome-AI-GitHub/) | [Start Here](https://dingminghbut.github.io/Awesome-AI-GitHub/start-here.html) | [Suggest a project](https://github.com/dingminghbut/Awesome-AI-GitHub/issues/new?template=suggest-project.yml)
 
-Isolate a product and export a transparent cutout.
+Isolate objects and export cutouts
 
 ## Category Snapshot
 
 - Projects tracked: 4
 - Recently active projects: 4
 - Docs or homepage signal: 4
-- Updated: Dec 18, 2026, 3:13 AM UTC
+- Updated: Dec 18, 2026, 3:45 AM UTC
 
 [Filter this directory](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=en&task=background)
 
