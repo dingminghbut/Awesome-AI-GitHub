@@ -4,6 +4,10 @@
 
 Identify recurring complaints and product improvements
 
+## Store workflow example
+
+Group reviews by SKU and issue, keeping buyer quotes for product, support and copy teams.
+
 ## Category Snapshot
 
 - Projects tracked: 36

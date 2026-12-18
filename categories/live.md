@@ -4,6 +4,10 @@
 
 Assist streams, interact with viewers and clip replays
 
+## Store workflow example
+
+Align questions, product switches and orders to prepare talking points and clips in one review.
+
 ## Category Snapshot
 
 - Projects tracked: 47

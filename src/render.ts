@@ -1,3 +1,4 @@
+import { examples, projectNotes, exampleKey, guideExample } from "./use-cases.js";
 import { navigation, taskLabels, roots } from "./directory.js";
 import { facets, facetOptions } from "./facets.js";
 import { catalogCategories } from "./workflows.js";
@@ -185,7 +186,7 @@ export function renderPage(data: ProjectsFile): string {
   const featured = new Set(["xianyu110/ecommerce-image-skills","superjack2050/1688-cli","amzn/selling-partner-agentic-toolkit","AgriciDaniel/claude-ads","heygen-com/hyperframes","jianchang512/pyvideotrans","tesseract-ocr/tesseract","n8n-io/n8n","shopware/shopware","Bytedesk/bytedesk","CoderAndyLee/amz-review-analysis-skill","yapengl490-cmd/order-policy-assistant","imgly/background-removal-js","xianyu110/ecommerce-video-skills","GeLi2001/shopify-mcp","nexscope-ai/Amazon-Skills","nplszfl/OmniTradeERP","microsoft/playwright"]);
   const projects = data.projects.map(p => {
     const {id,fullName,description,url,language,license,category,stars,weeklyStars,dailyStars,dailyMissing,weeklyMissing,weeklyStarsCapped,dailyStarsCapped,pushedAt,topics} = p;
-    return {id,fullName,description,url,language,license,category,stars,weeklyStars,dailyStars,dailyMissing,weeklyMissing,weeklyStarsCapped,dailyStarsCapped,pushedAt,topics,addedAt:p.addedAt ?? p.fetchedAt,...taskLabels(p),tags:facets(p),featured:featured.has(fullName)};
+    return {example:exampleKey(p),id,fullName,description,url,language,license,category,stars,weeklyStars,dailyStars,dailyMissing,weeklyMissing,weeklyStarsCapped,dailyStarsCapped,pushedAt,topics,addedAt:p.addedAt ?? p.fetchedAt,...taskLabels(p),tags:facets(p),featured:featured.has(fullName)};
   });
   const safeJson = JSON.stringify({ ...data, projects }).replaceAll("<", "\\u003c");
   const safePickIds = JSON.stringify(todaysPicks(data.projects).map((project) => project.id));
@@ -258,7 +259,7 @@ export function renderPage(data: ProjectsFile): string {
             <option value="pushedAt" data-i18n="recent"></option>
           </select>
         </div>
-        <div id="taskHelp" hidden><span></span> <a data-i18n="guides"></a></div>
+        <div id="taskHelp" hidden><strong data-i18n="improve"></strong> <span></span> <a data-i18n="guides"></a></div>
         <div id="subnav" hidden></div>
         <div id="facets"></div>
         <div class="tools">
@@ -290,6 +291,7 @@ export function renderPage(data: ProjectsFile): string {
     const projectSignals = window.__PROJECT_SIGNALS__;
     const labels = {
       en: {
+        idea:"Workflow idea", practical:"Store use", source:"Repository description", improve:"Save time",
         heroTitle: "Commerce AI Index",
         research:"Research", images:"Product images", video:"Generate video", editing:"Edit video",
         missing:"Tags reflect repo descriptions. A dash means growth is unknown.",
@@ -316,6 +318,7 @@ export function renderPage(data: ProjectsFile): string {
         pushed: "Pushed",
       },
       zh: {
+        idea:"场景参考", practical:"电商用法", source:"仓库原文", improve:"提效思路",
         heroTitle: "电商 AI 工具目录",
         research:"选品分析", images:"商品图", video:"视频生成", editing:"视频剪辑",
         missing:"标签按仓库资料识别，子类可重叠。增星栏的 — 表示暂无数据。",
@@ -345,6 +348,8 @@ export function renderPage(data: ProjectsFile): string {
 
     let language = initialLanguage();
     const roots = ${JSON.stringify(navigation)}.filter(r => data.projects.some(p => p.root === r.slug));
+    const examples = ${JSON.stringify(examples)};
+    const notes = ${JSON.stringify(projectNotes)};
     const topics = new Map(data.categories.map(c => [c.slug, c]));
     const params = new URLSearchParams(location.search);
     const requested = params.get("task");
@@ -390,9 +395,10 @@ export function renderPage(data: ProjectsFile): string {
     const index = data.projects.map(p => {
       const c = topics.get(p.category);
       const parent = roots.find(r => r.slug === p.root);
+      const use = notes[p.example] ?? examples[p.example];
       const related = parent.sub.filter(s => p.sub.includes(s.id)).flatMap(s => [s.zh,s.en]);
       const tags = fields.flatMap(k => p.tags[k]).flatMap(v => [v,names.zh[v] || "",names.en[v] || ""]);
-      return normalized([p.fullName,p.description,p.language,p.license,...p.topics,...tags,...related,parent.zh,parent.en,c.nameZh,c.nameEn].join(" "));
+      return normalized([p.fullName,use.zh,use.en,p.description,p.language,p.license,...p.topics,...tags,...related,parent.zh,parent.en,c.nameZh,c.nameEn].join(" "));
     });
     function refreshFacets(rows) {
       for (const key of fields) {
@@ -470,8 +476,7 @@ export function renderPage(data: ProjectsFile): string {
       const help = document.getElementById("taskHelp");
       help.hidden = !chosen;
       if (chosen) {
-        help.querySelector("span").textContent = chosen.children.length > 1 ? t("multi") :
-          topics.get(chosen.slug)[language === "zh" ? "descriptionZh" : "descriptionEn"];
+        help.querySelector("span").textContent = (examples[sub] ?? examples[chosen.slug])[language];
         help.querySelector("a").href = localizedHref(chosen.slug + ".html");
       }
     }
@@ -500,6 +505,8 @@ export function renderPage(data: ProjectsFile): string {
     }
 
 
+    function chosenExample() { return sub === "all" ? activeCategory : sub; }
+
     function renderProjects() {
       const projects = filteredProjects();
       resultCount.textContent = format(projects.length) + " " + t("results");
@@ -508,17 +515,28 @@ export function renderPage(data: ProjectsFile): string {
         return;
       }
 
+      const shownExamples = new Set([chosenExample()]);
       projectList.innerHTML = projects.slice((page-1)*size,page*size)
         .map((project, index) => {
           const category = roots.find(r => r.slug === project.root);
           const categoryLabel = category?.[language] ?? project.category;
           const signals = signalBadges(project);
+          const specific = notes[project.example];
+          const idea = specific ?? examples[project.example];
+          const use = '<p class="use"><strong>' + t(specific ? "practical" : "idea") + '</strong> ' + escapeHtml(idea[language]) + '</p>';
+          const repeat = shownExamples.has(project.example);
+          shownExamples.add(project.example);
+          const desc = '<p class="description">' + escapeHtml(project.description) + '</p>';
+          const original = '<details class="original"><summary>' + t("source") + '</summary>' + desc + '</details>';
+          const excerpt = '<p class="excerpt">' + escapeHtml([...project.description].slice(0,110).join("") + (project.description.length > 110 ? "…" : "")) + '</p>';
+          const compact = '<details class="original"><summary>' + t("idea") + (project.description.length > 110 ? " · " + t("source") : "") +
+            '</summary>' + use + (project.description.length > 110 ? desc : "") + '</details>';
           return (
             '<article class="project">' +
               '<span class="position">' + String((page-1)*size + index + 1).padStart(2, '0') + '</span>' +
               '<div class="project-main">' +
                 '<div class="project-title"><a href="' + escapeHtml(project.url) + '">' + escapeHtml(project.fullName) + '</a><span class="badge">' + escapeHtml([categoryLabel, ...project.tags.platform.slice(0,3).map(label), ...project.tags.type.map(label), ...project.tags.usage.map(label), ...project.tags.env.map(label)].join(" · ")) + '</span></div>' +
-                '<p class="description">' + escapeHtml(project.description) + '</p>' +
+                (specific ? use + original : excerpt + (repeat ? compact : use + (project.description.length > 110 ? original : ""))) +
                 '<div class="meta">' +
                   '<span>' + escapeHtml(project.language) + '</span>' +
                   '<span>' + escapeHtml(project.tags.license[0] === "unknown" ? label("unknown") : project.license) + '</span>' +
@@ -888,6 +906,10 @@ export function renderCategoryMarkdown(data: ProjectsFile, categorySlug: string,
 
 ${category.descriptionZh}
 
+## 电商提效示例
+
+${guideExample(category.slug,"zh")}
+
 ## 分类快照
 
 - 收录项目：${formatNumber(projects.length)}
@@ -912,6 +934,10 @@ ${projectTable(fastMovers, "zh")}
 [Back to dashboard](${REPOSITORY.pagesUrl}) | [Start Here](${REPOSITORY.pagesUrl}start-here.html) | [Suggest a project](https://github.com/${REPOSITORY.owner}/${REPOSITORY.name}/issues/new?template=suggest-project.yml)
 
 ${category.descriptionEn}
+
+## Store workflow example
+
+${guideExample(category.slug,"en")}
 
 ## Category Snapshot
 
@@ -1324,6 +1350,7 @@ export function renderWorkflows(data: ProjectsFile, only?: string) {
   function body(lang: "zh" | "en") {
     const title = root?.[lang] ?? (lang === "zh" ? "电商运营工作流" : "Commerce workflows");
     const lines = ["# " + title,"",lang === "zh" ? "点击步骤查看对应工具。一级类目按主要用途计数，子类可以重叠。" : "Select a step to find tools. Main categories are exclusive. Subtasks may overlap.",""];
+    if (root) lines.push(examples[root.slug]![lang], "");
     if (!root) for (const row of sequences) {
       lines.push("## " + row[lang === "zh" ? 0 : 1], "");
       lines.push(row.slice(2).map((query,index) => {
@@ -1332,6 +1359,11 @@ export function renderWorkflows(data: ProjectsFile, only?: string) {
         const name = task.sub.find(s => s.id === sub)?.[lang] ?? task[lang];
         return "[" + (index+1) + ". " + name + "](" + REPOSITORY.pagesUrl + "?lang=" + lang + "&task=" + query + ")";
       }).join(" → "), "");
+      for (const step of row.slice(2)) {
+        const key = step.split("&sub=").at(-1)!;
+        lines.push("- " + examples[key]![lang]);
+      }
+      lines.push("");
     }
     lines.push(lang==="zh"?"## 任务目录":"## Task directory","",paths(data,lang,only));
     if (root) for (const slug of root.children) {

@@ -4,6 +4,10 @@
 
 Translate images, listings and captions or dub videos
 
+## Store workflow example
+
+Standardize brands, model names and units before translating listings, images and videos.
+
 ## Category Snapshot
 
 - Projects tracked: 103

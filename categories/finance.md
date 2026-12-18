@@ -4,6 +4,10 @@
 
 Track margins, invoices, expenses and accounting
 
+## Store workflow example
+
+Combine revenue, refunds, cost of goods, shipping and ad spend by SKU to spot thin margins.
+
 ## Category Snapshot
 
 - Projects tracked: 57

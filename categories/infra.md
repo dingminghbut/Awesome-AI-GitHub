@@ -4,6 +4,10 @@
 
 Read documents, run local models and manage vector databases
 
+## Store workflow example
+
+Turn supplier documents into searchable fields that support and listing teams can reuse.
+
 ## Category Snapshot
 
 - Projects tracked: 103

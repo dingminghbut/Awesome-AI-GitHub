@@ -4,6 +4,10 @@
 
 Forecast demand, manage stock and track shipments
 
+## Store workflow example
+
+Compare stock on hand, incoming shipments and sales to identify SKUs at risk before the next delivery.
+
 ## Category Snapshot
 
 - Projects tracked: 64

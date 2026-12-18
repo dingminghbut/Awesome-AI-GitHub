@@ -4,6 +4,10 @@
 
 Manage paid traffic, bids, ROAS and ad budgets
 
+## Store workflow example
+
+Match spend to orders by product and review expensive, low-order campaigns first.
+
 ## Category Snapshot
 
 - Projects tracked: 125

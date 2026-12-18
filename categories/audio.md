@@ -4,6 +4,10 @@
 
 Synthesize speech, create music and clean audio
 
+## Store workflow example
+
+Maintain a pronunciation list for product names, model numbers and units to reduce retakes.
+
 ## Category Snapshot
 
 - Projects tracked: 70

@@ -4,6 +4,10 @@
 
 Model products, render packaging and design logos
 
+## Store workflow example
+
+Reuse a model, camera and lighting setup to compare colors or packaging without rebuilding the scene.
+
 ## Category Snapshot
 
 - Projects tracked: 65

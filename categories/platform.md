@@ -4,6 +4,10 @@
 
 Build storefronts and checkout flows
 
+## Store workflow example
+
+Test one multi-variant product from listing to checkout and reuse the checklist for each launch.
+
 ## Category Snapshot
 
 - Projects tracked: 137

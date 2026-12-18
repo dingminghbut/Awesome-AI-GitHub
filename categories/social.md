@@ -4,6 +4,10 @@
 
 Plan, schedule and publish social content
 
+## Store workflow example
+
+Turn one launch brief into posts, short videos and discussion topics on a shared calendar.
+
 ## Category Snapshot
 
 - Projects tracked: 83

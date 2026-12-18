@@ -4,6 +4,10 @@
 
 Customer support, tickets, returns and refunds
 
+## Store workflow example
+
+Reuse answers for common questions and route exceptions to a person.
+
 ## Category Snapshot
 
 - Projects tracked: 67

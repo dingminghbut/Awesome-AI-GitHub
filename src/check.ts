@@ -1,3 +1,4 @@
+import { examples, projectNotes, exampleKey } from "./use-cases.js";
 import { roots,taskLabels } from "./directory.js";
 import { organize, workflowFor, formatsFor } from "./workflows.js";
 import { existsSync } from "node:fs";
@@ -11,6 +12,15 @@ async function main(): Promise<void> {
   const catalog = organize(data);
   const ids = new Set(catalog.projects.map(p => p.id));
   if (ids.size !== catalog.projects.length) errors.push("Duplicate repository IDs");
+  for (const root of roots) {
+    for (const key of [root.slug,...root.sub.map(s=>s.id)]) {
+      if (!examples[key]?.zh || !examples[key]?.en) errors.push("Missing workflow copy: " + key);
+    }
+  }
+  for (const p of catalog.projects) {
+    const key = exampleKey(p);
+    if (!(projectNotes[key] ?? examples[key])) errors.push("Missing project use: " + p.fullName);
+  }
   const mapped = catalog.projects.map(taskLabels);
   for (const r of roots.filter(r => r.slug !== "other")) {
     if (!mapped.some(m => m.root === r.slug)) errors.push("Empty category: " + r.slug);

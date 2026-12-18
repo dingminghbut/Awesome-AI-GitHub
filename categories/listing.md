@@ -4,6 +4,10 @@
 
 Audit titles, bullet points, keywords and publish listings
 
+## Store workflow example
+
+Start with verified specs for titles, bullets and detail pages. Update only the fields that change by variant.
+
 ## Category Snapshot
 
 - Projects tracked: 33

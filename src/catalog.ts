@@ -191,4 +191,13 @@ select { max-width:100%; display:none }
   .top-actions { justify-content:space-between; width:100%; gap:4px }
   #languageEn { margin-right:0 }
 }
+
+#taskHelp { background:#f1f5ff; padding:12px 15px; margin:0 0 14px; border-radius:8px; line-height:1.75; color:#263b63 }
+#taskHelp strong,.use strong { color:var(--blue); font-size:13px; font-weight:600; margin-right:6px; white-space:nowrap }
+.use,.excerpt { font-size:14px; line-height:1.65; margin:7px 0; overflow-wrap:anywhere }
+.use strong { color:#14644e }
+.original { margin:5px 0 9px; color:var(--muted); font-size:12px }
+.original summary { width:fit-content; cursor:pointer }
+.original summary:hover { color:var(--blue) }
+.original .description { font-size:13px; border-left:2px solid var(--line); padding-left:10px }
 `;

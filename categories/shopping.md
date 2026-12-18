@@ -4,6 +4,10 @@
 
 Search catalogs and recommend products
 
+## Store workflow example
+
+Use shopper vocabulary from searches and chats to improve catalog attributes.
+
 ## Category Snapshot
 
 - Projects tracked: 31

@@ -4,6 +4,10 @@
 
 Build loyalty, recover carts and manage email marketing
 
+## Store workflow example
+
+Separate new, returning and inactive buyers so each campaign starts with a relevant audience.
+
 ## Category Snapshot
 
 - Projects tracked: 59

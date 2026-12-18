@@ -4,6 +4,10 @@
 
 Screen trademarks, patents, content and transaction risk
 
+## Store workflow example
+
+Screen names, images and claims before launch and keep sources for specialist review.
+
 ## Category Snapshot
 
 - Projects tracked: 89

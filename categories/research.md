@@ -4,6 +4,10 @@
 
 Product research, trends and competitor price tracking
 
+## Store workflow example
+
+Compare equivalent variants and delivered prices in one sheet. Open the full listings only for samples worth ordering.
+
 ## Category Snapshot
 
 - Projects tracked: 35

@@ -4,6 +4,10 @@
 
 Animate a presenter from a voice track
 
+## Store workflow example
+
+Keep the presenter and framing consistent and swap in each SKU’s specs to reduce retakes.
+
 ## Category Snapshot
 
 - Projects tracked: 60

@@ -4,6 +4,10 @@
 
 Isolate objects and export cutouts
 
+## Store workflow example
+
+Cut out each product once and reuse the transparent master for store images, banners and lifestyle scenes.
+
 ## Category Snapshot
 
 - Projects tracked: 4

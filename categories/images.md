@@ -4,6 +4,10 @@
 
 Create listings, improve product photos and upscale images
 
+## Store workflow example
+
+Assign one benefit per gallery image, then reuse those assets in A+ modules.
+
 ## Category Snapshot
 
 - Projects tracked: 94

@@ -4,6 +4,10 @@
 
 Forecast sales and analyze traffic, orders and attribution
 
+## Store workflow example
+
+Compare visits, carts, payments and refunds in one report to locate the sales change.
+
 ## Category Snapshot
 
 - Projects tracked: 37

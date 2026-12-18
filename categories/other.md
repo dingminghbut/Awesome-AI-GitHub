@@ -4,6 +4,10 @@
 
 Resources without a clear primary task
 
+## Store workflow example
+
+Test one store task and note which steps can be removed and which still need review.
+
 ## Category Snapshot
 
 - Projects tracked: 0

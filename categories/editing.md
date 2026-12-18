@@ -4,6 +4,10 @@
 
 Edit footage, remix clips and export cuts
 
+## Store workflow example
+
+Mark demos, comparisons and close-ups, then cut one long recording into single-benefit clips.
+
 ## Category Snapshot
 
 - Projects tracked: 105

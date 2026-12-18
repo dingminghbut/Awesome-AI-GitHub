@@ -4,6 +4,10 @@
 
 Find suppliers, compare quotes and manage dropshipping
 
+## Store workflow example
+
+Normalize quotes to the same quantity and include shipping and sample costs before asking for another quote.
+
 ## Category Snapshot
 
 - Projects tracked: 34

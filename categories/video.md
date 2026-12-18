@@ -4,6 +4,10 @@
 
 Turn text, storyboards and images into video ads
 
+## Store workflow example
+
+Turn photos and benefits into rough cuts, test openings and shoot only the missing footage.
+
 ## Category Snapshot
 
 - Projects tracked: 52

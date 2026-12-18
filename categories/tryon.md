@@ -4,6 +4,10 @@
 
 Preview garments on virtual models
 
+## Store workflow example
+
+Preview outfits from samples before booking the final shoot.
+
 ## Category Snapshot
 
 - Projects tracked: 24

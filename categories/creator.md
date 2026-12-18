@@ -4,6 +4,10 @@
 
 Manage creator outreach, affiliates and referrals
 
+## Store workflow example
+
+Track audiences, samples and deadlines together and follow up only on due collaborations.
+
 ## Category Snapshot
 
 - Projects tracked: 49

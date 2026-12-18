@@ -4,6 +4,10 @@
 
 Connect marketplaces, ERP, webhooks and MCP servers
 
+## Store workflow example
+
+Use order IDs and SKUs to connect stores, ERP and reports with fewer manual transfers.
+
 ## Category Snapshot
 
 - Projects tracked: 199

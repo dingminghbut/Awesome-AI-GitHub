@@ -4,6 +4,10 @@
 
 Automate browser and spreadsheet tasks
 
+## Store workflow example
+
+Standardize one recurring back-office task and review exceptions instead of repeating each step.
+
 ## Category Snapshot
 
 - Projects tracked: 216
