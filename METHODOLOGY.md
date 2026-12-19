@@ -2,7 +2,7 @@
 
 [Back to README](https://github.com/dingminghbut/Awesome-AI-GitHub#readme) | [Live dashboard](https://dingminghbut.github.io/Awesome-AI-GitHub/) | [Open data](https://github.com/dingminghbut/Awesome-AI-GitHub/blob/main/data/projects.json)
 
-Awesome AI GitHub is a daily AI open-source radar. It is designed to help people discover useful projects that are gaining attention now, not only the biggest repositories of all time.
+Awesome AI GitHub is a daily directory of commerce tools. Browse by task and track projects gaining attention.
 
 ## Data Basis
 
@@ -25,7 +25,7 @@ Awesome AI GitHub is a daily AI open-source radar. It is designed to help people
 
 ## Categories
 
-Each project has one primary task. Subtasks, platforms, types and usage labels are inferred from public descriptions, topics and names. A mention does not confirm compatibility. New search entries require a recognized license identifier. Other licenses and missing metadata are listed separately. Automated daily searches rotate through the query list every three days. The oldest 180 records are rechecked each run when authenticated. The catalog limit is 3,000.
+Each project has one primary task. Subtasks, platforms, types and usage labels are inferred from public descriptions, topics and names. A mention does not confirm compatibility. Search requires a task match in the name, description preview or specific topics, plus 10 stars or 3 stars and two signals (homepage, three topics, two forks). License metadata does not affect inclusion or ranking. Automated daily searches rotate through the query list every three days. The oldest 180 records are rechecked each run when authenticated. The catalog limit is 4,000.
 
 - **Market research** - Product research, trends and competitor price tracking
 - **Sourcing** - Find suppliers, compare quotes and manage dropshipping

@@ -10,10 +10,10 @@
 
 ## 分类快照
 
-- 收录项目：24
-- 近期活跃项目：3
-- 有文档或主页信号：13
-- 更新时间：Dec 18, 2026, 8:27 AM UTC
+- 收录项目：65
+- 近期活跃项目：7
+- 有文档或主页信号：31
+- 更新时间：Dec 19, 2026, 2:08 AM UTC
 
 [进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=tryon)
 
@@ -26,25 +26,31 @@
 | 3 | [minar09/awesome-virtual-try-on](https://github.com/minar09/awesome-virtual-try-on) | AI 模特与试穿 | 近期活跃, 有文档, 适合入门, 研究/评测 | 3,238 | — | — | Unknown | A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on. |
 | 4 | [Zheng-Chong/CatVTON-Page](https://github.com/Zheng-Chong/CatVTON-Page) | AI 模特与试穿 | 有文档, 研究/评测 | 1,910 | — | — | Unknown | ［ICLR 2025］ CatVTON is a simple and efficient virtual try-on diffusion model with 1) Lightweight Network (899.06M parameters totally), 2) Parameter-Efficient Training (49.57M parameters trainable) and 3) Simplified Inference (‹ 8G VRAM for 1024X768 resolution). |
 | 5 | [vivoCameraResearch/Magic-TryOn](https://github.com/vivoCameraResearch/Magic-TryOn) | AI 模特与试穿 | 有文档, 偏生产可用, 研究/评测 | 628 | — | — | Python | MagicTryOn is a video virtual try-on framework based on a large-scale video diffusion Transformer. |
-| 6 | [venkat-2608/ai-virtual-fitting-suite](https://github.com/venkat-2608/ai-virtual-fitting-suite) | AI 模特与试穿 | 开源许可, 有演示/应用 | 21 | — | — | Python | AI-powered virtual try-on system that detects body measurements from images and overlays clothing using computer vision and deep learning to recommend accurate clothing sizes. |
-| 7 | [weihaox/awesome-digital-human](https://github.com/weihaox/awesome-digital-human) | AI 模特与试穿 | 开源许可, 有文档, 适合入门 | 2,011 | — | — | Unknown | Digital Human Resource: 2D/3D/4D Human Modeling, Avatar Generation & Animation, Clothed People Digitalization, Virtual Try-On, etc. |
-| 8 | [Kunbyte-AI/OmniTry](https://github.com/Kunbyte-AI/OmniTry) | AI 模特与试穿 | 开源许可 | 276 | — | — | Python | Official Repository of "OmniTry: Virtual Try-On Anything without Masks" |
-| 9 | [dungnotnull/wardrobe-twin-agent](https://github.com/dungnotnull/wardrobe-twin-agent) | AI 模特与试穿 | 开源许可 | 5 | — | — | Python | 👗 AI-powered virtual fitting room that creates a digital twin of your body, manages your wardrobe, predicts clothing fit, and generates personalized outfit recommendations before you buy. |
-| 10 | [CJ020328/ARFittingRoom](https://github.com/CJ020328/ARFittingRoom) | AI 模特与试穿 | 开源许可, 有演示/应用 | 5 | — | — | C# | AR 3D Clothing Virtual Fitting Room is an interactive augmented reality application that allows users to visualize and try on 3D-rendered clothing in real-time. Built with Unity and ARFoundation, it leverages marker-based tracking and real-time garment simulation for an immersive virtual fitting experience. |
-| 11 | [matasarei/tryonface](https://github.com/matasarei/tryonface) | AI 模特与试穿 | 开源许可, 有文档, 有演示/应用 | 84 | — | — | JavaScript | Virtual glasses try-on in the browser: real-time webcam face tracking that renders eyewear on your face. Open-source HTML5 + JavaScript demo built with three.js and clmtrackr — no plugins, no install, nothing uploaded. |
-| 12 | [DecartAI/tryon-examples](https://github.com/DecartAI/tryon-examples) | AI 模特与试穿 | 开源许可, 适合入门, 有演示/应用 | 82 | — | — | Unknown | Example apps showing how to add real-time virtual try-on with Decart |
-| 13 | [jiazheng-xing/TryOn-Adapter](https://github.com/jiazheng-xing/TryOn-Adapter) | AI 模特与试穿 | 开源许可, 研究/评测 | 53 | — | — | Python | Official repository for our paper, "TryOn-Adapter: Efficient Fine-Grained Clothing Identity Adaptation for High-Fidelity Virtual Try-On" |
-| 14 | [sytiris/bling-tryon](https://github.com/sytiris/bling-tryon) | AI 模特与试穿 | 开源许可, 适合自托管 | 52 | — | — | Unknown | 试衣镜bling — BYOK Chrome virtual try-on with a local Decart token helper. |
-| 15 | [ArtmeScienceLab/Garments2Look](https://github.com/ArtmeScienceLab/Garments2Look) | AI 模特与试穿 | 近期活跃, 开源许可, 有文档 | 46 | — | — | Python | ［CVPR 2026］ Garments2Look: A Multi-Reference Dataset for High-Fidelity Outfit-Level Virtual Try-On with Clothing and Accessories |
-| 16 | [fashn-AI/ComfyUI-FASHN](https://github.com/fashn-AI/ComfyUI-FASHN) | AI 模特与试穿 | 开源许可, 有文档, 有演示/应用 | 37 | — | — | Python | ComfyUI node for the FASHN AI Virtual Try-On API. |
-| 17 | [xyhanHIT/SCW-VTON](https://github.com/xyhanHIT/SCW-VTON) | AI 模特与试穿 | 开源许可, 有文档, 有演示/应用 | 33 | — | — | Python | ［ACM Multimedia 2024］ Shape-Guided Clothing Warping for Virtual Try-On |
-| 18 | [OxygenVision/Oxygen-TryOn](https://github.com/OxygenVision/Oxygen-TryOn) | AI 模特与试穿 | 开源许可 | 25 | — | — | Unknown | Oxygen-TryOn: Fashion-Native Foundation Model for Any-item Virtual Try-On |
-| 19 | [302ai/302_virtual_try_on](https://github.com/302ai/302_virtual_try_on) | AI 模特与试穿 | 开源许可, 有文档 | 25 | — | — | TypeScript | 🤖 302_virtual_try_on! 🚀✨ |
-| 20 | [NSTiwari/Virtual-Try-On-Imagen3](https://github.com/NSTiwari/Virtual-Try-On-Imagen3) | AI 模特与试穿 | 开源许可 | 25 | — | — | Jupyter Notebook | This repository is an implementation of virtually trying on different outfits by image editing and inpainting using Imagen 3 model. |
-| 21 | [windforce19820520-ai/visual-ontology-constraint-engine](https://github.com/windforce19820520-ai/visual-ontology-constraint-engine) | AI 模特与试穿 | 开源许可, 有文档, 偏生产可用, 有演示/应用 | 24 | — | — | TypeScript | Open-source visual ontology and constraint engine for inspectable reference-guided image generation. Try Virtual Try-On and Cosplay in the Public Playground. v0.1 RC; not production-ready. |
-| 22 | [HunorLaczko/MV-Fashion](https://github.com/HunorLaczko/MV-Fashion) | AI 模特与试穿 | 开源许可, 有文档, 研究/评测 | 23 | — | — | Python | Official repository of the CVPR 2026 paper titled "MV-Fashion: Towards Enabling Virtual Try-On and Size Estimation with Multi-View Paired Data" |
-| 23 | [bcmi/Accessory-Try-On-Dataset-STRAT](https://github.com/bcmi/Accessory-Try-On-Dataset-STRAT) | AI 模特与试穿 | 开源许可 | 23 | — | — | Python | A virtual accessory try-on dataset which could be used for image composition |
-| 24 | [du-chenghu/OccFree-VTON](https://github.com/du-chenghu/OccFree-VTON) | AI 模特与试穿 | 开源许可 | 22 | — | — | JavaScript | ［NeurIPS 2025］ Official PyTorch implementation of "Mitigating Occlusions in Virtual Try-On via A Simple-Yet-Effective Mask-Free Framework." |
+| 6 | [venkat-2608/ai-virtual-fitting-suite](https://github.com/venkat-2608/ai-virtual-fitting-suite) | AI 模特与试穿 | 有演示/应用 | 21 | — | — | Python | AI-powered virtual try-on system that detects body measurements from images and overlays clothing using computer vision and deep learning to recommend accurate clothing sizes. |
+| 7 | [weihaox/awesome-digital-human](https://github.com/weihaox/awesome-digital-human) | AI 模特与试穿 | 有文档, 适合入门 | 2,011 | — | — | Unknown | Digital Human Resource: 2D/3D/4D Human Modeling, Avatar Generation & Animation, Clothed People Digitalization, Virtual Try-On, etc. |
+| 8 | [rlawjdghek/StableVITON](https://github.com/rlawjdghek/StableVITON) | AI 模特与试穿 | 有文档 | 1,262 | — | — | Python | ［CVPR2024］ StableVITON: Learning Semantic Correspondence with Latent Diffusion Model for Virtual Try-On |
+| 9 | [shadow2496/VITON-HD](https://github.com/shadow2496/VITON-HD) | AI 模特与试穿 | 有文档 | 1,174 | — | — | Python | Official PyTorch implementation of "VITON-HD: High-Resolution Virtual Try-On via Misalignment-Aware Normalization" (CVPR 2021) |
+| 10 | [sangyun884/HR-VITON](https://github.com/sangyun884/HR-VITON) | AI 模特与试穿 | 研究/评测 | 916 | — | — | Python | Official PyTorch implementation for the paper High-Resolution Virtual Try-On with Misalignment and Occlusion-Handled Conditions (ECCV 2022). |
+| 11 | [BoyuanJiang/FitDiT](https://github.com/BoyuanJiang/FitDiT) | AI 模特与试穿 | 有文档 | 642 | — | — | Python | Official implementation of "FitDiT: Advancing the Authentic Garment Details for High-fidelity Virtual Try-on" |
+| 12 | [Zheng-Chong/Awesome-Try-On-Models](https://github.com/Zheng-Chong/Awesome-Try-On-Models) | AI 模特与试穿 | 近期活跃, 适合入门, 研究/评测 | 473 | — | — | Unknown | A repository for organizing papers, codes and other resources related to Virtual Try-on Models |
+| 13 | [fashn-AI/fashn-vton-1.5](https://github.com/fashn-AI/fashn-vton-1.5) | AI 模特与试穿 | 近期活跃, 有文档, 研究/评测 | 434 | — | — | Python | FASHN VTON v1.5: Efficient Maskless Virtual Try-On in Pixel Space |
+| 14 | [nxnai/Voost](https://github.com/nxnai/Voost) | AI 模特与试穿 | 有文档 | 343 | — | — | Unknown | ［SIGGRAPH Asia 25］ Voost: A Unified and Scalable Diffusion Transformer for Bidirectional Virtual Try-On and Try-Off |
+| 15 | [jeeliz/jeelizGlassesVTOWidget](https://github.com/jeeliz/jeelizGlassesVTOWidget) | AI 模特与试穿 | 近期活跃, 有文档 | 329 | — | — | JavaScript | JavaScript and WebGL glasses virtual try on widget, featuring real time camera tracking, robust performance in all lighting conditions, high end PBR 3D rendering and easy, fully customizable integration 👓 |
+| 16 | [Kunbyte-AI/OmniTry](https://github.com/Kunbyte-AI/OmniTry) | AI 模特与试穿 | 值得观察 | 276 | — | — | Python | Official Repository of "OmniTry: Virtual Try-On Anything without Masks" |
+| 17 | [Zheng-Chong/CatV2TON-Page](https://github.com/Zheng-Chong/CatV2TON-Page) | AI 模特与试穿 | 有文档, 研究/评测 | 253 | — | — | Unknown | ［CVPR 2025 Workshop］ CatV2TON is a lightweight DiT-based visual virtual try-on model, capable of supporting try-on for both images and videos. |
+| 18 | [dungnotnull/wardrobe-twin-agent](https://github.com/dungnotnull/wardrobe-twin-agent) | AI 模特与试穿 | 值得观察 | 5 | — | — | Python | 👗 AI-powered virtual fitting room that creates a digital twin of your body, manages your wardrobe, predicts clothing fit, and generates personalized outfit recommendations before you buy. |
+| 19 | [yukangcao/GS-VTON](https://github.com/yukangcao/GS-VTON) | AI 模特与试穿 | 值得观察 | 240 | — | — | Python | ［IJCV 2026］ GS-VTON: Controllable 3D Virtual Try-on with Gaussian Splatting |
+| 20 | [CJ020328/ARFittingRoom](https://github.com/CJ020328/ARFittingRoom) | AI 模特与试穿 | 有演示/应用 | 5 | — | — | C# | AR 3D Clothing Virtual Fitting Room is an interactive augmented reality application that allows users to visualize and try on 3D-rendered clothing in real-time. Built with Unity and ARFoundation, it leverages marker-based tracking and real-time garment simulation for an immersive virtual fitting experience. |
+| 21 | [rlawjdghek/PromptDresser](https://github.com/rlawjdghek/PromptDresser) | AI 模特与试穿 | 值得观察 | 216 | — | — | Python | ［ICCV2025］ PromptDresser: Improving the Quality and Controllability of Virtual Try-On via Generative Textual Prompt and Prompt-aware Mask |
+| 22 | [snuvclab/vanast](https://github.com/snuvclab/vanast) | AI 模特与试穿 | 有文档 | 162 | — | — | Unknown | ［CVPR 2026 Highlight］ Vanast: Virtual Try-On with Human Image Animation via Synthetic Triplet Supervision |
+| 23 | [Virtu-Lab/DreamVVT](https://github.com/Virtu-Lab/DreamVVT) | AI 模特与试穿 | 值得观察 | 155 | — | — | Unknown | DreamVVT: Mastering Realistic Video Virtual Try-On in the Wild via a Stage-Wise Diffusion Transformer Framework |
+| 24 | [MPI-Lab/TPD](https://github.com/MPI-Lab/TPD) | AI 模特与试穿 | 偏生产可用, 研究/评测 | 154 | — | — | Python | This is the official repository for the paper "Texture-Preserving Diffusion Models for High-Fidelity Virtual Try-On". CVPR 2024 |
+| 25 | [WebAR-rocks/WebAR.rocks.face](https://github.com/WebAR-rocks/WebAR.rocks.face) | AI 模特与试穿 | 有文档 | 130 | — | — | JavaScript | Lightweight WebGL and JavaScript library for real time, on device face detection, tracking and landmark estimation. Ideal for web based augmented reality face filters and virtual try on 😎 |
+| 26 | [ZaiqiangWu/RTV](https://github.com/ZaiqiangWu/RTV) | AI 模特与试穿 | 有文档 | 113 | — | — | Python | Real-time image-based virtual try-on |
+| 27 | [Miragic-AI/VirtualTryOn](https://github.com/Miragic-AI/VirtualTryOn) | AI 模特与试穿 | 有文档, 研究/评测 | 91 | — | — | Unknown | Virtual TryOn for commercial purpose. virtual try on research papers, virtual try-on projects, try on code, virtual try-on dataset, virtual try on workshops related to virtual try-on. . |
+| 28 | [360CVGroup/RefTon](https://github.com/360CVGroup/RefTon) | AI 模特与试穿 | 值得观察 | 85 | — | — | Python | End2End Virtual Try-on with Visual Reference, CVPR2026 |
+| 29 | [matasarei/tryonface](https://github.com/matasarei/tryonface) | AI 模特与试穿 | 有文档, 有演示/应用 | 84 | — | — | JavaScript | Virtual glasses try-on in the browser: real-time webcam face tracking that renders eyewear on your face. Open-source HTML5 + JavaScript demo built with three.js and clmtrackr — no plugins, no install, nothing uploaded. |
+| 30 | [DecartAI/tryon-examples](https://github.com/DecartAI/tryon-examples) | AI 模特与试穿 | 适合入门, 有演示/应用 | 82 | — | — | Unknown | Example apps showing how to add real-time virtual try-on with Decart |
 
 ## 本分类增长项目
 

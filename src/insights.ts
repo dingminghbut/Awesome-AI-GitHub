@@ -1,4 +1,3 @@
-import { recognizedLicense } from "./facets.js";
 import { CATEGORIES, COMMERCE_PLATFORM_KEYWORDS, COMMERCE_SKILL_KEYWORDS } from "./config.js";
 import { daysBetweenUtc } from "./date.js";
 import type { Project, ProjectsFile } from "./types.js";
@@ -103,9 +102,6 @@ export function projectSignals(project: Project): ProjectSignal[] {
     signals.push({ slug: "commerce-skill", en: "Commerce skill", zh: "电商技能" });
   }
 
-  if (recognizedLicense(project.license)) {
-    signals.push({ slug: "open-license", en: "Open license", zh: "开源许可" });
-  }
 
   if (project.homepage || containsAny(text, ["docs", "documentation", "guide", "tutorial", "quickstart"])) {
     signals.push({ slug: "docs", en: "Docs available", zh: "有文档" });
@@ -154,7 +150,7 @@ function insightScore(project: Project): number {
 }
 
 function searchableProjectText(project: Project): string {
-  return [project.fullName, project.description, project.language, project.license, project.homepage, project.topics.join(" ")]
+  return [project.fullName, project.description, project.language, project.homepage, project.topics.join(" ")]
     .join(" ")
     .toLowerCase();
 }

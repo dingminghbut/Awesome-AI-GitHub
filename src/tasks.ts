@@ -12,7 +12,7 @@ export const sections = [
     { slug: "design", nameZh: "3D 与包装设计", nameEn: "3D & branding", descriptionZh: "商品建模、渲染、包装、Logo 与 AR 展示", descriptionEn: "Model products, render packaging and design logos", pattern: /三维建模|包装设计|blender|3d generat|3d product|3d model|logo generat|text to 3d|image to 3d/i }
   ] },
   { zh: "视频与声音", en: "Video & audio", items: [
-    { slug: "video", nameZh: "视频生成", nameEn: "Video generation", descriptionZh: "从文案、分镜或图片生成演示片和广告", descriptionEn: "Turn text, storyboards and images into video ads", pattern: /带货视频|视频生成|图生视频|文生视频|video generat|product video|video ads|text to video|image to video/i },
+    { slug: "video", nameZh: "视频生成", nameEn: "Video generation", descriptionZh: "从文案、分镜或图片生成演示片和广告", descriptionEn: "Turn text, storyboards and images into video ads", pattern: /带货视频|视频生成|图生视频|文生视频|video remake|remake viral videos|video generat|product video|video ads|text to video|image to video/i },
     { slug: "editing", nameZh: "视频剪辑", nameEn: "Video editing", descriptionZh: "剪切素材、混剪广告和自动成片", descriptionEn: "Edit footage, remix clips and export cuts", pattern: /剪辑|混剪|自动成片|video edit|video cut|video montage|clip generator/i },
     { slug: "avatar", nameZh: "数字人口播", nameEn: "Talking avatars", descriptionZh: "用脚本和语音制作数字人讲解", descriptionEn: "Animate a presenter from a voice track", pattern: /数字人|口播|digital human|talking head|talking avatar|ai avatar/i },
     { slug: "audio", nameZh: "音频与音乐", nameEn: "Audio & music", descriptionZh: "语音合成、背景音乐、音效与降噪", descriptionEn: "Synthesize speech, create music and clean audio", pattern: /语音合成|背景音乐|音频降噪|text to speech|speech synthesis|audio denois|music generat|audio generat|sound effect/i },

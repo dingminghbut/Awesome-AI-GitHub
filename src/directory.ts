@@ -142,6 +142,7 @@ export function taskLabels(p: Project) {
   if (!parent) throw new Error("Unmapped task " + p.category);
   const text = [p.name,...p.topics,p.description].join(" ").replace(/[_-]/g," ");
   const sub = parent.sub.filter((s,i) => parent.children[i] === p.category && parent.children.length > 1 && !(p.category === "images" && /inpaint|upscal|super resolution/i.test(text)) || s.pattern.test(text)).map(s=>s.id);
+  if (p.fullName.toLowerCase() === "popostai/popost") return { root:"production", sub:["production-1","production-2"] };
   return { root:parent.slug, sub };
 }
 export const navigation = roots.map(r => ({...r,sub:r.sub.map(({pattern,...s})=>s)}));

@@ -50,7 +50,7 @@ Know a useful AI project that should be tracked? [Suggest it here](https://githu
 ## Notes
 
 - Ranking becomes more accurate after several daily snapshots exist.
-- Missing repository metadata such as license, homepage, or topics is shown as \`Unknown\`.
+- [Popost](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=en&q=Popost) turns social posts into editable drafts for product videos.
 - The dashboard and category pages provide an interactive browsing view.
 `;
 }
@@ -60,7 +60,7 @@ export function renderChineseReadme(data: ProjectsFile): string {
   const topProjects = data.projects.filter(p => p.category !== "other").slice(0, 30);
   const topNew = newestProjects(data.projects, data.date).slice(0, 10);
 
-  return `[![Awesome AI GitHub · 电商开源项目索引](docs/cover.svg)](${REPOSITORY.pagesUrl}?lang=zh)
+  return `[![Awesome AI GitHub · 电商 AI 工具目录](docs/cover.svg)](${REPOSITORY.pagesUrl}?lang=zh)
 
 按选品、上架、商品图、视频制作和店铺运营等任务查找项目，可叠加 Agent、MCP、Skill 或 AI 筛选。
 
@@ -86,12 +86,12 @@ ${paths(data,"zh")}
 
 ## 参与贡献
 
-如果你知道值得追踪的 AI 开源项目，可以[在这里推荐](https://github.com/${REPOSITORY.owner}/${REPOSITORY.name}/issues/new?template=suggest-project.yml)。好的推荐应包含仓库链接、分类，以及这个项目能帮到哪类人的一句话说明。
+如果你知道值得追踪的电商 AI 项目，可以[在这里推荐](https://github.com/${REPOSITORY.owner}/${REPOSITORY.name}/issues/new?template=suggest-project.yml)。好的推荐应包含仓库链接、分类，以及这个项目能帮到哪类人的一句话说明。
 
 ## 说明
 
 - 连续运行数天后，增星排名会更准确。
-- 仓库缺少 license、homepage 或 topics 等信息时显示为 \`Unknown\`。
+- [Popost](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&q=Popost) 能把社媒内容转为可编辑草稿，用于制作新品短视频。
 - 在线榜单和分类页提供更方便的交互式浏览视图。
 `;
 }
@@ -147,7 +147,7 @@ export function renderChineseStartHere(data: ProjectsFile): string {
 
 [返回 README](${REPOSITORY.url}/blob/main/README.zh-CN.md) | [在线榜单](${REPOSITORY.pagesUrl}) | [每周摘要](reports/weekly-digest.zh-CN.md) | [排名方法](METHODOLOGY.zh-CN.md)
 
-Awesome AI GitHub 面向做 AI + 电商的人：不用每天手动刷多个榜单，也能看到正在增长、值得进一步了解的开源项目。
+Awesome AI GitHub 面向做 AI + 电商的人：不用每天手动刷多个榜单，也能看到正在增长、值得进一步了解的项目。
 
 ## 按你的目标进入
 
@@ -183,7 +183,7 @@ ${projectTable(rising, "zh")}
 }
 
 export function renderPage(data: ProjectsFile): string {
-  const featured = new Set(["xianyu110/ecommerce-image-skills","superjack2050/1688-cli","amzn/selling-partner-agentic-toolkit","AgriciDaniel/claude-ads","heygen-com/hyperframes","jianchang512/pyvideotrans","tesseract-ocr/tesseract","n8n-io/n8n","shopware/shopware","Bytedesk/bytedesk","CoderAndyLee/amz-review-analysis-skill","yapengl490-cmd/order-policy-assistant","imgly/background-removal-js","xianyu110/ecommerce-video-skills","GeLi2001/shopify-mcp","nexscope-ai/Amazon-Skills","nplszfl/OmniTradeERP","microsoft/playwright"]);
+  const featured = new Set(["PopostAI/popost","xianyu110/ecommerce-image-skills","superjack2050/1688-cli","amzn/selling-partner-agentic-toolkit","AgriciDaniel/claude-ads","heygen-com/hyperframes","jianchang512/pyvideotrans","tesseract-ocr/tesseract","n8n-io/n8n","shopware/shopware","Bytedesk/bytedesk","CoderAndyLee/amz-review-analysis-skill","yapengl490-cmd/order-policy-assistant","imgly/background-removal-js","xianyu110/ecommerce-video-skills","GeLi2001/shopify-mcp","nexscope-ai/Amazon-Skills","nplszfl/OmniTradeERP","microsoft/playwright"]);
   const projects = data.projects.map(p => {
     const {id,fullName,description,url,language,license,category,stars,weeklyStars,dailyStars,dailyMissing,weeklyMissing,weeklyStarsCapped,dailyStarsCapped,pushedAt,topics} = p;
     return {example:exampleKey(p),id,fullName,description,url,language,license,category,stars,weeklyStars,dailyStars,dailyMissing,weeklyMissing,weeklyStarsCapped,dailyStarsCapped,pushedAt,topics,addedAt:p.addedAt ?? p.fetchedAt,...taskLabels(p),tags:facets(p),featured:featured.has(fullName)};
@@ -359,11 +359,10 @@ export function renderPage(data: ProjectsFile): string {
       root && root.slug !== requested ? root.sub[root.children.indexOf(requested)].id : "all";
     let query = params.get("q") || "";
     const options = ${JSON.stringify(facetOptions)};
-    options.license = ["known","unknown"];
     const fields = Object.keys(options);
     const names = {
-      zh:{ platform:"平台",type:"工具类型",usage:"使用方式",env:"适配环境",license:"许可证",known:"常见开源许可",unknown:"其他或待核实",noCode:"无需编程",local:"本地 / 自托管",online:"在线 / 网页",api:"提及 API 密钥",API:"API / SDK",Desktop:"桌面应用",Web:"网页应用",Extension:"浏览器插件",Model:"模型",Dataset:"数据集",Workflow:"工作流",Prompt:"提示词",Awesome:"资源合集",Taobao:"淘宝",Tmall:"天猫",JD:"京东",Pinduoduo:"拼多多",Douyin:"抖音",Kuaishou:"快手",Xiaohongshu:"小红书",Lingxing:"领星",Jushuitan:"聚水潭",SellerSprite:"卖家精灵",Feishu:"飞书",TikTok:"TikTok",Amazon:"Amazon 亚马逊",Rakuten:"Rakuten 乐天"},
-      en:{ platform:"Platform",type:"Tool type",usage:"Usage",env:"Environment",license:"License",known:"Common open licenses",unknown:"Other / unverified",noCode:"No code",local:"Local / self-hosted",online:"Online / web",api:"API key mentioned",API:"API / SDK",Desktop:"Desktop app",Web:"Web app",Extension:"Browser extension",Awesome:"Awesome list" }
+      zh:{ platform:"平台",type:"工具类型",usage:"使用方式",env:"适配环境",noCode:"无需编程",local:"本地 / 自托管",online:"在线 / 网页",api:"提及 API 密钥",API:"API / SDK",Desktop:"桌面应用",Web:"网页应用",Extension:"浏览器插件",Model:"模型",Dataset:"数据集",Workflow:"工作流",Prompt:"提示词",Awesome:"资源合集",Taobao:"淘宝",Tmall:"天猫",JD:"京东",Pinduoduo:"拼多多",Douyin:"抖音",Kuaishou:"快手",Xiaohongshu:"小红书",Lingxing:"领星",Jushuitan:"聚水潭",SellerSprite:"卖家精灵",Feishu:"飞书",TikTok:"TikTok",Amazon:"Amazon 亚马逊",Rakuten:"Rakuten 乐天"},
+      en:{ platform:"Platform",type:"Tool type",usage:"Usage",env:"Environment",noCode:"No code",local:"Local / self-hosted",online:"Online / web",api:"API key mentioned",API:"API / SDK",Desktop:"Desktop app",Web:"Web app",Extension:"Browser extension",Awesome:"Awesome list" }
     };
     function label(value) { return names[language][value] || value; }
     const filters = document.getElementById("facets");
@@ -398,7 +397,7 @@ export function renderPage(data: ProjectsFile): string {
       const use = notes[p.example] ?? examples[p.example];
       const related = parent.sub.filter(s => p.sub.includes(s.id)).flatMap(s => [s.zh,s.en]);
       const tags = fields.flatMap(k => p.tags[k]).flatMap(v => [v,names.zh[v] || "",names.en[v] || ""]);
-      return normalized([p.fullName,use.zh,use.en,p.description,p.language,p.license,...p.topics,...tags,...related,parent.zh,parent.en,c.nameZh,c.nameEn].join(" "));
+      return normalized([p.fullName,use.zh,use.en,p.description,p.language,...p.topics,...tags,...related,parent.zh,parent.en,c.nameZh,c.nameEn].join(" "));
     });
     function refreshFacets(rows) {
       for (const key of fields) {
@@ -539,7 +538,6 @@ export function renderPage(data: ProjectsFile): string {
                 (specific ? use + original : excerpt + (repeat ? compact : use + (project.description.length > 110 ? original : ""))) +
                 '<div class="meta">' +
                   '<span>' + escapeHtml(project.language) + '</span>' +
-                  '<span>' + escapeHtml(project.tags.license[0] === "unknown" ? label("unknown") : project.license) + '</span>' +
                   '<span>' + t("pushed") + ' ' + escapeHtml(project.pushedAt.slice(0, 10)) + '</span>' +
                 '</div>' +
                 signals +
@@ -703,7 +701,7 @@ export function renderEnglishMethodology(data: ProjectsFile): string {
 
 [Back to README](${REPOSITORY.url}#readme) | [Live dashboard](${REPOSITORY.pagesUrl}) | [Open data](${REPOSITORY.url}/blob/main/data/projects.json)
 
-Awesome AI GitHub is a daily AI open-source radar. It is designed to help people discover useful projects that are gaining attention now, not only the biggest repositories of all time.
+Awesome AI GitHub is a daily directory of commerce tools. Browse by task and track projects gaining attention.
 
 ## Data Basis
 
@@ -726,7 +724,7 @@ Awesome AI GitHub is a daily AI open-source radar. It is designed to help people
 
 ## Categories
 
-Each project has one primary task. Subtasks, platforms, types and usage labels are inferred from public descriptions, topics and names. A mention does not confirm compatibility. New search entries require a recognized license identifier. Other licenses and missing metadata are listed separately. Automated daily searches rotate through the query list every three days. The oldest 180 records are rechecked each run when authenticated. The catalog limit is 3,000.
+Each project has one primary task. Subtasks, platforms, types and usage labels are inferred from public descriptions, topics and names. A mention does not confirm compatibility. Search requires a task match in the name, description preview or specific topics, plus 10 stars or 3 stars and two signals (homepage, three topics, two forks). License metadata does not affect inclusion or ranking. Automated daily searches rotate through the query list every three days. The oldest 180 records are rechecked each run when authenticated. The catalog limit is 4,000.
 
 ${data.categories.map((category) => `- **${category.nameEn}** - ${category.descriptionEn}`).join("\n")}
 
@@ -745,7 +743,7 @@ export function renderChineseMethodology(data: ProjectsFile): string {
 
 [返回 README](${REPOSITORY.url}/blob/main/README.zh-CN.md) | [在线榜单](${REPOSITORY.pagesUrl}) | [开放数据](${REPOSITORY.url}/blob/main/data/projects.json)
 
-Awesome AI GitHub 是一个每日 AI 开源雷达。目标不是只展示历史总星数最高的仓库，而是帮助大家更早发现正在获得关注、可能值得投入时间的项目。
+Awesome AI GitHub 每日更新电商工具目录，帮助运营人员按任务查找项目、关注近期增长。
 
 ## 数据依据
 
@@ -768,7 +766,7 @@ Awesome AI GitHub 是一个每日 AI 开源雷达。目标不是只展示历史�
 
 ## 分类
 
-每个项目只归入一个一级类目，子类可重叠。平台、使用方式和适配环境根据仓库名、主题和简介识别，表示资料中有相关线索，兼容性请以项目文档为准。新增项目须识别出常见开源许可证，旧项目的其他许可和缺失信息单独列出。每天轮换搜索，三天覆盖一轮，每次在授权可用时复查最久未更新的 180 个项目。目录上限为 3,000。
+每个项目只归入一个一级类目，子类可重叠。平台、使用方式和适配环境根据仓库名、主题和简介识别，表示资料中有相关线索，兼容性请以项目文档为准。搜索按仓库名、简介前段或明确的主题标签匹配任务。项目须有 10 星，或至少 3 星且满足以下两项（有主页、至少 3 个主题、至少 2 个 Fork）。许可证信息不影响收录与排序。每天轮换搜索，三天覆盖一轮，每次在授权可用时复查最久未更新的 180 个项目。目录上限为 4,000。
 
 ${data.categories.map((category) => `- **${category.nameZh}** - ${category.descriptionZh}`).join("\n")}
 
@@ -786,7 +784,7 @@ export function renderEnglishWeeklyDigest(data: ProjectsFile): string {
   const digestProjects = weeklyDigestProjects(data.projects, 20);
   const categoryGrowth = categoryGrowthSummary(data).slice(0, 5);
 
-  return `# Weekly AI Open-Source Digest
+  return `# Weekly Commerce AI Digest
 
 [Back to README](${REPOSITORY.url}#readme) | [Live dashboard](${REPOSITORY.pagesUrl}) | [Methodology](${REPOSITORY.url}/blob/main/METHODOLOGY.md)
 
@@ -816,7 +814,7 @@ export function renderChineseWeeklyDigest(data: ProjectsFile): string {
   const digestProjects = weeklyDigestProjects(data.projects, 20);
   const categoryGrowth = categoryGrowthSummary(data).slice(0, 5);
 
-  return `# 每周 AI 开源摘要
+  return `# 每周电商 AI 项目摘要
 
 [返回 README](${REPOSITORY.url}/blob/main/README.zh-CN.md) | [在线榜单](${REPOSITORY.pagesUrl}) | [排名方法](${REPOSITORY.url}/blob/main/METHODOLOGY.zh-CN.md)
 
@@ -853,8 +851,8 @@ export function renderMethodologyPage(data: ProjectsFile): string {
 
 export function renderWeeklyPage(data: ProjectsFile): string {
   return renderArticlePage({
-    title: "Weekly AI Open-Source Digest",
-    titleZh: "每周 AI 开源摘要",
+    title: "Weekly Commerce AI Digest",
+    titleZh: "每周电商 AI 项目摘要",
     bodyEn: renderEnglishWeeklyDigest(data),
     bodyZh: renderChineseWeeklyDigest(data)
   });

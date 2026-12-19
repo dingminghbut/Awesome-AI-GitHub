@@ -17,7 +17,7 @@ const parcel = `<g stroke="#233eb4" stroke-width="2" stroke-linejoin="round">
 export const cover = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222" width="1000" height="222">
   <rect width="1000" height="222" rx="14" fill="#e8eeff"/>
   <g font-family="Arial, sans-serif" fill="#17244a">
-    <text x="45" y="68" font-size="20" font-weight="bold" letter-spacing="3" fill="#233eb4">COMMERCE  /  OPEN SOURCE</text>
+    <text x="45" y="68" font-size="20" font-weight="bold" letter-spacing="3" fill="#233eb4">COMMERCE  /  AI TOOLS</text>
     <text x="42" y="139" font-size="62" font-weight="bold" letter-spacing="-3">Awesome AI GitHub</text>
     <text x="46" y="180" font-size="22">Shopping assistants · Store operations · Product imagery</text>
   </g>
@@ -149,7 +149,7 @@ select { max-width:100%; display:none }
   .panel-header h2 { font-size:18px }
   .content-grid { margin-top:20px }
 }
-#facets { display:grid; grid-template-columns:1.25fr 1fr 1.1fr 1fr 1.1fr; gap:10px }
+#facets { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px }
 #facets label { display:block; min-width:0; font-size:12px; color:var(--muted); font-weight:600 }
 #facets select { display:block; width:100%; min-width:0; margin:5px 0 0; padding:9px 5px; font-size:13px; font-weight:400; color:#17244a; text-overflow:ellipsis; border-color:#d1d9e9; background:white }
 #facets select.selected { background:var(--tint); color:var(--blue); border-color:#7f99e4 }
@@ -174,11 +174,10 @@ select { max-width:100%; display:none }
 #taskHelp a { margin-left:6px }
 @media(max-width:940px){
   .filters { position:static; overflow:visible; max-height:none; padding:0 }
-  #facets { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  #facets { grid-template-columns:repeat(2,minmax(0,1fr)) }
 }
 @media(max-width:580px){
   #facets { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
-  #facets label:first-child { grid-column:1/-1 }
   #facets select { margin-top:2px }
   .tools { gap:6px }
   .tools span { flex-basis:100% }

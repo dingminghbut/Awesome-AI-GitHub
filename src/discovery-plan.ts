@@ -35,6 +35,8 @@ export const searches: Record<string,string[]> = {
     "virtual fitting"
   ],
   "video": [
+    "topic:content-repurposing",
+    "video remake",
     "topic:video-generation",
     "text to video",
     "image to video"

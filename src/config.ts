@@ -9,7 +9,7 @@ export const REPOSITORY = {
 
 export const SETTINGS = {
   perPage: 30,
-  maxProjects: 3000,
+  maxProjects: 4000,
   recentStarBatchSize: 4,
   recentStarPages: 2,
   recentStarPerPage: 100,

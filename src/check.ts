@@ -5,10 +5,27 @@ import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { CATEGORIES } from "./config.js";
 import { fromRoot, readProjectsData } from "./fs.js";
+import { accept } from "./selection.js";
+import type { GitHubSearchItem } from "./types.js";
 
 async function main(): Promise<void> {
   const data = await readProjectsData();
   const errors: string[] = [];
+  const candidate: GitHubSearchItem = {
+    id:1, name:"studio", full_name:"demo/studio", html_url:"https://github.com/demo/studio",
+    description:"Turn a post into a draft", topics:["video-generation","video-editing"],
+    stargazers_count:20, forks_count:0, watchers_count:0, open_issues_count:0,
+    archived:false, disabled:false, fork:false, license:null, language:null, homepage:null,
+    owner:{login:"demo",avatar_url:""}, created_at:"", updated_at:"", pushed_at:null
+  };
+  for (const license of [null, ...["MIT","NOASSERTION"].map(spdx_id => ({key:"test", name:"test", spdx_id}))]) {
+    for (const task of ["video","editing"]) {
+      if (accept({...candidate,license},task) !== task) errors.push("Topic match lost for " + task);
+    }
+  }
+  for (const override of [{archived:true},{disabled:true},{fork:true},{topics:[]},{stargazers_count:1}]) {
+    if (accept({...candidate,...override},"video")) errors.push("Invalid discovery candidate accepted");
+  }
   const catalog = organize(data);
   const ids = new Set(catalog.projects.map(p => p.id));
   if (ids.size !== catalog.projects.length) errors.push("Duplicate repository IDs");
@@ -115,7 +132,7 @@ async function main(): Promise<void> {
 
   if (existsSync(weeklyDigest)) {
     const text = await readFile(weeklyDigest, "utf8");
-    if (!text.includes("Weekly AI Open-Source Digest") || !text.includes("Projects To Scan")) {
+    if (!text.includes("Weekly Commerce AI Digest") || !text.includes("Projects To Scan")) {
       errors.push("reports/weekly-digest.md does not look generated.");
     }
   }

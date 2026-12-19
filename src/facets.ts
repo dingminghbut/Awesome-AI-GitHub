@@ -46,11 +46,11 @@ function tags(p: Metadata, rules: Rules): string[] {
 }
 export function formatsFor(p: Metadata) { return tags(p, typeRules); }
 export function facets(p: Project) {
+  if (p.fullName.toLowerCase() === "popostai/popost") return {
+    type:["AI","Agent","Skill","CLI","Web"], platform:["TikTok","Instagram","YouTube","Douyin","Kuaishou","Xiaohongshu"],
+    usage:["local","online"], env:["Claude Code","Codex"]
+  };
   const usage = tags(p, usageRules);
   if (/no api key|without (?:an? )?api key|无需.{0,5}api/i.test(p.description) && usage.includes("api")) usage.splice(usage.indexOf("api"),1);
-  return { type: formatsFor(p), platform: tags(p, platformRules), usage, env: tags(p, environmentRules),
-    license: [recognizedLicense(p.license) ? "known" : "unknown"] };
-}
-export function recognizedLicense(license: string): boolean {
-  return /^(?:MIT|ISC|Unlicense|Apache-2\.0|BSD-[23]-Clause|MPL-2\.0|(?:A?GPL|LGPL)-[23]\.[01](?:-only|-or-later)?|EPL-[12]\.0|Zlib|BSL-1\.0|Artistic-2\.0)$/i.test(license);
+  return { type: formatsFor(p), platform: tags(p, platformRules), usage, env: tags(p, environmentRules) };
 }

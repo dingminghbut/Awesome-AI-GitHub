@@ -116,6 +116,7 @@ export const examples: Record<string,Copy> = {
 
 // Specific notes use repository descriptions. All remaining suggestions describe a workflow, not a feature guarantee.
 export const projectNotes: Record<string,Copy> = {
+  "popostai/popost": {zh:"用自有或已获授权的社媒链接生成可编辑的视频或图文草稿，保留分镜节奏，换入自己的商品图、卖点和字幕，快速试做多个上新版本。",en:"Turn a social post you own or have permission to use into an editable draft. Reuse its pacing with your product shots, benefits and captions to test launch variants."},
   "shopware/shopware": {zh:"先把常用商品属性、分类和销售渠道整理成一套建品规则。下一批商品沿用这套规则，减少上架前逐条纠错。",en:"Standardize product attributes, categories and sales channels once. Reuse that structure to cut down on corrections before the next launch."},
   "sylius/sylius": {zh:"把折扣、运费和不同支付方式组合成测试订单，更新商城后复用同一批用例，快速查出结账异常。",en:"Keep test orders covering discounts, shipping and payment options to check checkout changes after each store release."},
   "evershopcommerce/evershop": {zh:"选一个有多种规格的商品做上架样板，先核对选项、库存和前台展示，再交给团队批量录入。",en:"Build a sample listing with multiple variants and verify options, stock and storefront display before catalog entry."},

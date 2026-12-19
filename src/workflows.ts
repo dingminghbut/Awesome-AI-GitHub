@@ -66,6 +66,7 @@ assign("images", [
 ]);
 
 assign("video", [
+  "PopostAI/popost",
   "ATH-MaaS/Pixelle-Video",
   "AtlasCloudAI/atlas-marketing-studio",
   "Clipcat-ai/clipcat-skill",

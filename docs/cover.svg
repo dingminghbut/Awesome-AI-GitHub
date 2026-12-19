@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222" width="1000" height="222">
   <rect width="1000" height="222" rx="14" fill="#e8eeff"/>
   <g font-family="Arial, sans-serif" fill="#17244a">
-    <text x="45" y="68" font-size="20" font-weight="bold" letter-spacing="3" fill="#233eb4">COMMERCE  /  OPEN SOURCE</text>
+    <text x="45" y="68" font-size="20" font-weight="bold" letter-spacing="3" fill="#233eb4">COMMERCE  /  AI TOOLS</text>
     <text x="42" y="139" font-size="62" font-weight="bold" letter-spacing="-3">Awesome AI GitHub</text>
     <text x="46" y="180" font-size="22">Shopping assistants · Store operations · Product imagery</text>
   </g>

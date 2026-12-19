@@ -1,5 +1,5 @@
 import { sections } from "./tasks.js";
-import { recognizedLicense } from "./facets.js";
+
 import type { GitHubSearchItem } from "./types.js";
 
 const taskPatterns = new Map(sections.flatMap(g => g.items).map(task => [task.slug,task.pattern]));
@@ -32,10 +32,28 @@ const aliases: Record<string,RegExp> = {
   templates:/电商|e ?commerce|amazon seller|selling partner|shopify/i
 };
 export function accept(item: GitHubSearchItem, task: string): string | null {
-  if (!item.id || item.archived || item.disabled || item.fork || !item.description || !recognizedLicense(item.license?.spdx_id ?? "")) return null;
+  if (!item.id || item.archived || item.disabled || item.fork || !item.description) return null;
   if (item.html_url !== "https://github.com/"+item.full_name || !/^[\w.-]+\/[\w.-]+$/.test(item.full_name)) return null;
+  // License visibility and relevance are independent. Small projects need corroborating metadata.
+  const signals = Number(!!item.homepage) + Number((item.topics?.length ?? 0) >= 3) + Number(item.forks_count >= 2);
+  if (item.stargazers_count < 10 && !(item.stargazers_count >= 3 && signals >= 2)) return null;
   const text = [item.name, item.description].join(" ").replace(/[_-]+/g, " ");
-  const direct = text.slice(0,220);
+  const direct = text.slice(0, 280);
+  if (/htb study|ecg analyzer|youlikehits|dropsminer|real estate acquisition|digital humanities|oil empire|quantdash ai stock|cloaker|sage 50 accounting|on1 resize ai|doubao free api|awesome free academic apis|awesome generative ai apps|awesome entrepreneurship|awesome china mcp/i.test(item.name.replace(/[_-]/g," ")) || /(?:^|[-_])(?:setup|downloads?|keygen|activator)(?:$|[-_])/i.test(item.name)) return null;
+  const topics = (item.topics ?? []).map(topic => topic.toLowerCase().replace(/[-_]+/g," "));
+  const specificTopics: Record<string,string[]> = {
+    video:["image to video","video generation","text to video","ai video generator"],
+    editing:["video editing","video editor","video montage"],
+    social:["social media automation","social media scheduler","social media management"],
+    images:["product photography","product images","background removal"],
+    operations:["n8n workflows","browser automation","excel automation"],
+    templates:["ecommerce skills","ecommerce agent","amazon seller skills"]
+  };
+  const topicMatch = topics.some(topic => specificTopics[task]?.includes(topic));
+  if (/\b(?:installer|setup guide|download links?|file activator|premium unlocked|free download|repack|awesome openprice|geekgeekrun|openDCIM|Spider XHS bot|job hunting|linkedin jobs|anime list|utilities for mac|bike sharing|renewable energy|electricity demand|electric power|house price|alexa product reviewer|recruitment|gambling|casino)\b|setup exe|desktop utility|求职|招聘|投简历|代注册|引流脚本|群发私信|涨粉|账号买卖|全自动养号|炒股|代下单|刷赞|抢券|免费领取|下载站|全网最低价/i.test(text)) return null;
+  if (task === "research" && /subscription|openprice|低价中转|中转站|订阅卡网|airfare|travel deals|ticket price/i.test(text)) return null;
+  if (task === "fulfillment" && /datacenter|energy consumption|taxi demand|power consumption|traffic demand|cloud inventory|network device|server inventory/i.test(text)) return null;
+  if (task === "creator" && /domain list|suunto|affiliate link remov|blocklist|adblock/i.test(text)) return null;
   if (/BiliBiliDropsMiner|bilidrop|telecom helper|股票|视频下载|download videos|downloader|youtube digest|twitch drops|digital video introduction|github profile|cloudflare tunnel|dynamodb|activation code|key generator|注册码|破解版|刷量|破解软件|优惠码|加群|机场推荐|微信号|借贷|刷课|xss|red team|pentest|security testing|vulnerability|malicious|github\.io\/blog/i.test(text)) return null;
   if (/flight finder|cruise|caribbean|hotel booking|gasbuddy|sportsarb|ravendawn|financial product recommen|travel fare|app monetization|docker registry|environmental impact analyzer|video game|pharmacy|pharmaceutical|portfolio website|app store optimization|fake followers|subscribers bot|fake engagement|raid bot/i.test(direct)) return null;
   if (task === "localize" && (!/字幕|翻译|subtitl|translat|dubbing/i.test(direct) ||
@@ -54,6 +72,6 @@ export function accept(item: GitHubSearchItem, task: string): string | null {
   if (task === "integration" && !/接口|\b(api|sdk|client|mcp|connector|integration|wrapper|library|webhook|cli)\b/i.test(text)) return null;
   if (task === "templates" && !/\b(skills?|agents?|mcp)\b|智能体|技能/i.test(text)) return null;
   if (task === "research" && /airline|flight price|car price|real estate|stocks|ethereum|\bnft\b|gas price/i.test(text)) return null;
-  if (!taskPatterns.get(task)?.test(direct) && !aliases[task]?.test(direct)) return null;
+  if (!topicMatch && !taskPatterns.get(task)?.test(direct) && !aliases[task]?.test(direct)) return null;
   return task === "templates" ? "operations" : task;
 }
