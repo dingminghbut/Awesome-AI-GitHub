@@ -10,10 +10,10 @@
 
 ## 分类快照
 
-- 收录项目：123
-- 近期活跃项目：58
-- 有文档或主页信号：75
-- 更新时间：Dec 22, 2026, 9:08 AM UTC
+- 收录项目：124
+- 近期活跃项目：66
+- 有文档或主页信号：73
+- 更新时间：Dec 23, 2026, 8:53 AM UTC
 
 [进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=design)
 
@@ -21,39 +21,39 @@
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 3D 与包装设计 | 近期活跃, 偏生产可用 | 35,583 | — | — | Rust | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server |
-| 2 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 3D 与包装设计 | 近期活跃, 有文档, 偏生产可用 | 40,614 | — | — | Python | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. |
-| 3 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | 3D 与包装设计 | 近期活跃, 有文档, 研究/评测 | 2,917 | — | — | Python | 3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies. |
-| 4 | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 3D 与包装设计 | 近期活跃, 偏生产可用 | 7,057 | — | — | Python | Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA. |
-| 5 | [anomalyco/baku](https://github.com/anomalyco/baku) | 3D 与包装设计 | 近期活跃 | 1,353 | — | — | Rust | Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python) |
-| 6 | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 3D 与包装设计 | 近期活跃, 有文档, 偏生产可用, 有演示/应用 | 9,003 | — | — | TypeScript | 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -› MCP-powered production pipeline from blockout to engine export. |
-| 7 | [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | 3D 与包装设计 | 近期活跃 | 1,689 | — | — | Rust | Blender MCP, in Rust. 20x faster tool calls. |
-| 8 | [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | 3D 与包装设计 | 近期活跃, 有演示/应用 | 2,581 | — | — | Python | DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS；已适配 MiniMax Code（stdio MCP + Skill）。 |
-| 9 | [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) | 3D 与包装设计 | 近期活跃, 有文档, 适合自托管 | 2,039 | — | — | Python | Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later. |
-| 10 | [zachshallbetter/adobe-mcp](https://github.com/zachshallbetter/adobe-mcp) | 3D 与包装设计 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 65 | +0 | +5 | JavaScript | Local MCP servers for Adobe InDesign, Illustrator, Photoshop, After Effects and Premiere Pro: 1,198 tools for AI assistants. Part of Creative MCP. |
-| 11 | [squall01337/mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap) | 3D 与包装设计 | 有演示/应用 | 501 | +1 | — | Python | Turn any video into a Mixamo-rig animation - GVHMR estimator, spec-driven retarget, FK apply in Blender via MCP. Works with any Mixamo character; built to be operated end-to-end by an AI agent. |
-| 12 | [Nutlope/logocreator](https://github.com/Nutlope/logocreator) | 3D 与包装设计 | 有文档, 偏生产可用 | 9,043 | — | — | TypeScript | A free + OSS logo generator powered by Flux on Together AI |
-| 13 | [mifsopo1/MifBlender](https://github.com/mifsopo1/MifBlender) | 3D 与包装设计 | 近期活跃, 有文档 | 395 | — | — | Python | Free Blender MCP server and add-on: 741 typed tools for AI-assisted 3D modeling, sculpting, rigging, animation and rendering in a running Blender 3.6-5.3. Works with Claude, Codex, Cursor and other MCP clients. Tested on Windows; macOS contributor-tested; Linux community-tested. |
-| 14 | [op7418/logo-generator-skill](https://github.com/op7418/logo-generator-skill) | 3D 与包装设计 | 值得观察 | 2,460 | — | — | HTML | logo-generator-skill |
-| 15 | [per-simmons/unreal-agent-harness](https://github.com/per-simmons/unreal-agent-harness) | 3D 与包装设计 | 有演示/应用 | 224 | +1 | — | Python | AI agents building cities in Unreal Engine 5.8 via the Unreal MCP — free City Sample base + PCG + custom Blender facade kits. Glass city, Paris, Art-Deco, a hand-built Chrysler, and real NYC via Cesium. |
-| 16 | [alphadl/mesh-repair-mcp](https://github.com/alphadl/mesh-repair-mcp) | 3D 与包装设计 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 176 | — | — | Python | Verify CAD exports and repair 3D meshes with a local MCP server, CLI or Python. Check STL geometry and dimensions, preview fixes on copies, and recheck the exported file. Supports Blender and OBJ workflows. |
-| 17 | [bakboem/ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline) | 3D 与包装设计 | 近期活跃, 有文档 | 178 | — | — | Python | Turn text prompts into 60fps WebGPU-ready rigged & animated 3D characters (~1.1 MB GLB) — whole-body dressed modeling via Codex CLI, Tripo Studio MCP, Blender & Mixamo. |
-| 18 | [mezallastudio/antigravity-blender-mcp](https://github.com/mezallastudio/antigravity-blender-mcp) | 3D 与包装设计 | 值得观察 | 83 | +1 | — | TypeScript | AI-Powered Blender MCP for Antigravity IDE |
-| 19 | [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) | 3D 与包装设计 | 近期活跃, 有文档, 适合入门, 偏生产可用 | 8,116 | — | — | TypeScript | 🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app & MCP server. |
-| 20 | [FishWoWater/trellis_blender](https://github.com/FishWoWater/trellis_blender) | 3D 与包装设计 | 值得观察 | 82 | +1 | — | Python | Blender plugin for TRELLIS and TRELLIS.2 (3D AIGC Model, Text-to-3D, Image-to-3D) |
-| 21 | [threestudio-project/threestudio](https://github.com/threestudio-project/threestudio) | 3D 与包装设计 | 值得观察 | 7,073 | — | — | Jupyter Notebook | A unified framework for 3D content generation. |
-| 22 | [DMontgomery40/bambu-printer-mcp](https://github.com/DMontgomery40/bambu-printer-mcp) | 3D 与包装设计 | 近期活跃, 有文档 | 534 | — | — | TypeScript | MCP server for Bambu Lab 3D printers — STL manipulation, BambuStudio  or FULU/orca slicing, Blender MCP integration, and direct printer control |
-| 23 | [felixbfx/MuleCreate](https://github.com/felixbfx/MuleCreate) | 3D 与包装设计 | 近期活跃, 有演示/应用 | 133 | — | — | Python | Sketch in 3D space with lines – and hand the sketch to an AI that builds it in Houdini or Blender. Alpha. |
-| 24 | [LynnColeArt/stickman](https://github.com/LynnColeArt/stickman) | 3D 与包装设计 | 近期活跃, 有文档 | 65 | — | — | Zig | Lightweight, open-source 3D modeling and animation studio. Draw with branches, animate with keyframes, collaborate with AI agents, and export to Blender. |
-| 25 | [ifBars/blender-agent-studio](https://github.com/ifBars/blender-agent-studio) | 3D 与包装设计 | 近期活跃, 有文档, 研究/评测, 适合自托管 | 155 | — | — | TypeScript | Free, open-source Blender AI plugin for the tools you already use. Codex and Claude Code installers, local MCP tools, editable .blend files and Python source. |
-| 26 | [AISEO-VirtualabDigital/mcp-video-editor](https://github.com/AISEO-VirtualabDigital/mcp-video-editor) | 3D 与包装设计 | 近期活跃, 有演示/应用 | 85 | — | — | TypeScript | MCP server for CapCut + OpenCut + Blender — 59 tools: timeline editing, effects, voiceover (BYOK), Remotion/ffmpeg render, Kaggle offload, approval-gated publish scaffold. Dry-run safe. |
-| 27 | [Moo-Ack-Productions/MCprep](https://github.com/Moo-Ack-Productions/MCprep) | 3D 与包装设计 | 近期活跃, 有文档, 偏生产可用 | 399 | — | — | Python | Blender python addon to increase workflow for creating minecraft renders and animations |
-| 28 | [laszapens/Atta](https://github.com/laszapens/Atta) | 3D 与包装设计 | 近期活跃 | 72 | — | — | Python | Parametric CAD kernel for LLMs: spec-driven geometry, measured facts, three-state verification, Blender-backed delivery |
-| 29 | [shefq/blendrelay-mcp](https://github.com/shefq/blendrelay-mcp) | 3D 与包装设计 | 近期活跃, 有文档 | 128 | — | — | Python | Open-source Blender AI add-on and MCP server for prompt-based 3D modeling, scene generation, Edit Mode changes, reference images, viewport sketches, and AI agents including Codex, Claude Code, and Antigravity. |
-| 30 | [zhuyansen/awesome-3d-skills](https://github.com/zhuyansen/awesome-3d-skills) | 3D 与包装设计 | 近期活跃, 有文档, 适合入门 | 49 | — | — | Unknown | MCP servers and skills that let AI agents work in 3D: Blender, Unity, Godot, Unreal, CAD, Three.js and 3D model generation. By type, each security-graded. English / 中文. |
+| 1 | [zachshallbetter/adobe-mcp](https://github.com/zachshallbetter/adobe-mcp) | 3D 与包装设计 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 67 | +2 | +7 | JavaScript | Local MCP servers for Adobe InDesign, Illustrator, Photoshop, After Effects and Premiere Pro: 1,198 tools for AI assistants. Part of Creative MCP. |
+| 2 | [zhuyansen/awesome-3d-skills](https://github.com/zhuyansen/awesome-3d-skills) | 3D 与包装设计 | 近期活跃, 有文档, 适合入门 | 53 | +4 | — | Unknown | MCP servers and skills that let AI agents work in 3D: Blender, Unity, Godot, Unreal, CAD, Three.js and 3D model generation. By type, each security-graded. English / 中文. |
+| 3 | [Supra-3D/SUPRA-Tex](https://github.com/Supra-3D/SUPRA-Tex) | 3D 与包装设计 | 近期活跃, 有文档 | 1,115 | — | — | Python | SUPRA-Tex: 3D Generation with Super-Aligned Texture |
+| 4 | [visualbruno/3DGenStudio](https://github.com/visualbruno/3DGenStudio) | 3D 与包装设计 | 近期活跃, 有文档, 有演示/应用 | 876 | — | — | JavaScript | Orchestrate complete 3D generation pipelines — from text-to-image, image editing, mesh generation, UV unwrapping, to texturing — all in a single visual workspace powered by ComfyUI and external APIs. |
+| 5 | [Mixar-AI/mixar-app](https://github.com/Mixar-AI/mixar-app) | 3D 与包装设计 | 近期活跃, 有文档, 有演示/应用 | 674 | — | — | Python | AI-powered 3D suite built on Blender, with an integrated agent, moodboard, generation tools and layer-based painting |
+| 6 | [visualbruno/ComfyUI-Trellis2](https://github.com/visualbruno/ComfyUI-Trellis2) | 3D 与包装设计 | 近期活跃, 有演示/应用 | 911 | — | — | Python | ComfyUI Wrapper for Microsoft Trellis.2 - Native and Compact Structured Latents for 3D Generation |
+| 7 | [caiyuanhao1998/Open-DiffusionGS](https://github.com/caiyuanhao1998/Open-DiffusionGS) | 3D 与包装设计 | 近期活跃, 有文档, 研究/评测 | 875 | — | — | Python | Baking Gaussian Splatting into Diffusion Denoiser for Fast and Scalable Single-stage Image-to-3D Generation and Reconstruction (ICCV 2025) |
+| 8 | [EmGi96/TrailPrint3D](https://github.com/EmGi96/TrailPrint3D) | 3D 与包装设计 | 近期活跃, 有文档 | 303 | — | — | Python | Blender Addon to turn your GPX files into 3D Printable Full-color Maps |
+| 9 | [Mantux775/NVAI-open](https://github.com/Mantux775/NVAI-open) | 3D 与包装设计 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 93 | — | — | Swift | Studio for whole videos and asset generation on your own PC or Mac: images, video with sound, voice, music and 3D models, all local. Free (MIT license) and uncensored. |
+| 10 | [meshy-dev/meshy-3d-agent](https://github.com/meshy-dev/meshy-3d-agent) | 3D 与包装设计 | 近期活跃 | 175 | — | — | JavaScript | AI agent skills for Meshy AI 3D generation platform |
+| 11 | [RFingAdam/meshwire](https://github.com/RFingAdam/meshwire) | 3D 与包装设计 | 近期活跃 | 36 | — | — | Python | An independent MCP server for Blender: modeling, materials, animation, AI 3D generation, and Microsoft Flight Simulator content |
+| 12 | [ThinkArtWork/Print3D](https://github.com/ThinkArtWork/Print3D) | 3D 与包装设计 | 近期活跃, 适合自托管, 有演示/应用 | 17 | — | — | Python | Self-hosted 3D printing MCP server — from prompt to printed part. Parametric CAD, image/mesh/Blender generation, OrcaSlicer slicing, and live printer control. |
+| 13 | [metiutek/Vortelio](https://github.com/metiutek/Vortelio) | 3D 与包装设计 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 24 | — | — | Go | Local AI platform: run LLMs, Stable Diffusion, Whisper, TTS, video & 3D generation offline — open-source Ollama + ComfyUI alternative in one binary. |
+| 14 | [laurentvv/generator-assets](https://github.com/laurentvv/generator-assets) | 3D 与包装设计 | 近期活跃, 适合自托管 | 11 | — | — | Python | Headless, modular local AI pipeline: 2D/3D Godot & Blender assets (Flux.1, SDXL, ESRGAN), AI video generation (Wan 2.1/2.2, LTX-2.5, MiniMax-H3) with 4K YouTube masters, and AI music loops (MiniMax-Music3 via audio.cpp) — 100% Vulkan/GGUF, no CUDA, no cloud. |
+| 15 | [mintdotgg/free-3d-models](https://github.com/mintdotgg/free-3d-models) | 3D 与包装设计 | 近期活跃, 有文档, 适合自托管 | 8 | — | — | JavaScript | 9,251 free CC0 3D models (8,529 Mint originals + 722 external CC0 GLBs) & 6,647 transparent PNG cutouts on mint.gg — no sign-up for GLB/STL/OBJ/FBX/USDZ downloads (+ local 3MF conversion) or browser 3D tools (viewer, converters, glTF validator). For Blender, Unity, Unreal, Godot & 3D printing. Custom AI generation uses paid Credits. |
+| 16 | [wangjiangshan0725/Tex-Zero](https://github.com/wangjiangshan0725/Tex-Zero) | 3D 与包装设计 | 近期活跃, 有演示/应用 | 20 | — | — | Unknown | ［ICLR 2027］ Official repo for Tex-Zero "Does Native 3D Texture Generation Necessarily Require 3D Assets for Training?" |
+| 17 | [KiaroSama/Numera-Gen-MCP](https://github.com/KiaroSama/Numera-Gen-MCP) | 3D 与包装设计 | 近期活跃, 有文档, 有演示/应用 | 7 | — | — | Rust | Pure-Rust 32-provider AI media router MCP server, loopback Studio UI, and ComfyUI integration for image, video, audio, and 3D generation. |
+| 18 | [Supra-3D/supratex](https://github.com/Supra-3D/supratex) | 3D 与包装设计 | 近期活跃 | 16 | — | — | JavaScript | Official project website for SUPRA-Tex: 3D Generation with Super-Aligned Texture. |
+| 19 | [codeofwhite/awesome-deformable-embodied-ai](https://github.com/codeofwhite/awesome-deformable-embodied-ai) | 3D 与包装设计 | 近期活跃, 有文档, 适合入门, 研究/评测 | 8 | — | — | HTML | Curated resources on deformable object simulation for embodied AI — simulators, manipulation tasks, sim-to-real, benchmarks, and 3D asset generation. |
+| 20 | [meshy-dev/meshy-dsh](https://github.com/meshy-dev/meshy-dsh) | 3D 与包装设计 | 近期活跃, 有文档 | 6 | — | — | JavaScript | Meshy 3D generation and 3D printing skills for DeepSeek Harness (dsh) |
+| 21 | [mintdotgg/mint-pascal-plugin](https://github.com/mintdotgg/mint-pascal-plugin) | 3D 与包装设计 | 近期活跃, 有文档 | 7 | — | — | TypeScript | Generate, browse, optimize, and add Mint GLB/glTF 3D models in Pascal Editor (AI generation uses a Mint account and paid Credits). |
+| 22 | [wlejon/bromesh](https://github.com/wlejon/bromesh) | 3D 与包装设计 | 近期活跃, 有文档 | 3 | — | — | C++ | C++20 3D mesh toolkit: procedural generation, CSG, simplification, rigging, and glTF/FBX/STL I/O. |
+| 23 | [tryAGI/Tripo](https://github.com/tryAGI/Tripo) | 3D 与包装设计 | 近期活跃, 有文档 | 3 | — | — | C# | C# SDK for the Tripo API -- AI 3D model generation |
+| 24 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 3D 与包装设计 | 近期活跃, 有文档, 偏生产可用 | 40,614 | — | — | Python | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. |
+| 25 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 3D 与包装设计 | 近期活跃, 偏生产可用 | 35,583 | — | — | Rust | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server |
+| 26 | [Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | 3D 与包装设计 | 有文档, 偏生产可用 | 15,967 | — | — | Python | High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models. |
+| 27 | [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) | 3D 与包装设计 | 有文档, 偏生产可用, 研究/评测 | 14,634 | — | — | Python | Official repo for paper "Structured 3D Latents for Scalable and Versatile 3D Generation" (CVPR'25 Spotlight). |
+| 28 | [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | 3D 与包装设计 | 值得观察 | 13,827 | — | — | Python | Native and Compact Structured Latents for 3D Generation |
+| 29 | [Nutlope/logocreator](https://github.com/Nutlope/logocreator) | 3D 与包装设计 | 有文档 | 9,043 | — | — | TypeScript | A free + OSS logo generator powered by Flux on Together AI |
+| 30 | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 3D 与包装设计 | 近期活跃, 有文档, 偏生产可用, 有演示/应用 | 9,003 | — | — | TypeScript | 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -› MCP-powered production pipeline from blockout to engine export. |
 
 ## 本分类增长项目
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [zachshallbetter/adobe-mcp](https://github.com/zachshallbetter/adobe-mcp) | 3D 与包装设计 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 65 | +0 | +5 | JavaScript | Local MCP servers for Adobe InDesign, Illustrator, Photoshop, After Effects and Premiere Pro: 1,198 tools for AI assistants. Part of Creative MCP. |
+| 1 | [zachshallbetter/adobe-mcp](https://github.com/zachshallbetter/adobe-mcp) | 3D 与包装设计 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 67 | +2 | +7 | JavaScript | Local MCP servers for Adobe InDesign, Illustrator, Photoshop, After Effects and Premiere Pro: 1,198 tools for AI assistants. Part of Creative MCP. |
