@@ -10,10 +10,10 @@
 
 ## 分类快照
 
-- 收录项目：59
-- 近期活跃项目：16
-- 有文档或主页信号：15
-- 更新时间：Dec 23, 2026, 8:53 AM UTC
+- 收录项目：63
+- 近期活跃项目：19
+- 有文档或主页信号：17
+- 更新时间：Dec 24, 2026, 8:59 AM UTC
 
 [进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=live)
 
@@ -21,36 +21,36 @@
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [orzogc/acfunlive](https://github.com/orzogc/acfunlive) | 直播电商 | 近期活跃 | 93 | — | — | Go | AcFun直播通知和下载助手 |
-| 2 | [Kaorinomikan/DY-COCO](https://github.com/Kaorinomikan/DY-COCO) | 直播电商 | 近期活跃 | 4 | — | — | JavaScript | 抖音抖店 、微信、小红书直播中控台的浏览器扩展小助手 |
-| 3 | [Temp314159/OBS-TimeMarker](https://github.com/Temp314159/OBS-TimeMarker) | 直播电商 | 近期活跃 | 6 | — | — | Python | Real-time OBS Studio recording timestamp marker with custom notes & multi-player/editor export. \| OBS 录像时给当前时间点打标记，支持即时自定义笔记，导出主流播放器/剪辑软件时间轴（用于直播高能切片/会议网课关键点定位/录像标记剪辑点等） |
-| 4 | [sudhir-b/unperfect](https://github.com/sudhir-b/unperfect) | 直播电商 | 近期活跃, 有演示/应用 | 7 | — | — | TypeScript | A slop clone of an AI live shopping demo, not of a product. |
-| 5 | [sotayang/LiveStar](https://github.com/sotayang/LiveStar) | 直播电商 | 值得观察 | 166 | — | — | Python | ［NeurIPS'2025］ Official repository for "LiveStar: Live Streaming Assistant for Real-World Online Video Understanding" |
-| 6 | [helplesspur/WhaleTalk-](https://github.com/helplesspur/WhaleTalk-) | 直播电商 | 值得观察 | 51 | — | — | Python | B站直播 AI 语音助手（Windows）：弹幕/礼物/上舰 → Qoder 大模型回复 → GPT-SoVITS 合成 → Live2D 皮套对口型与表情，自带点歌、气泡字幕与 OBS 浏览器源 |
-| 7 | [nihao12306/live-clip-workbench](https://github.com/nihao12306/live-clip-workbench) | 直播电商 | 近期活跃 | 3 | — | — | TypeScript | 直播切片工作台：从直播回放和逐字稿生成候选，审核剪辑并导出发布素材。 |
-| 8 | [liicoon/zhongkongzhushou](https://github.com/liicoon/zhongkongzhushou) | 直播电商 | 值得观察 | 53 | — | — | JavaScript | 抖音电商、团购直播间中控小助手，能指定商品循环讲解，自动发布直播间弹幕 |
-| 9 | [GamerNoTitle/BiliLive-Utility](https://github.com/GamerNoTitle/BiliLive-Utility) | 直播电商 | 有文档 | 54 | — | — | Python | 新一代 B 站小主播直播助手！开启 B 站直播并获得推流链接与推流密钥（推流码），一键修改标题、标签和直播分区，是给不满足 B 站新规定 5k 粉丝要求的用户使用的实用工具 (ˊ•͈ꇴ•͈ˋ) |
-| 10 | [wurenzhibo/wurenzhibo.github.io](https://github.com/wurenzhibo/wurenzhibo.github.io) | 直播电商 | 值得观察 | 55 | — | — | HTML | 无人直播防非实时AI直播助手 |
-| 11 | [bd-dxg/bili-danmu](https://github.com/bd-dxg/bili-danmu) | 直播电商 | 近期活跃, 有文档 | 22 | — | — | Rust | 哔哩哔哩直播的轻量化弹幕助手 |
-| 12 | [Yinuo0602/Assistant](https://github.com/Yinuo0602/Assistant) | 直播电商 | 值得观察 | 41 | — | — | Python | 抖音直播运营助手 (Chrome Enhanced) |
-| 13 | [Refrain365/LiveMonitorAndRecorder](https://github.com/Refrain365/LiveMonitorAndRecorder) | 直播电商 | 近期活跃, 有演示/应用 | 12 | — | — | Python | 直播监控录制助手。项目基于Python编程，Aria2，Aria2 WebUI(html)和ffmpeg。支持douyin，bilibili的主播直播状态监控提醒；以及douyin直播间录制(可录制任意画质的直播流)。发行版支持Win x64系统。目标是做最稳定和全能的直播间监控录制助手！ |
-| 14 | [mozi1924/openblive](https://github.com/mozi1924/openblive) | 直播电商 | 近期活跃, 有文档 | 9 | — | — | TypeScript | B站 / 哔哩哔哩直播开播助手，支持 OBS 开播联动、直播姬工作流补充、多账号管理、弹幕互动、房间管理与 Overlay 接入 |
-| 15 | [go522000/douyin-live-ai](https://github.com/go522000/douyin-live-ai) | 直播电商 | 值得观察 | 29 | — | — | Python | 抖音直播弹幕AI智能回复助手，实时采集抖音直播间弹幕，使用 DeepSeek分析用户意图并生成个性化回复建议，帮助主播高效互动。 |
-| 16 | [shanxing2/JiNiang](https://github.com/shanxing2/JiNiang) | 直播电商 | 值得观察 | 31 | — | — | Visual Basic .NET | bilibili直播姬、弹幕姬、礼物感谢、关注提示、房管助手、勋章升级提醒、直播工具、danmuku、各种姬，VB(新VB.NET)实现，史上结构最乱项目(官方吐槽) |
-| 17 | [hotdogarea/boleme_living_controller](https://github.com/hotdogarea/boleme_living_controller) | 直播电商 | 值得观察 | 18 | — | — | Python | 播了么开源直播中控助手：支持抖音小店、巨量百应、抖音团购、微信视频号、小红书、快手、淘宝直播等中控入口，提供弹幕查看、快捷语定时发送、商品自动弹讲解与公屏文字回复（具体能力因平台而异）。 |
-| 18 | [wwwqsid/burgie-china-danmu](https://github.com/wwwqsid/burgie-china-danmu) | 直播电商 | 值得观察 | 16 | — | — | Python | Burgie弹幕助手 - 中国直播平台弹幕读取工具（抖音/B站/小红书/快手/视频号） |
-| 19 | [fanbaishu/oba-live-tool-zhibozhongkong](https://github.com/fanbaishu/oba-live-tool-zhibozhongkong) | 直播电商 | 值得观察 | 14 | — | — | TypeScript | 番白薯直播中控工具，支持抖音小店、巨量百应、抖音团购、小红书千帆、视频号、快手小店平台，能自动弹窗，自动发言，AI助力回复  oba-live-tool-zhibozhongkong |
-| 20 | [xgxdmx/BiliBili-AI-Danmaku](https://github.com/xgxdmx/BiliBili-AI-Danmaku) | 直播电商 | 值得观察 | 14 | — | — | TypeScript | BiliBili 弹幕姬 AI 自动回复助手——实时监听直播间弹幕，基于Electron+Python接入OpenCode模型智能回复直播间弹幕 |
-| 21 | [timerring/bilive](https://github.com/timerring/bilive) | 直播电商 | 有文档 | 3,328 | — | — | Python | 极快的B站直播录制、自动切片、自动渲染弹幕以及字幕并投稿至B站，综合多种模态模型，兼容超低配置机器。Extremely fast live recording, automatic slicing, rendering, uploading and Integrating MLLMs. Compatible with low configurations machines. |
-| 22 | [Mr-Salticidae/livelink](https://github.com/Mr-Salticidae/livelink) | 直播电商 | 有文档, 有演示/应用 | 11 | — | — | TypeScript | B 站直播间桌面助手 — 给非技术主播朋友一键即用：自动欢迎 / 礼物感谢 / TTS 语音 / 屏幕特效 / 弹幕抽奖·投票·赛马·养宠 / 弹幕悬浮窗 / SuperChat 横幅 / DeepSeek AI 回复 / OBS 观众端主题。Electron + Vue 3，输出 Windows 安装包，双击即用。 |
-| 23 | [ahabyte/douyinrecord](https://github.com/ahabyte/douyinrecord) | 直播电商 | 值得观察 | 11 | — | — | Unknown | 抖音直播录制助手，douyinrecord，可24小时自动监控录制抖音直播视频，实时下载抖音直播间视频，仅供学习使用 |
-| 24 | [jiafeng-yan/LiveStreamRAG](https://github.com/jiafeng-yan/LiveStreamRAG) | 直播电商 | 值得观察 | 10 | — | — | Python | 面向直播互动场景的端到端多模态实时问答助手：实时捕获评论区画面，基于 VLM 过滤弹幕噪声并提取观众提问，结合多级语义去重、Redis 缓存与商品知识库 RAG 实时作答。 |
-| 25 | [powerlive-io/bili-shadowreplay](https://github.com/powerlive-io/bili-shadowreplay) | 直播电商 | 近期活跃, 有文档 | 1,179 | — | — | Rust | 直播实时切片工具，直播内容 AI 总结与片段推荐，本地字幕识别，自动切片，内置投稿 |
-| 26 | [LvTao-lyttt/douyin-fudai-assistant](https://github.com/LvTao-lyttt/douyin-fudai-assistant) | 直播电商 | 有文档 | 7 | — | — | Python | 福袋助手：Windows 通过 USB 连接安卓手机，本地 OCR 识别抖音直播福袋，支持参与按钮与倒计时标记。附可直接运行的 Windows 包和完整中文说明。 |
-| 27 | [ElicaseTech/MisideTypingStyle](https://github.com/ElicaseTech/MisideTypingStyle) | 直播电商 | 值得观察 | 8 | — | — | JavaScript | 仿米塔打字特效，适用于Echo-Live Websocket和祐星无声直播助手 |
-| 28 | [Arcelibs/AutoVT](https://github.com/Arcelibs/AutoVT) | 直播电商 | 值得观察 | 8 | — | — | Python | GPT流派的Youtube直播流切片翻譯(半即時) |
-| 29 | [kukuhtw/livestreamshop_rust](https://github.com/kukuhtw/livestreamshop_rust) | 直播电商 | 有演示/应用 | 7 | — | — | HTML | Open-source live shopping platform built with Rust. Host live streams on your own site, chat with buyers in real time, and manage carts & orders seamlessly. Fast, secure, and fully customizable—an alternative to TikTok/Shopee Live with complete data ownership. |
-| 30 | [KnowClip-ai/knowclip](https://github.com/KnowClip-ai/knowclip) | 直播电商 | 值得观察 | 548 | — | — | TypeScript | 把直播、课程、演讲、口播等长视频自动切成精彩片段｜本地语音识别，音频不出本机；LLM 挑高光，批量导出 |
+| 1 | [KnowClip-ai/knowclip](https://github.com/KnowClip-ai/knowclip) | 直播电商 | 值得观察 | 549 | — | — | TypeScript | 把直播、课程、演讲、口播等长视频自动切成精彩片段｜本地语音识别，音频不出本机；LLM 挑高光，批量导出 |
+| 2 | [powerlive-io/bili-shadowreplay](https://github.com/powerlive-io/bili-shadowreplay) | 直播电商 | 近期活跃, 有文档 | 1,182 | — | — | Rust | 直播实时切片工具，直播内容 AI 总结与片段推荐，本地字幕识别，自动切片，内置投稿 |
+| 3 | [pddamq/ReelFlow](https://github.com/pddamq/ReelFlow) | 直播电商 | 近期活跃, 适合自托管, 有演示/应用 | 135 | — | — | Python | Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools \| 抖音官方 CLI 可视化工作台：抖音/小红书/B站/快手/TikTok/视频号多平台发布、官方提逐字稿、AI 爆款拆解、直播 9:16 高光切片与 Claude/Cursor MCP |
+| 4 | [towardsyoung/LiveStudio-Live](https://github.com/towardsyoung/LiveStudio-Live) | 直播电商 | 近期活跃 | 134 | — | — | JavaScript | 一套下载启动就能开播的本地直播互动工作台，采用切片式视频调度直播方案，支持抖音互动调试、素材插播与 9:16 竖屏输出。 |
+| 5 | [timerring/bilive](https://github.com/timerring/bilive) | 直播电商 | 有文档 | 3,329 | — | — | Python | 极快的B站直播录制、自动切片、自动渲染弹幕以及字幕并投稿至B站，综合多种模态模型，兼容超低配置机器。Extremely fast live recording, automatic slicing, rendering, uploading and Integrating MLLMs. Compatible with low configurations machines. |
+| 6 | [Chyona/live-mixer](https://github.com/Chyona/live-mixer) | 直播电商 | 近期活跃, 有文档 | 147 | — | — | C++ | 开源直播切片系统 |
+| 7 | [Viciy2023/Onefilm](https://github.com/Viciy2023/Onefilm) | 直播电商 | 近期活跃, 有演示/应用 | 38 | — | — | Java | 壹家影视是一款为 Android TV、电视盒子、手机大屏以及 Windows 10/11 桌面电脑 打造的影视播放器。它把点播、直播、聚合搜索、收藏续播、字幕、弹幕和遥控器/鼠标操作收进一个清爽的大屏界面里，让你不用在多个 App 之间来回切换。壹影 OneFilm · 兼容 TVBOX / CatVod/IPTV 接口的 Android 播放器，为电视遥控器重新设计。差异点：① 焦点与卡片动效可预测，遥控器不会「按一下跳两行」；② 内置 m3u8 贴片广告过滤，规则没覆盖也能靠 URL 特征 + PTS 连续性兜底，少误杀；③ AI 实时字幕翻译，52语种本机识别、音频不上传。TV / 手机 / LITE（Android 5.0+）三端同源，简繁英越泰五语，接口由用户自行提供。 |
+| 8 | [yk1z/yaya_msg](https://github.com/yk1z/yaya_msg) | 直播电商 | 近期活跃, 有文档 | 45 | — | — | JavaScript | 牙牙消息——SNH48成员房间消息抓取、检索。口袋48成员口袋房间消息、房间上麦、私信列表、直播/回放、公演直播/回放、直播切片。发送、查看历史翻牌，翻牌数据分析。成员档案、行程、动态、微博。官方音乐、视频、电台。成员数据库。开具发票。云握手。 |
+| 9 | [Soonkeira/niuniuweb](https://github.com/Soonkeira/niuniuweb) | 直播电商 | 近期活跃, 有文档 | 11 | — | — | JavaScript | 牛牛宇宙（NIUNIU COSMOS）：虎牙实时直播数据看板 + 8 座可由粉丝 Fork 共建的主播独立内容站 + B站切片自动聚合 |
+| 10 | [toki-plus/ai-highlight-clip](https://github.com/toki-plus/ai-highlight-clip) | 直播电商 | 近期活跃, 适合入门 | 110 | — | — | Python | AI Highlight Clip turns courses, interviews, and livestream recordings into reviewable short clips with Whisper transcription, LLM scoring, and FFmpeg. 面向课程、访谈和直播回放的 AI 高光切片工具。 |
+| 11 | [MelanLee-shadow/bilibili-vtuber-clip](https://github.com/MelanLee-shadow/bilibili-vtuber-clip) | 直播电商 | 近期活跃 | 10 | — | — | Python | 无人值守的 B 站直播录播切片流水线，每一步 fail-closed｜Unattended, fail-closed VTuber stream clipping pipeline for Bilibili |
+| 12 | [Lawrence7y/LSC](https://github.com/Lawrence7y/LSC) | 直播电商 | 近期活跃, 有文档, 有演示/应用 | 3 | — | — | Python | 多直播间录制 + 切片一体化工具：Electron + React + TypeScript 工作台，Python + FFmpeg 后端；多视角同步预览、一键标记对齐、批量导出 |
+| 13 | [AsaChiri/DDRecorder](https://github.com/AsaChiri/DDRecorder) | 直播电商 | 值得观察 | 456 | — | — | Python | 📺Headless全自动B站直播录播、切片、上传一体工具 |
+| 14 | [CipherNoct/douyin-living](https://github.com/CipherNoct/douyin-living) | 直播电商 | 有文档 | 78 | — | — | Python | 抖音直播全自动录制 + 多模态 AI 智能切片系统 — 录制、弹幕、ASR、信号融合、自动剪辑高光片段 |
+| 15 | [HapyRain/QTV](https://github.com/HapyRain/QTV) | 直播电商 | 近期活跃, 有文档 | 4 | — | — | TypeScript | QTV —— 跨平台影视点播与电视直播客户端。单套 Next.js + React 前端驱动 Android（Kotlin + WebView）与 iOS（Swift + WKWebView）双端原生宿主，内置本地 API 代理、HLS 广告切片过滤与离线缓存，无需服务端。 |
+| 16 | [ltxlong/bilibili-sc-record](https://github.com/ltxlong/bilibili-sc-record) | 直播电商 | 值得观察 | 61 | — | — | JavaScript | B站直播间SC记录板-实时同步SC、同接、高能和舰长数据，可拖拽移动，可导出，可单个SC折叠，可侧折，可搜索，可记忆配置，可生成图片（右键菜单），活动页可用，直播全屏可用，黑名单功能，不用登录，多种主题切换，自动清除超过12小时的房间SC存储，可自定义SC过期时间，可指定用户进入直播间提示、弹幕高亮和SC转弹幕，可让所有的实时SC以弹幕方式展现，可自动点击天选，可自动跟风发送combo弹幕 |
+| 17 | [mycjzb/msServer](https://github.com/mycjzb/msServer) | 直播电商 | 值得观察 | 27 | — | — | Unknown | msServer/2.0 频道转码支持热更新，多协议推流，私有协议srt,kcp,rtmp,udp等单播TS和HLS流输出，UDP代理绑定网卡，转码支持热更新更换拉流地址，推流永不掉线，彩条自动补全直播流。IPTV内网切片分发等。 |
+| 18 | [Jane-xiaoer/lecture-clipper](https://github.com/Jane-xiaoer/lecture-clipper) | 直播电商 | 值得观察 | 22 | — | — | Python | 直播讲座自动切片工具 — 话题识别+FFmpeg切片+字幕烧入，支持 Gemini/Claude/GPT |
+| 19 | [colourfulmaster/milkgreen-skill](https://github.com/colourfulmaster/milkgreen-skill) | 直播电商 | 电商技能 | 20 | — | — | Unknown | 明前奶绿 AI 人格 Skill — 基于14场直播回放+部分切片的风格蒸馏 |
+| 20 | [jycakfi-web/-skill](https://github.com/jycakfi-web/-skill) | 直播电商 | 电商技能 | 17 | — | — | Unknown | 鲁大魔（鲁岳）草根创业思维的技能化封装。基于18万字全域一手素材（2022-2026年抖音视频、42小时直播切片、付费社群记录、61组连麦答疑），提炼7个核心心智模型、12条决策启发式、5大类合规邪修打法、事业部制团队裂变SOP和五环闭环创业技能模型。作为Codex AI的创业思维顾问Skill，用草根创业者的实战视角分析商业问题。 |
+| 21 | [Jasper-Wei1/JPW-Live-Cut](https://github.com/Jasper-Wei1/JPW-Live-Cut) | 直播电商 | 偏生产可用, 适合自托管 | 15 | — | — | JavaScript | 本地优先的直播精彩切片工作流：Qwen3-ASR 全时间轴转录，Agent 筛选与人工确认，Remotion 9:16 渲染。 |
+| 22 | [Chyona/mocut](https://github.com/Chyona/mocut) | 直播电商 | 有文档 | 14 | — | — | TypeScript | 开源直播切片系统 |
+| 23 | [avisii1680769-cell/livestream-clip-editor](https://github.com/avisii1680769-cell/livestream-clip-editor) | 直播电商 | 电商技能 | 10 | — | — | Python | 🎬 电商直播切片短视频全自动剪辑引擎 & AI Agent Skill · Jump-cut 精华跳剪 + 双逼单收尾 + 1.25x 提速 + 工业级防同质化去重 + 比特流SEI脱敏 |
+| 24 | [xiaoshiyilangzhao1996-droid/dabing-perspective](https://github.com/xiaoshiyilangzhao1996-droid/dabing-perspective) | 直播电商 | 值得观察 | 13 | — | — | Unknown | 大冰（焉冰）思维操作系统——从560+小时直播切片中蒸馏的完整心智模型、决策启发式与表达DNA |
+| 25 | [gaomingbo/MTS](https://github.com/gaomingbo/MTS) | 直播电商 | 值得观察 | 13 | — | — | Java | rtsp拉流转hls直播，本地视频文件切片m3u8 |
+| 26 | [wwwufjjd/bilibli-qiepian](https://github.com/wwwufjjd/bilibli-qiepian) | 直播电商 | 值得观察 | 11 | — | — | JavaScript | 哔哩哔哩自动直播录制切片上传 |
+| 27 | [uahz/live-stream-ops](https://github.com/uahz/live-stream-ops) | 直播电商 | 电商技能 | 10 | — | — | Python | 直播运营工具集 · WorkBuddy Skill：直播脚本生成 / 回放拆解 / 排品表 / 憋单逼单话术 / 切片挖掘 / 场控SOP |
+| 28 | [kaiwer1/douyin-fashion-clip-remix](https://github.com/kaiwer1/douyin-fashion-clip-remix) | 直播电商 | 值得观察 | 10 | — | — | Python | 抖音带货短视频混剪 - 自动分析直播切片素材并生成多版本短视频（支持女装/零食品类） |
+| 29 | [mumuopen/ClipStream](https://github.com/mumuopen/ClipStream) | 直播电商 | 值得观察 | 5 | — | — | Go | ⚡ 直播流进，成片自动出 —— 纯 Go 无人值守直播切片流水线：自动录制 · 弹幕×语音双信号高光 · 智能切片 · 翻译配音 · 定时多账号发布 |
+| 30 | [sotayang/LiveStar](https://github.com/sotayang/LiveStar) | 直播电商 | 值得观察 | 166 | — | — | Python | ［NeurIPS'2025］ Official repository for "LiveStar: Live Streaming Assistant for Real-World Online Video Understanding" |
 
 ## 本分类增长项目
 

@@ -13,7 +13,7 @@
 - 收录项目：4
 - 近期活跃项目：3
 - 有文档或主页信号：4
-- 更新时间：Dec 23, 2026, 8:53 AM UTC
+- 更新时间：Dec 24, 2026, 8:59 AM UTC
 
 [进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=background)
 
@@ -21,10 +21,10 @@
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [1038lab/ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG) | 抠图与去背景 | 近期活跃, 有文档, 有演示/应用 | 2,301 | +3 | — | Python | A ComfyUI custom node for image & video background removal, alpha matting, and segmentation, supporting BiRefNet V2, AlphaAnything, RMBG-3.0/2.0, VRMBG-3.0, MultiMatte, FeyNoBg, Finegrain, INSPYRENET, BEN/BEN2/BEN3, BiRefNet, Lucida, SDMatte, SAM/SAM2/SAM3, Florence-2, YOLO, Big-Lama, and GroundingDINO. |
-| 2 | [withoutbg/withoutbg-python](https://github.com/withoutbg/withoutbg-python) | 抠图与去背景 | 有文档, 适合自托管 | 1,324 | +2 | — | Python | Python SDK for local and cloud background removal (pip install withoutbg) |
-| 3 | [imgly/background-removal-js](https://github.com/imgly/background-removal-js) | 抠图与去背景 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 7,410 | +1 | — | TypeScript | Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo. |
-| 4 | [opencoredev/bg0](https://github.com/opencoredev/bg0) | 抠图与去背景 | 近期活跃, 有文档, 适合自托管 | 523 | +0 | — | TypeScript | Private, unlimited background removal that runs in your browser. |
+| 1 | [1038lab/ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG) | 抠图与去背景 | 近期活跃, 有文档, 有演示/应用 | 2,304 | +3 | — | Python | A ComfyUI custom node for image & video background removal, alpha matting, and segmentation, supporting BiRefNet V2, AlphaAnything, RMBG-3.0/2.0, VRMBG-3.0, MultiMatte, FeyNoBg, Finegrain, INSPYRENET, BEN/BEN2/BEN3, BiRefNet, Lucida, SDMatte, SAM/SAM2/SAM3, Florence-2, YOLO, Big-Lama, and GroundingDINO. |
+| 2 | [imgly/background-removal-js](https://github.com/imgly/background-removal-js) | 抠图与去背景 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 7,412 | +2 | — | TypeScript | Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo. |
+| 3 | [opencoredev/bg0](https://github.com/opencoredev/bg0) | 抠图与去背景 | 近期活跃, 有文档, 适合自托管 | 524 | +1 | — | TypeScript | Private, unlimited background removal that runs in your browser. |
+| 4 | [withoutbg/withoutbg-python](https://github.com/withoutbg/withoutbg-python) | 抠图与去背景 | 有文档, 适合自托管 | 1,325 | +1 | — | Python | Python SDK for local and cloud background removal (pip install withoutbg) |
 
 ## 本分类增长项目
 
