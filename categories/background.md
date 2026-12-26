@@ -13,7 +13,7 @@ Cut out each product once and reuse the transparent master for store images, ban
 - Projects tracked: 4
 - Recently active projects: 3
 - Docs or homepage signal: 4
-- Updated: Dec 25, 2026, 9:11 AM UTC
+- Updated: Dec 26, 2026, 8:47 AM UTC
 
 [Filter this directory](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=en&task=background)
 
@@ -21,8 +21,8 @@ Cut out each product once and reuse the transparent master for store images, ban
 
 | # | Repository | Category | Signals | Stars | +24h | +7d | Language | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [1038lab/ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG) | Background removal | Recently active, Docs available, Demo or app | 2,308 | +4 | +16 | Python | A ComfyUI custom node for image & video background removal, alpha matting, and segmentation, supporting BiRefNet V2, AlphaAnything, RMBG-3.0/2.0, VRMBG-3.0, MultiMatte, FeyNoBg, Finegrain, INSPYRENET, BEN/BEN2/BEN3, BiRefNet, Lucida, SDMatte, SAM/SAM2/SAM3, Florence-2, YOLO, Big-Lama, and GroundingDINO. |
-| 2 | [imgly/background-removal-js](https://github.com/imgly/background-removal-js) | Background removal | Recently active, Docs available, Production oriented, Self-host friendly | 7,413 | +1 | +10 | TypeScript | Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo. |
+| 1 | [1038lab/ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG) | Background removal | Recently active, Docs available, Demo or app | 2,308 | +0 | +16 | Python | A ComfyUI custom node for image & video background removal, alpha matting, and segmentation, supporting BiRefNet V2, AlphaAnything, RMBG-3.0/2.0, VRMBG-3.0, MultiMatte, FeyNoBg, Finegrain, INSPYRENET, BEN/BEN2/BEN3, BiRefNet, Lucida, SDMatte, SAM/SAM2/SAM3, Florence-2, YOLO, Big-Lama, and GroundingDINO. |
+| 2 | [imgly/background-removal-js](https://github.com/imgly/background-removal-js) | Background removal | Recently active, Docs available, Production oriented, Self-host friendly | 7,413 | +0 | +9 | TypeScript | Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo. |
 | 3 | [withoutbg/withoutbg-python](https://github.com/withoutbg/withoutbg-python) | Background removal | Docs available, Self-host friendly | 1,325 | +0 | +5 | Python | Python SDK for local and cloud background removal (pip install withoutbg) |
 | 4 | [opencoredev/bg0](https://github.com/opencoredev/bg0) | Background removal | Recently active, Docs available, Self-host friendly | 523 | +0 | +0 | TypeScript | Private, unlimited background removal that runs in your browser. |
 
@@ -30,7 +30,7 @@ Cut out each product once and reuse the transparent master for store images, ban
 
 | # | Repository | Category | Signals | Stars | +24h | +7d | Language | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [1038lab/ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG) | Background removal | Recently active, Docs available, Demo or app | 2,308 | +4 | +16 | Python | A ComfyUI custom node for image & video background removal, alpha matting, and segmentation, supporting BiRefNet V2, AlphaAnything, RMBG-3.0/2.0, VRMBG-3.0, MultiMatte, FeyNoBg, Finegrain, INSPYRENET, BEN/BEN2/BEN3, BiRefNet, Lucida, SDMatte, SAM/SAM2/SAM3, Florence-2, YOLO, Big-Lama, and GroundingDINO. |
-| 2 | [imgly/background-removal-js](https://github.com/imgly/background-removal-js) | Background removal | Recently active, Docs available, Production oriented, Self-host friendly | 7,413 | +1 | +10 | TypeScript | Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo. |
+| 1 | [1038lab/ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG) | Background removal | Recently active, Docs available, Demo or app | 2,308 | +0 | +16 | Python | A ComfyUI custom node for image & video background removal, alpha matting, and segmentation, supporting BiRefNet V2, AlphaAnything, RMBG-3.0/2.0, VRMBG-3.0, MultiMatte, FeyNoBg, Finegrain, INSPYRENET, BEN/BEN2/BEN3, BiRefNet, Lucida, SDMatte, SAM/SAM2/SAM3, Florence-2, YOLO, Big-Lama, and GroundingDINO. |
+| 2 | [imgly/background-removal-js](https://github.com/imgly/background-removal-js) | Background removal | Recently active, Docs available, Production oriented, Self-host friendly | 7,413 | +0 | +9 | TypeScript | Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo. |
 | 3 | [withoutbg/withoutbg-python](https://github.com/withoutbg/withoutbg-python) | Background removal | Docs available, Self-host friendly | 1,325 | +0 | +5 | Python | Python SDK for local and cloud background removal (pip install withoutbg) |
 | 4 | [opencoredev/bg0](https://github.com/opencoredev/bg0) | Background removal | Recently active, Docs available, Self-host friendly | 523 | +0 | +0 | TypeScript | Private, unlimited background removal that runs in your browser. |
