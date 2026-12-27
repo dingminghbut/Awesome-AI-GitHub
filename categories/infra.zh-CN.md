@@ -10,10 +10,10 @@ OCR、文档解析、本地模型和向量数据库
 
 ## 分类快照
 
-- 收录项目：193
-- 近期活跃项目：135
-- 有文档或主页信号：133
-- 更新时间：Dec 26, 2026, 8:47 AM UTC
+- 收录项目：197
+- 近期活跃项目：139
+- 有文档或主页信号：136
+- 更新时间：Dec 27, 2026, 8:58 AM UTC
 
 [进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=infra)
 
@@ -21,38 +21,39 @@ OCR、文档解析、本地模型和向量数据库
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) | AI 基础工具 | 增长快, 近期活跃, 有文档, 偏生产可用 | 9,355 | +54 | — | C++ | A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and screenshot translation. 免费开源截图工具与录屏软件，支持滚动长截图、标注和贴图，内置离线 OCR 文字识别、截图翻译等效率工具。 |
-| 2 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | AI 基础工具 | 增长快, 近期活跃, 有文档, 偏生产可用 | 95,002 | +45 | — | Python | Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. |
-| 3 | [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | AI 基础工具 | 适合自托管 | 49,727 | +23 | — | Python | OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。 |
-| 4 | [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用 | 78,103 | +19 | — | C++ | Tesseract Open Source OCR Engine (main repository) |
-| 5 | [RapidAI/RapidOCR](https://github.com/RapidAI/RapidOCR) | AI 基础工具 | 近期活跃, 有文档, 适合入门, 偏生产可用 | 8,925 | +9 | — | Python | 📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch. |
-| 6 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 15,750 | +7 | — | Swift | 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support. |
-| 7 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用 | 30,801 | +4 | — | Java | PDF Parser for AI-ready data. Open-source. |
-| 8 | [LaoFeng-mouse/flyingmouse-format](https://github.com/LaoFeng-mouse/flyingmouse-format) | AI 基础工具 | 偏生产可用, 有演示/应用 | 7,621 | +4 | — | JavaScript | 飞鼠格式 FlyingMouse Format - Windows 免费文件格式转换工具（离线可用，内置 FFmpeg/LibreOffice/Poppler/Tesseract）。图片/文档/表格/PPT/PDF/音视频/WPS 格式互转 + OCR + 批量转换；音频仅支持普通格式。作者：牢蜂（LaoFeng）｜仅供个人免费使用，禁止商业售卖/转卖/套壳 |
-| 9 | [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) | AI 基础工具 | 近期活跃, 有文档 | 4,713 | +5 | — | C# | Free and open-source PDF editor for Windows, Linux and Android with its own PDF 2.0 engine. View, annotate, OCR, edit text, redact, sign, fill forms, compare, merge, split and export to Word, Excel and PowerPoint. Reads EPUB and DjVu. No account, no subscription. |
-| 10 | [datalab-to/surya](https://github.com/datalab-to/surya) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用 | 21,697 | +4 | — | Python | OCR, layout analysis, reading order, table recognition in 90+ languages |
-| 11 | [ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用 | 35,616 | +5 | — | Python | OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched |
-| 12 | [naptha/tesseract.js](https://github.com/naptha/tesseract.js) | AI 基础工具 | 有文档 | 38,920 | +5 | — | JavaScript | Pure Javascript OCR for more than 100 Languages 📖🎉🖥 |
-| 13 | [STranslate/STranslate](https://github.com/STranslate/STranslate) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用 | 9,015 | +5 | — | C# | A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用即走的翻译、OCR工具 |
-| 14 | [JaidedAI/EasyOCR](https://github.com/JaidedAI/EasyOCR) | AI 基础工具 | 有文档, 偏生产可用, 研究/评测 | 30,249 | +4 | — | Python | Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin, Chinese, Arabic, Devanagari, Cyrillic and etc. |
-| 15 | [alibaba/zvec](https://github.com/alibaba/zvec) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 16,373 | — | — | C++ | A lightweight, lightning-fast, in-process vector database |
-| 16 | [run-llama/liteparse](https://github.com/run-llama/liteparse) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用 | 13,791 | — | — | Rust | A fast, helpful, and open-source document parser |
-| 17 | [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | AI 基础工具 | 有文档, 适合自托管 | 77,333 | — | — | C++ | GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. |
-| 18 | [pathwaycom/serviette](https://github.com/pathwaycom/serviette) | AI 基础工具 | 有文档, 偏生产可用, 研究/评测, 适合自托管 | 58,539 | +0 | — | Python | A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway. |
-| 19 | [SoMarkAI/OXR](https://github.com/SoMarkAI/OXR) | AI 基础工具 | 有文档 | 4,713 | — | — | Python | An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training. |
-| 20 | [oobabooga/textgen](https://github.com/oobabooga/textgen) | AI 基础工具 | 适合自托管, 有演示/应用 | 47,769 | — | — | Python | Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private. |
-| 21 | [zai-org/GLM-OCR](https://github.com/zai-org/GLM-OCR) | AI 基础工具 | 值得观察 | 7,644 | +1 | — | Python | GLM-OCR: Accurate ×  Fast × Comprehensive |
-| 22 | [datalab-to/chandra](https://github.com/datalab-to/chandra) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用 | 12,905 | +0 | — | Python | OCR model that handles complex tables, forms, handwriting with full layout. |
-| 23 | [Osmantic/ODS](https://github.com/Osmantic/ODS) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 8,330 | — | — | Python | Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows |
-| 24 | [lukas-blecher/LaTeX-OCR](https://github.com/lukas-blecher/LaTeX-OCR) | AI 基础工具 | 有文档 | 16,653 | +2 | — | Python | pix2tex: Using a ViT to convert images of equations into LaTeX code. |
-| 25 | [sml2h3/ddddocr](https://github.com/sml2h3/ddddocr) | AI 基础工具 | 有文档 | 15,061 | +2 | — | Python | 带带弟弟 通用验证码识别OCR pypi版 |
-| 26 | [xushengfeng/eSearch](https://github.com/xushengfeng/eSearch) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 7,657 | +2 | — | TypeScript | 截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Search   Translate   Search for picture   Paste the picture on the screen   Screen recorder   Omnidirectional scrolling screenshot   Screen translator  支持Windows Linux macOS |
-| 27 | [Andyyyy64/whichllm](https://github.com/Andyyyy64/whichllm) | AI 基础工具 | 近期活跃, 偏生产可用, 研究/评测, 适合自托管 | 6,947 | — | — | Python | Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly. |
-| 28 | [mindee/doctr](https://github.com/mindee/doctr) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用 | 6,481 | +2 | — | Python | docTR (Document Text Recognition) - a seamless, high-performing & accessible library for OCR-related tasks powered by Deep Learning. Ongoing development and maintenance by t2k. |
-| 29 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用, 研究/评测 | 38,545 | — | — | Python | Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi) |
-| 30 | [milvus-io/milvus](https://github.com/milvus-io/milvus) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用, 有演示/应用 | 46,953 | — | — | Go | Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search |
+| 1 | [run-llama/liteparse](https://github.com/run-llama/liteparse) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用 | 13,798 | +7 | +35 | Rust | A fast, helpful, and open-source document parser |
+| 2 | [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | AI 基础工具 | 近期活跃, 适合自托管 | 3,830 | — | — | Python | Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM). |
+| 3 | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | AI 基础工具 | 近期活跃, 偏生产可用, 研究/评测, 适合自托管 | 3,874 | — | — | Python | Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization |
+| 4 | [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) | AI 基础工具 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 4,624 | — | — | TypeScript | Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. |
+| 5 | [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON) | AI 基础工具 | 适合自托管 | 4,373 | — | — | Python | AI-powered penetration testing assistant using local LLM on linux (Parrot OS) |
+| 6 | [edison7009/EchoBird](https://github.com/edison7009/EchoBird) | AI 基础工具 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 3,646 | — | — | TypeScript | All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI. |
+| 7 | [pguso/ai-agents-from-scratch](https://github.com/pguso/ai-agents-from-scratch) | AI 基础工具 | 近期活跃, 有文档, 适合入门, 适合自托管 | 4,944 | — | — | TypeScript | Demystify AI agents by building them yourself. Local LLMs, no black boxes, real understanding of function calling, memory, and ReAct patterns. |
+| 8 | [docnano-ai/docnano](https://github.com/docnano-ai/docnano) | AI 基础工具 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 72 | +1 | — | TypeScript | A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano |
+| 9 | [BevinV/myna-ocr](https://github.com/BevinV/myna-ocr) | AI 基础工具 | 近期活跃, 有文档 | 67 | +1 | — | Python | CPU-only document parser: 11M weights, PDF & scans to HTML with tables, LaTeX math and handwriting |
+| 10 | [rafska/awesome-local-llm](https://github.com/rafska/awesome-local-llm) | AI 基础工具 | 近期活跃, 适合入门, 适合自托管 | 3,174 | — | — | Unknown | A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally |
+| 11 | [Dicklesworthstone/llm_aided_ocr](https://github.com/Dicklesworthstone/llm_aided_ocr) | AI 基础工具 | 近期活跃, 适合自托管 | 3,013 | — | — | Python | Enhances Tesseract OCR output using LLMs (local or API) for error correction, smart chunking, and markdown formatting of scanned PDFs |
+| 12 | [run-llama/ParseBench](https://github.com/run-llama/ParseBench) | AI 基础工具 | 近期活跃, 有文档, 研究/评测 | 672 | — | — | Python | ParseBench - A Document Parsing Benchmark for AI Agents |
+| 13 | [LeDat98/NexusRAG](https://github.com/LeDat98/NexusRAG) | AI 基础工具 | 近期活跃, 研究/评测, 适合自托管 | 542 | — | — | Python | Hybrid RAG system combining vector search, knowledge graph (LightRAG), and cross-encoder reranking — with Docling document parsing, visual intelligence (image/table captioning), agentic streaming chat, and inline citations. Powered by Gemini or local Ollama models. |
+| 14 | [johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) | AI 基础工具 | 有文档, 研究/评测, 适合自托管, 有演示/应用 | 3,327 | — | — | Swift | A native macOS app that allows users to chat with a local LLM that can respond with information from files, folders and websites on your Mac without installing any other software. Powered by llama.cpp. |
+| 15 | [shipfastlabs/parsel](https://github.com/shipfastlabs/parsel) | AI 基础工具 | 近期活跃, 有文档 | 372 | — | — | PHP | A fast, helpful, and open-source document parser for PHP |
+| 16 | [cozodb/cozo](https://github.com/cozodb/cozo) | AI 基础工具 | 有文档 | 4,162 | — | — | Rust | A transactional, relational-graph-vector database that uses Datalog for query. The hippocampus for AI! |
+| 17 | [ruisv/rcdl](https://github.com/ruisv/rcdl) | AI 基础工具 | 近期活跃, 有演示/应用 | 116 | — | — | C++ | Real-Time Compute for Deep Learning: AI framework for the Rockchip RK3588 / RK3576 / RK356x NPU (RKNPU), C++17 + Python. Vision, speech and LLMs on the NPU (Qwen3.5 chat, images, tool calls; PaddleOCR-VL document parsing), its own NPU compiler and runtime, RGA preprocessing, MPP codecs, zero-copy pipelines |
+| 18 | [myhloli/DocVortex](https://github.com/myhloli/DocVortex) | AI 基础工具 | 近期活跃, 有文档 | 101 | — | — | Python | A fast, multi-format document parsing and conversion engine |
+| 19 | [CHEN010325/paddleocr-local](https://github.com/CHEN010325/paddleocr-local) | AI 基础工具 | 近期活跃, 适合自托管, 有演示/应用 | 150 | — | — | Python | Local-first document parsing workbench for five OCR models: PDF/Office to Markdown with WebUI, model switching, CLI and Apple Silicon support. |
+| 20 | [kingrishabdugar/fizzdoc](https://github.com/kingrishabdugar/fizzdoc) | AI 基础工具 | 近期活跃, 有文档, 适合自托管 | 55 | — | — | TypeScript | 101 free tools that run 100% in your browser: PDF editor, video editor, passport photo maker, QR code generator & scanner, AI background remover, speech to text, PDF merge/compress/OCR, Word, Excel & PowerPoint. No uploads, works offline, 20 languages. Also an MCP server for AI agents. |
+| 21 | [bulkgrid/bulkparse](https://github.com/bulkgrid/bulkparse) | AI 基础工具 | 近期活跃, 有演示/应用 | 49 | — | — | Rust | Fast document parsing in Rust. Turn PDFs, Office files, spreadsheets and more into Markdown and structured JSON also with built-in OCR. MIT licensed. |
+| 22 | [EvotecIT/HtmlTinkerX](https://github.com/EvotecIT/HtmlTinkerX) | AI 基础工具 | 近期活跃 | 141 | — | — | HTML | HtmlTinkerX is a powerful async C# library for HTML, CSS, and JS processing, parsing, formatting, and optimization. It provides web content processing capabilities including browser automation, document parsing with multiple engines, resource optimization, and more. PSParseHTML is the PowerShell module exposing HtmlTinkerX to PowerShell. |
+| 23 | [LianjiaTech/bella-domify](https://github.com/LianjiaTech/bella-domify) | AI 基础工具 | 近期活跃 | 98 | — | — | Python | 文档解析（Document Parser），支持 PDF、TXT、DOC、DOCX、Markdown 等文件格式，高效提取与解析内容，生成标准文档树结构。内置 PDF Parser、Text Parser、Word Parser，助力 RAG、知识库、全文检索等智能应用。 |
+| 24 | [azoner/pyx12](https://github.com/azoner/pyx12) | AI 基础工具 | 近期活跃, 有文档 | 192 | — | — | Python | HIPAA X12 document parser, validator and converter |
+| 25 | [arpitpatel25/ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) | AI 基础工具 | 近期活跃, 有文档 | 28 | +0 | — | Python | ReadAnyDoc: open-source document parsing and intelligent document processing (IDP) for LLMs, a Reducto alternative. Parses PDFs, scans and forms into Markdown, tables and typed data with a citation for most values. Claude Haiku or any model. Python library, MCP server, Reducto-compatible API. |
+| 26 | [nampara-ai/librarian](https://github.com/nampara-ai/librarian) | AI 基础工具 | 近期活跃, 有文档, 适合自托管 | 48 | — | — | Rust | Text corpus cleaner and organizer. Local-first document parsing/copyediting/indexing pipeline. Feed it transcripts, PDFs, DOCX, images, or scans. Librarian extracts the text, cleans it with an LLM to CMOS style and punctuation standards, files each document under a Dewey-style classification, and makes the whole collection full-text searchable. |
+| 27 | [tecnickcom/tc-lib-pdf-parser](https://github.com/tecnickcom/tc-lib-pdf-parser) | AI 基础工具 | 近期活跃 | 40 | +0 | — | PHP | PHP library to parse PDF documents |
+| 28 | [nomisRev/OpenAPI-kt](https://github.com/nomisRev/OpenAPI-kt) | AI 基础工具 | 近期活跃 | 24 | +0 | — | Kotlin | Kotlin Multiplatform Typed OpenAPI Document Parser (KotlinX) with Typed Secondary Custom ADT for inspection, typed transformations, code generation, etc. |
+| 29 | [kalle07/pdf2txt-parser](https://github.com/kalle07/pdf2txt-parser) | AI 基础工具 | 近期活跃, 有文档, 有演示/应用 | 9 | +0 | — | Python | PDF Parser (EXE available) is a fast desktop application for extracting text, tables, images, drawings, and metadata from PDF documents. It supports batch processing, table extractions, hyphenation repair, and exports visual content for external AI-based description, with results reintegrated into the extracted text. |
+| 30 | [ceradoc/ceradoc-ruby](https://github.com/ceradoc/ceradoc-ruby) | AI 基础工具 | 近期活跃, 有文档, 有演示/应用 | 6 | +0 | — | Ruby | Ceradoc — core document parser suite: bidirectional AsciiDoc & Markdown, harmonized core model, HTML/DOCX renderers |
 
 ## 本分类增长项目
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [run-llama/liteparse](https://github.com/run-llama/liteparse) | AI 基础工具 | 近期活跃, 有文档, 偏生产可用 | 13,798 | +7 | +35 | Rust | A fast, helpful, and open-source document parser |
