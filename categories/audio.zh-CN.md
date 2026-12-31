@@ -10,10 +10,10 @@
 
 ## 分类快照
 
-- 收录项目：125
-- 近期活跃项目：71
-- 有文档或主页信号：64
-- 更新时间：Dec 30, 2026, 9:32 AM UTC
+- 收录项目：129
+- 近期活跃项目：77
+- 有文档或主页信号：66
+- 更新时间：Dec 31, 2026, 9:35 AM UTC
 
 [进入目录筛选项目](https://dingminghbut.github.io/Awesome-AI-GitHub/?lang=zh&task=audio)
 
@@ -21,38 +21,44 @@
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 音频与音乐 | 增长快, 有文档, 偏生产可用 | 46,287 | +514 | — | Python | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
-| 2 | [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 音频与音乐 | 增长快, 偏生产可用 | 65,642 | +53 | — | Python | 1 min voice data can also be used to train a good TTS model! (few shot voice cloning) |
-| 3 | [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | 音频与音乐 | 增长快, 近期活跃, 有文档, 偏生产可用 | 17,021 | +48 | — | C++ | Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages |
-| 4 | [pnnbao97/VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) | 音频与音乐 | 近期活跃, 有文档 | 4,107 | +25 | — | Python | Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản thành giọng nói tiếng Việt • Text to speech tiếng Việt • TTS tiếng Việt |
-| 5 | [index-tts/index-tts](https://github.com/index-tts/index-tts) | 音频与音乐 | 值得观察 | 25,737 | +17 | — | Python | An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System |
-| 6 | [Aratako/Irodori-TTS](https://github.com/Aratako/Irodori-TTS) | 音频与音乐 | 近期活跃, 有文档 | 2,104 | +16 | — | Python | A Flow Matching-based Japanese Text-to-Speech Model with Voice Design and Style Control |
-| 7 | [Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | 音频与音乐 | 近期活跃, 有文档, 偏生产可用, 有演示/应用 | 8,559 | +10 | — | Python | A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon. |
-| 8 | [rany2/edge-tts](https://github.com/rany2/edge-tts) | 音频与音乐 | 近期活跃, 有文档, 偏生产可用 | 13,029 | +10 | — | Python | Python library and CLI for Microsoft Edge's online text-to-speech: neural voices, MP3 output, SRT subtitles. No Edge or API key needed. |
-| 9 | [leemysw/yovoice](https://github.com/leemysw/yovoice) | 音频与音乐 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 2,676 | +7 | — | TypeScript | Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees. |
-| 10 | [snakers4/silero-models](https://github.com/snakers4/silero-models) | 音频与音乐 | 值得观察 | 6,299 | +8 | — | Jupyter Notebook | Silero Models: pre-trained text-to-speech models made embarrassingly simple |
-| 11 | [dograh-hq/dograh](https://github.com/dograh-hq/dograh) | 音频与音乐 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 6,492 | +6 | — | Python | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support. |
-| 12 | [abus-aikorea/voice-pro](https://github.com/abus-aikorea/voice-pro) | 音频与音乐 | 近期活跃, 有文档, 偏生产可用, 有演示/应用 | 13,583 | +4 | — | Python | Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube download, Demucs vocal isolation, and multilingual translation. |
-| 13 | [OpenMOSS/MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) | 音频与音乐 | 有文档 | 4,834 | +4 | — | Python | A 100M-parameter multilingual TTS model for real-time CPU inference, voice cloning, and 48 kHz stereo generation |
-| 14 | [OpenMOSS/MOSS-TTS](https://github.com/OpenMOSS/MOSS-TTS) | 音频与音乐 | 有文档 | 4,525 | +4 | — | Python | An open-source model family for long-form speech, dialogue synthesis, voice design, sound effects, and real-time streaming TTS |
-| 15 | [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) | 音频与音乐 | 有文档, 研究/评测 | 38,515 | +0 | — | Python | Instant voice cloning by MIT and MyShell. Audio foundation model. |
-| 16 | [nari-labs/dia](https://github.com/nari-labs/dia) | 音频与音乐 | 值得观察 | 19,448 | +0 | — | Python | A TTS model capable of generating ultra-realistic dialogue in one pass. |
-| 17 | [remsky/Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | 音频与音乐 | 近期活跃, 偏生产可用, 有演示/应用 | 5,844 | +2 | — | Python | Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI |
-| 18 | [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | 音频与音乐 | 近期活跃, 偏生产可用, 有演示/应用 | 5,230 | — | — | C++ | An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency. |
-| 19 | [techjarves/Portable-Local-Studio](https://github.com/techjarves/Portable-Local-Studio) | 音频与音乐 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 2,269 | +1 | — | JavaScript | Portable local AI studio for Windows, Linux, and macOS. Zero-setup GUI for Image Generation, GGUF LLMs, Text to Speech & Speech to Text |
-| 20 | [travisvn/openai-edge-tts](https://github.com/travisvn/openai-edge-tts) | 音频与音乐 | 有文档, 适合自托管, 有演示/应用 | 2,215 | +2 | — | Python | Free, high-quality text-to-speech API endpoint to replace OpenAI, Azure, or ElevenLabs |
-| 21 | [lifeiteng/vall-e](https://github.com/lifeiteng/vall-e) | 音频与音乐 | 有文档, 有演示/应用 | 2,220 | +1 | — | Python | PyTorch implementation of VALL-E(Zero-Shot Text-To-Speech), Reproduced Demo https://lifeiteng.github.io/valle/index.html |
-| 22 | [liuzhao1225/YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | 音频与音乐 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 6,069 | — | — | TypeScript | Open-source AI video localization and dubbing for YouTube/Bilibili: speech recognition, subtitle translation, voice cloning, audio mixing and rendering. 开源 AI 视频翻译配音工具。 |
-| 23 | [netease-youdao/EmotiVoice](https://github.com/netease-youdao/EmotiVoice) | 音频与音乐 | 值得观察 | 8,550 | +0 | — | Python | EmotiVoice 😊: a Multi-Voice and Prompt-Controlled TTS Engine |
-| 24 | [AutoArk/GPA](https://github.com/AutoArk/GPA) | 音频与音乐 | 有文档 | 2,978 | +0 | — | Python | ［AutoArk］ GPA (General Purpose Audio) can do ASR, TTS and voice conversion with one tiny model! |
-| 25 | [KoljaB/RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | 音频与音乐 | 近期活跃 | 4,070 | +0 | — | Python | Converts text to speech in realtime |
-| 26 | [rsxdalv/TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) | 音频与音乐 | 近期活跃, 有文档, 有演示/应用 | 3,343 | +0 | — | Go | A single Gradio + React WebUI with extensions for ACE-Step, OmniVoice, Kimi Audio, Piper TTS, GPT-SoVITS, CosyVoice, XTTSv2, DIA, Kokoro, OpenVoice, ParlerTTS, Stable Audio, MMS, StyleTTS2, MAGNet, AudioGen, MusicGen, Tortoise, RVC, Vocos, Demucs, SeamlessM4T, and Bark! |
-| 27 | [imagine-art/cli](https://github.com/imagine-art/cli) | 音频与音乐 | 近期活跃, 有文档 | 94 | — | — | Shell | Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Codex. |
-| 28 | [marytts/marytts](https://github.com/marytts/marytts) | 音频与音乐 | 近期活跃, 有文档 | 2,579 | +0 | — | Java | MARY TTS -- an open-source, multilingual text-to-speech synthesis system written in pure java |
-| 29 | [MoonInTheRiver/DiffSinger](https://github.com/MoonInTheRiver/DiffSinger) | 音频与音乐 | 值得观察 | 4,945 | +0 | — | Python | DiffSinger: Singing Voice Synthesis via Shallow Diffusion Mechanism (SVS & TTS); AAAI 2022; Official code |
-| 30 | [MCERQUA/OpenVoiceUI](https://github.com/MCERQUA/OpenVoiceUI) | 音频与音乐 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 90 | — | — | Python | Voice-powered AI assistant platform — connect any LLM, any TTS, with a live web canvas, music generation, and agent orchestration using openclaw. Install: npx openvoiceui setup |
+| 1 | [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | 音频与音乐 | 增长快, 近期活跃, 偏生产可用, 有演示/应用 | 5,249 | +19 | +167 | C++ | An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency. |
+| 2 | [imagine-art/cli](https://github.com/imagine-art/cli) | 音频与音乐 | 近期活跃, 有文档 | 95 | +1 | +58 | Shell | Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Codex. |
+| 3 | [liuzhao1225/YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | 音频与音乐 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 6,076 | +7 | +39 | TypeScript | Open-source AI video localization and dubbing for YouTube/Bilibili: speech recognition, subtitle translation, voice cloning, audio mixing and rendering. 开源 AI 视频翻译配音工具。 |
+| 4 | [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) | 音频与音乐 | 近期活跃, 有文档, 偏生产可用 | 86 | +1 | +2 | Python | MCP server for Suno AI music generation, lyrics, and cover workflows via Ace Data Cloud. |
+| 5 | [mirli-ai/soundbox](https://github.com/mirli-ai/soundbox) | 音频与音乐 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 676 | — | — | TypeScript | Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS and Linux, an HTTP API, and a 49-tool MCP server with skills for Claude Code. |
+| 6 | [timoncool/speech-studio](https://github.com/timoncool/speech-studio) | 音频与音乐 | 近期活跃, 适合自托管, 有演示/应用 | 508 | — | — | Rust | Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recognition with speakers. Russian done right. 100% local, one native .exe, zero Python. |
+| 7 | [kigner/audio.cpp-webui](https://github.com/kigner/audio.cpp-webui) | 音频与音乐 | 近期活跃, 有演示/应用 | 464 | — | — | C++ | audio.cpp with a full-task WebUI - pure C++ audio-model inference engine powered by ggml. TTS, ASR/STT, VAD, voice conversion, speaker diarization, music generation. No Python dependency. |
+| 8 | [inclusionAI/GroovaMusic](https://github.com/inclusionAI/GroovaMusic) | 音频与音乐 | 近期活跃, 有文档, 有演示/应用 | 96 | — | — | Python | GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations |
+| 9 | [wildminder/awesome-ai-voice](https://github.com/wildminder/awesome-ai-voice) | 音频与音乐 | 近期活跃, 适合入门 | 597 | — | — | Unknown | List of open-source TTS, voice cloning, and music generation models |
+| 10 | [BinWang28/audio-ai-hub](https://github.com/BinWang28/audio-ai-hub) | 音频与音乐 | 近期活跃, 有文档, 研究/评测 | 971 | — | — | Python | The hub for audio AI research: papers, open models, benchmarks & datasets across audio LLMs, speech recognition, TTS, music & audio generation. |
+| 11 | [scragnog/HOT-Step-CPP](https://github.com/scragnog/HOT-Step-CPP) | 音频与音乐 | 近期活跃, 适合自托管, 有演示/应用 | 233 | — | — | TypeScript | Turn dials. Summon bangers! NOW WITH MORE C++! Local AI music generation powered by GGML |
+| 12 | [Metacreation-Lab/MIDI-GPT](https://github.com/Metacreation-Lab/MIDI-GPT) | 音频与音乐 | 近期活跃, 有文档, 研究/评测 | 136 | — | — | C++ | GPT-2 transformer for controllable, multitrack symbolic music generation |
+| 13 | [MCERQUA/OpenVoiceUI](https://github.com/MCERQUA/OpenVoiceUI) | 音频与音乐 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 90 | +0 | +0 | Python | Voice-powered AI assistant platform — connect any LLM, any TTS, with a live web canvas, music generation, and agent orchestration using openclaw. Install: npx openvoiceui setup |
+| 14 | [carlosholivan/musicaiz](https://github.com/carlosholivan/musicaiz) | 音频与音乐 | 近期活跃, 有文档, 研究/评测 | 194 | — | — | Python | A python framework for symbolic music generation, evaluation and analysis |
+| 15 | [AIEGOBOT/agent-audio](https://github.com/AIEGOBOT/agent-audio) | 音频与音乐 | 近期活跃, 适合自托管, 有演示/应用 | 57 | — | — | Python | Standalone local audio generation MCP and Agent Skill for AI coding agents. Install Stable Audio 3 Medium and generate sound effects and music without ComfyUI. |
+| 16 | [Oscilla-Sound/Oscilla](https://github.com/Oscilla-Sound/Oscilla) | 音频与音乐 | 近期活跃, 有文档 | 13 | — | — | TypeScript | Music generation MCP server: AI coding agents compose songs and SFX as JSON and render WAV. Chip, retro and physically modelled acoustic instruments. MCP server + CLI. |
+| 17 | [vanch007/mlx-Yue](https://github.com/vanch007/mlx-Yue) | 音频与音乐 | 近期活跃, 有演示/应用 | 24 | +0 | — | Python | Native Apple Silicon (MLX) port for YuE2-3B music generation & audio transcription |
+| 18 | [livryl/ShikiSokuZeKu](https://github.com/livryl/ShikiSokuZeKu) | 音频与音乐 | 近期活跃, 有演示/应用 | 19 | +0 | +0 | Unknown | Unified frontend for image, video, voice and music generation with ComfyUI. |
+| 19 | [alexturkey/rakkase](https://github.com/alexturkey/rakkase) | 音频与音乐 | 近期活跃, 适合自托管 | 15 | — | — | Python | Local music generation with ACE-Step 1.5 (turbo) on a 4 GB GPU: plan file, checks, generation, recipe archive |
+| 20 | [duckmartians/G-Labs-Voice-Studio](https://github.com/duckmartians/G-Labs-Voice-Studio) | 音频与音乐 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 12 | — | — | Unknown | Desktop AI voice app that runs on your computer - clone a voice from a few seconds of audio, text-to-speech in 600+ languages, multi-voice dialogue, speech-to-text subtitles and AI subtitle translation. |
+| 21 | [DmytroHilei/Music_generative_model](https://github.com/DmytroHilei/Music_generative_model) | 音频与音乐 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 7 | — | — | Python | musicar: open MIDI generation models (108M to 477M params), the largest trained on 8.3B notes. Decoder-only transformer with cascaded per-attribute note heads; text-to-MIDI in English and Ukrainian, and MIDI continuation. |
+| 22 | [poripouria/RagbaarNet](https://github.com/poripouria/RagbaarNet) | 音频与音乐 | 近期活跃 | 12 | — | — | Python | Real-Time Event-Driven Music Generation Platform |
+| 23 | [AceDataCloud/ProducerMCP](https://github.com/AceDataCloud/ProducerMCP) | 音频与音乐 | 近期活跃, 有文档 | 3 | — | — | Python | MCP server for Producer/Riffusion AI music generation via AceDataCloud API |
+| 24 | [AudialAI/audial-sdk](https://github.com/AudialAI/audial-sdk) | 音频与音乐 | 近期活跃, 有文档 | 3 | — | — | Python | Python SDK for the Audial AI audio API: stem splitting, mastering, MIDI generation, sample packs, segmentation, music generation, resynthesis, vocal synthesis |
+| 25 | [seruva19/mecchi](https://github.com/seruva19/mecchi) | 音频与音乐 | 近期活跃, 有演示/应用 | 13 | — | — | TypeScript | Node-based web UI for AI-powered music generation. |
+| 26 | [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 音频与音乐 | 偏生产可用 | 65,642 | — | — | Python | 1 min voice data can also be used to train a good TTS model! (few shot voice cloning) |
+| 27 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 音频与音乐 | 有文档, 偏生产可用 | 46,287 | — | — | Python | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
+| 28 | [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) | 音频与音乐 | 有文档, 研究/评测 | 38,515 | — | — | Python | Instant voice cloning by MIT and MyShell. Audio foundation model. |
+| 29 | [index-tts/index-tts](https://github.com/index-tts/index-tts) | 音频与音乐 | 值得观察 | 25,737 | — | — | Python | An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System |
+| 30 | [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) | 音频与音乐 | 研究/评测 | 24,122 | — | — | Jupyter Notebook | Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning. |
 
 ## 本分类增长项目
 
 | # | 项目 | 分类 | 标签 | Stars | +24h | +7d | 语言 | 描述 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | 音频与音乐 | 增长快, 近期活跃, 偏生产可用, 有演示/应用 | 5,249 | +19 | +167 | C++ | An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency. |
+| 2 | [imagine-art/cli](https://github.com/imagine-art/cli) | 音频与音乐 | 近期活跃, 有文档 | 95 | +1 | +58 | Shell | Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Codex. |
+| 3 | [liuzhao1225/YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | 音频与音乐 | 近期活跃, 有文档, 偏生产可用, 适合自托管 | 6,076 | +7 | +39 | TypeScript | Open-source AI video localization and dubbing for YouTube/Bilibili: speech recognition, subtitle translation, voice cloning, audio mixing and rendering. 开源 AI 视频翻译配音工具。 |
+| 4 | [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) | 音频与音乐 | 近期活跃, 有文档, 偏生产可用 | 86 | +1 | +2 | Python | MCP server for Suno AI music generation, lyrics, and cover workflows via Ace Data Cloud. |
+| 5 | [MCERQUA/OpenVoiceUI](https://github.com/MCERQUA/OpenVoiceUI) | 音频与音乐 | 近期活跃, 有文档, 适合自托管, 有演示/应用 | 90 | +0 | +0 | Python | Voice-powered AI assistant platform — connect any LLM, any TTS, with a live web canvas, music generation, and agent orchestration using openclaw. Install: npx openvoiceui setup |
+| 6 | [livryl/ShikiSokuZeKu](https://github.com/livryl/ShikiSokuZeKu) | 音频与音乐 | 近期活跃, 有演示/应用 | 19 | +0 | +0 | Unknown | Unified frontend for image, video, voice and music generation with ComfyUI. |
